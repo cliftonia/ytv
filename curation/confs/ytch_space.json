@@ -7,16 +7,35 @@
         "stream_rotation": "clock",
         "streams": [
             {
-                "url": "https://www.youtube.com/watch?v=7odTB3nlN6U",
-                "duration": 4813,
-                "title": "The true Scale of the Universe – How Big is the Universe? | Space Documentary 2026",
+                "url": "https://www.youtube.com/watch?v=3uZr6UF61-w",
+                "duration": 5272,
+                "title": "Journey to Andromeda: What We Found 2.5 Million Light-Years Away | Space Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=eFAPAK3qhhw",
+                "duration": 3252,
+                "title": "Space Wars | Full Documentary | NOVA | PBS",
+                "skip": [
+                    [
+                        76.8,
+                        100.5
+                    ]
+                ],
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=uE2j0CxDN0k",
                 "duration": 4655,
                 "title": "Physics Still Has No Idea What Space Is Made Of | Quantum Physics Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7odTB3nlN6U",
+                "duration": 4813,
+                "title": "The true Scale of the Universe – How Big is the Universe? | Space Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -28,37 +47,9 @@
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=3uZr6UF61-w",
-                "duration": 5272,
-                "title": "Journey to Andromeda: What We Found 2.5 Million Light-Years Away | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=foSSrf5LiMg",
-                "duration": 3118,
-                "title": "The expanding Universe | Beyond Our Earth | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ODWKrhs_5xs",
-                "duration": 3209,
-                "title": "Are We Alone? The Mystery of the Fermi Paradox | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=34dB_Dlv_1U",
-                "duration": 4026,
-                "title": "What Made the Universe Real? | Quantum Physics Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=s4qCmgn5PU4",
-                "duration": 4733,
-                "title": "The Closest Black Hole to Earth Is Closer Than We Thought | Space Documentary 2026",
+                "url": "https://www.youtube.com/watch?v=8jOBFRY3cxA",
+                "duration": 3120,
+                "title": "Mars Once Had Oceans | Beyond Our Earth | Free Documentary Space",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -70,65 +61,23 @@
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=kPaMbkd3AOk",
-                "duration": 5034,
-                "title": "Is Reality a Simulation? | Quantum Physics Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8jOBFRY3cxA",
-                "duration": 3120,
-                "title": "Mars Once Had Oceans | Beyond Our Earth | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=FNR7a8joCGs",
-                "duration": 4605,
-                "title": "Chaos in Space 💥 | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=MNc_zuK9kCM",
-                "duration": 5238,
-                "title": "How Many Multiverses Are There? | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=6gLDC9_bLb4",
-                "duration": 2920,
-                "title": "Brian Cox - The Incredible Wonders of The Universe",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=kTYHsMNcCUw",
-                "duration": 3268,
-                "title": "Galaxies | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=oz-Y1Xzx5iQ",
+                "url": "https://www.youtube.com/watch?v=PxZDBTogSy8",
                 "duration": 2395,
-                "title": "Five Wonders of our Universe | Universe | BBC Earth Science",
+                "title": "Five Wonders Of Our Cosmos | BBC Earth Science | BBC Studios",
                 "skip": [],
-                "skip_checked": 1793566524
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=GdeCxgNp11o",
-                "duration": 3845,
-                "title": "Experience the Universe's VIOLENT Extremes | How the Universe Works | Science Channel",
+                "url": "https://www.youtube.com/watch?v=ODWKrhs_5xs",
+                "duration": 3209,
+                "title": "Are We Alone? The Mystery of the Fermi Paradox | Free Documentary Space",
                 "skip": [],
-                "skip_checked": 1794522652
+                "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=feLUycJF318",
-                "duration": 4705,
-                "title": "A Journey to the Edge of the Unexplored | Space Documentary 2025",
+                "url": "https://www.youtube.com/watch?v=B0t_4bGZo0Q",
+                "duration": 5294,
+                "title": "Why The Universe is Already Dead : The Speed of Light Paradox| Space Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -140,11 +89,88 @@
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=R477MhF0z-U",
-                "duration": 4002,
-                "title": "Proxima b: The Closest Habitable World We’ll Never Touch | Space Documentary",
+                "url": "https://www.youtube.com/watch?v=oz-Y1Xzx5iQ",
+                "duration": 2395,
+                "title": "Five Wonders of our Universe | Universe | BBC Earth Science",
+                "skip": [],
+                "skip_checked": 1793566524
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wiWjLCmhY90",
+                "duration": 3396,
+                "title": "Brian Cox - The Most Mysterious Facts About The Universe",
+                "skip": [],
+                "skip_checked": 1793566524
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=34dB_Dlv_1U",
+                "duration": 4026,
+                "title": "What Made the Universe Real? | Quantum Physics Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FNR7a8joCGs",
+                "duration": 4605,
+                "title": "Chaos in Space 💥 | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=kPaMbkd3AOk",
+                "duration": 5034,
+                "title": "Is Reality a Simulation? | Quantum Physics Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ItN1f6vJfLY",
+                "duration": 5174,
+                "title": "The Sun | Inside the Star That Powers Our World | Space Documentary",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Uqc702Q5DaI",
+                "duration": 3803,
+                "title": "Could You Survive One Second? — The Deadliest Exoplanets in the Universe | Space Documentary",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=s4qCmgn5PU4",
+                "duration": 4733,
+                "title": "The Closest Black Hole to Earth Is Closer Than We Thought | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=QOOkS0E9whU",
+                "duration": 3165,
+                "title": "The Universe's Great IMPOSSIBILITIES! | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6gLDC9_bLb4",
+                "duration": 2920,
+                "title": "Brian Cox - The Incredible Wonders of The Universe",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bdz4ZFyzPdg",
+                "duration": 4235,
+                "title": "This Groundbreaking Space Tech Could Make Sci-Fi a Reality",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=dZBBcfvXutg",
+                "duration": 3795,
+                "title": "Invisible Forces that Shape Our Reality ⚛️ How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1794875754
             },
             {
                 "url": "https://www.youtube.com/watch?v=Bd8-H1Szm7k",
@@ -154,9 +180,9 @@
                 "skip_checked": 1794875754
             },
             {
-                "url": "https://www.youtube.com/watch?v=omUUQrvoYfw",
-                "duration": 5154,
-                "title": "Where Is Everything In The Universe Going? | Space Documentary 2025",
+                "url": "https://www.youtube.com/watch?v=feLUycJF318",
+                "duration": 4705,
+                "title": "A Journey to the Edge of the Unexplored | Space Documentary 2025",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -164,6 +190,81 @@
                 "url": "https://www.youtube.com/watch?v=O-Az1rzJA1s",
                 "duration": 4917,
                 "title": "Is God the Observer Who Never Looks Away? | Quantum Physics Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MNc_zuK9kCM",
+                "duration": 5238,
+                "title": "How Many Multiverses Are There? | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=R477MhF0z-U",
+                "duration": 4002,
+                "title": "Proxima b: The Closest Habitable World We’ll Never Touch | Space Documentary",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NEHssvf9goQ",
+                "duration": 3020,
+                "title": "The Most Bizarre Exoplanets We've Ever Found",
+                "skip": [
+                    [
+                        2973.0,
+                        3019.4
+                    ]
+                ],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bXB8aLFePu8",
+                "duration": 3571,
+                "title": "The Single Observation That Shattered 2,000 Years Of Science",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=9yDHZEwH1CY",
+                "duration": 3152,
+                "title": "The Strangest Planet Ever Found In Outer Space Near Solar System – Sleep Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GdeCxgNp11o",
+                "duration": 3845,
+                "title": "Experience the Universe's VIOLENT Extremes | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=kTYHsMNcCUw",
+                "duration": 3268,
+                "title": "Galaxies | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=omUUQrvoYfw",
+                "duration": 5154,
+                "title": "Where Is Everything In The Universe Going? | Space Documentary 2025",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=k6NMWF73SsY",
+                "duration": 3079,
+                "title": "The Worst Planet Ever Discovered Near Solar System - Sleep Documentaries 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Yla5i5tzXKE",
+                "duration": 4836,
+                "title": "An Epic Journey Around The Milky Way | Space Documentary 2024",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -180,60 +281,11 @@
                 "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=yfc41xYITPE",
-                "duration": 3069,
-                "title": "EXTREME HEAT! | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=B0t_4bGZo0Q",
-                "duration": 5294,
-                "title": "Why The Universe is Already Dead : The Speed of Light Paradox| Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Yla5i5tzXKE",
-                "duration": 4836,
-                "title": "An Epic Journey Around The Milky Way | Space Documentary 2024",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9yDHZEwH1CY",
-                "duration": 3152,
-                "title": "The Strangest Planet Ever Found In Outer Space Near Solar System – Sleep Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=k6NMWF73SsY",
-                "duration": 3079,
-                "title": "The Worst Planet Ever Discovered Near Solar System - Sleep Documentaries 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=w9UfJTAjIdk",
-                "duration": 2585,
-                "title": "James Webb: Seeing the First Galaxies | Galaxy | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1793663159
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=bXXBvHoWQo8",
                 "duration": 4903,
                 "title": "How Does Light Actually Work? | Space Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=bXB8aLFePu8",
-                "duration": 3571,
-                "title": "The Single Observation That Shattered 2,000 Years Of Science",
-                "skip": [],
-                "skip_checked": 1794522652
             },
             {
                 "url": "https://www.youtube.com/watch?v=pi1u7TD67Ao",
@@ -243,86 +295,11 @@
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=TwmHJ9ym3cA",
-                "duration": 4843,
-                "title": "A Glitch in Quantum Reality: The Illusion of Time | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tUXGG54jpFQ",
-                "duration": 4406,
-                "title": "The Most Mind Blowing James Webb Discoveries of 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wiWjLCmhY90",
-                "duration": 3396,
-                "title": "Brian Cox - The Most Mysterious Facts About The Universe",
-                "skip": [],
-                "skip_checked": 1793566524
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=B7ALvpQ0wsk",
-                "duration": 3571,
-                "title": "Everything and Nothing: Everything | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=CNywxo7xZ_I",
                 "duration": 2623,
                 "title": "Understanding Science’s Great Mysteries | BBC Earth Science",
                 "skip": [],
                 "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=4wQSwNvVI5I",
-                "duration": 3039,
-                "title": "The Endless Mysteries of the Universe! | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=NEHssvf9goQ",
-                "duration": 3020,
-                "title": "The Most Bizarre Exoplanets We've Ever Found",
-                "skip": [
-                    [
-                        2973.0,
-                        3019.4
-                    ]
-                ],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=dZBBcfvXutg",
-                "duration": 3795,
-                "title": "Invisible Forces that Shape Our Reality ⚛️ How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=FwpPrG7_fXw",
-                "duration": 4971,
-                "title": "The Most Unusual Planets in the Universe | Space Documentary 2024",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8Sl8m5-Tutk",
-                "duration": 865,
-                "title": "Journey Into Space 🪐 | Spaced Out FULL Compilation | Nat Geo Kids Compilation | @natgeokids",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8NIwXWwKOpw",
-                "duration": 413,
-                "title": "New Dwarf Planet Hiding in Our Solar System? | NOVA | PBS",
-                "skip": [],
-                "skip_checked": 1793917727
             },
             {
                 "url": "https://www.youtube.com/watch?v=E8ZbDrxSMX0",
@@ -332,25 +309,18 @@
                 "skip_checked": 1794875754
             },
             {
+                "url": "https://www.youtube.com/watch?v=R_y3lB0lNmo",
+                "duration": 2815,
+                "title": "A Traveler's Guide to the Planets Full Episode | Saturn | @natgeokids",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=R0QpE-0fMS8",
                 "duration": 3731,
                 "title": "Exploring the Most Extreme World in the Solar System | Space Documentary",
                 "skip": [],
                 "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Mz86UFPMC20",
-                "duration": 4190,
-                "title": "The Beginning and End of the Universe | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1793566524
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=1Ul2tR7qxqM",
-                "duration": 1284,
-                "title": "Everything Discovered By The James Webb Space Telescope (since launch)",
-                "skip": [],
-                "skip_checked": 1793917727
             },
             {
                 "url": "https://www.youtube.com/watch?v=cwrKZ1X9xrA",
@@ -360,11 +330,102 @@
                 "skip_checked": 1794875754
             },
             {
+                "url": "https://www.youtube.com/watch?v=4wQSwNvVI5I",
+                "duration": 3039,
+                "title": "The Endless Mysteries of the Universe! | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8Sl8m5-Tutk",
+                "duration": 865,
+                "title": "Journey Into Space 🪐 | Spaced Out FULL Compilation | Nat Geo Kids Compilation | @natgeokids",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=yBWhJyeprb4",
+                "duration": 4485,
+                "title": "Where Did Our Universe Really Come From? | For Sleep, No AI Documentary",
+                "skip": [],
+                "skip_checked": 1794875754
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=s4-uI7jFq6I",
+                "duration": 5126,
+                "title": "Searching For Aliens and Our Place in the Universe | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NxAoH_CPMdE",
+                "duration": 3644,
+                "title": "Pluto Is Alive? | NASA’s Assumptions Overturned | Space Documentary",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iqJjTeYv5-M",
+                "duration": 3509,
+                "title": "Everything You Want to Know About Planets | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1Ul2tR7qxqM",
+                "duration": 1284,
+                "title": "Everything Discovered By The James Webb Space Telescope (since launch)",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=uSjZOBDOoaM",
                 "duration": 4451,
                 "title": "The Six Numbers Physics Can't Explain| Quantum Space Documentary 2026",
                 "skip": [],
                 "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Vw0ADzl19Uk",
+                "duration": 2731,
+                "title": "Brian Cox – The Multiverse Theory That Changes Everything",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wkQuOrsgVGY",
+                "duration": 3930,
+                "title": "Eight Wonders Of Our Solar System | The Planets | BBC Earth Science",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=SLrBcD9b5f0",
+                "duration": 3118,
+                "title": "Steps To The Future: Are We Alone In The Universe? | Free Documentary Space",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=I03QDPrr-q4",
+                "duration": 3620,
+                "title": "Brian Cox - 1 hour of Interesting Facts About the Universe",
+                "skip": [],
+                "skip_checked": 1794875754
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=uBJeOvWqNkg",
+                "duration": 3915,
+                "title": "The Mysteries Behind Our Solar System's Majestic Planets | The Planets | BBC Earth Science",
+                "skip": [],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qL82oM0qqDU",
+                "duration": 3181,
+                "title": "Cosmic Flows: Mapping An Infinite Universe | Free Documentary Space",
+                "skip": [],
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=4XVgg8bJjiU",
@@ -379,58 +440,16 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=NxAoH_CPMdE",
-                "duration": 3644,
-                "title": "Pluto Is Alive? | NASA’s Assumptions Overturned | Space Documentary",
+                "url": "https://www.youtube.com/watch?v=8NIwXWwKOpw",
+                "duration": 413,
+                "title": "New Dwarf Planet Hiding in Our Solar System? | NOVA | PBS",
                 "skip": [],
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=R_y3lB0lNmo",
-                "duration": 2815,
-                "title": "A Traveler's Guide to the Planets Full Episode | Saturn | @natgeokids",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=JmPRRZd1KrM",
-                "duration": 3716,
-                "title": "Before Life, Before Oceans - The Birth of Planet Earth | Space Documentary",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wkQuOrsgVGY",
-                "duration": 3930,
-                "title": "Eight Wonders Of Our Solar System | The Planets | BBC Earth Science",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=yBWhJyeprb4",
-                "duration": 4485,
-                "title": "Where Did Our Universe Really Come From? | For Sleep, No AI Documentary",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=uBJeOvWqNkg",
-                "duration": 3915,
-                "title": "The Mysteries Behind Our Solar System's Majestic Planets | The Planets | BBC Earth Science",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=iqJjTeYv5-M",
-                "duration": 3509,
-                "title": "Everything You Want to Know About Planets | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=HPA4z4K_DX0",
-                "duration": 3250,
-                "title": "Space Is Way Scarier Than You Think | Space Documentary 2026",
+                "url": "https://www.youtube.com/watch?v=arlacVuujEI",
+                "duration": 1612,
+                "title": "What Does Brian Cox Believe Created The Universe?  |  FULL DOCUMENTARY",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -438,6 +457,25 @@
                 "url": "https://www.youtube.com/watch?v=1pE_8jbDA_4",
                 "duration": 2814,
                 "title": "Strangest planets - exoplanets documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NiVGpee8M7s",
+                "duration": 1885,
+                "title": "What Voyager 1 Found Beyond the Edge of Our Solar System",
+                "skip": [
+                    [
+                        253.8,
+                        337.7
+                    ]
+                ],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=JmPRRZd1KrM",
+                "duration": 3716,
+                "title": "Before Life, Before Oceans - The Birth of Planet Earth | Space Documentary",
                 "skip": [],
                 "skip_checked": 1793917727
             },
@@ -454,74 +492,11 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=c08Zzc0xepI",
-                "duration": 2667,
-                "title": "The Universe: New Evidence of Parallel Worlds (S3, E2) | Full Episode | History",
+                "url": "https://www.youtube.com/watch?v=Mz86UFPMC20",
+                "duration": 4190,
+                "title": "The Beginning and End of the Universe | How the Universe Works | Science Channel",
                 "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jAC5e5Hvymc",
-                "duration": 4516,
-                "title": "What Is Holding Every Galaxy Together? | Quantum Physics Documentary 2026",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Z6SHxAYpohE",
-                "duration": 4133,
-                "title": "The Biggest Mystery in the Universe - Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=TK_r1GraMSg",
-                "duration": 1320,
-                "title": "Mysteries of the Universe | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=5PU-9tXFrJQ",
-                "duration": 3856,
-                "title": "The Universe's Biggest Stars ☀️⭐️ How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=sPw3RSpzQc4",
-                "duration": 5298,
-                "title": "Why No One Has Ever Experienced Dying | Quantum Physics Documentary",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ix_kg65xO3I",
-                "duration": 1572,
-                "title": "Will humans Ever Be Able to Travel to Another Star? | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=oQSr8-doBb0",
-                "duration": 721,
-                "title": "The End of Voyager 1: NASA’s Difficult Decision",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=TygvEAA4NgM",
-                "duration": 3086,
-                "title": "The Most Bizarre Exoplanets Ever Discovered | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=T663g9hY2o4",
-                "duration": 2656,
-                "title": "How AI & Physics Are Unlocking the Truth (Full Episode) | UFOs: Investigating the Unknown | Nat Geo",
-                "skip": [],
-                "skip_checked": 1794875754
+                "skip_checked": 1793566524
             },
             {
                 "url": "https://www.youtube.com/watch?v=5BNPeFHU7QQ",
@@ -536,100 +511,25 @@
                 "skip_checked": 1795825161
             },
             {
-                "url": "https://www.youtube.com/watch?v=I03QDPrr-q4",
-                "duration": 3620,
-                "title": "Brian Cox - 1 hour of Interesting Facts About the Universe",
+                "url": "https://www.youtube.com/watch?v=HPA4z4K_DX0",
+                "duration": 3250,
+                "title": "Space Is Way Scarier Than You Think | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jAC5e5Hvymc",
+                "duration": 4516,
+                "title": "What Is Holding Every Galaxy Together? | Quantum Physics Documentary 2026",
                 "skip": [],
                 "skip_checked": 1794875754
             },
             {
-                "url": "https://www.youtube.com/watch?v=qGmVAZu3AuM",
-                "duration": 2976,
-                "title": "An Epic Journey Around The Milky Way | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=arlacVuujEI",
-                "duration": 1612,
-                "title": "What Does Brian Cox Believe Created The Universe?  |  FULL DOCUMENTARY",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ZkA8ppNE_nc",
-                "duration": 3126,
-                "title": "The Star That Destroys Everything — The Biggest Star Ever Found  | Space Documentary",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=nAlCB3fB6W4",
-                "duration": 2597,
-                "title": "Oumuamua - A mysterious object from another star | DW Documentary",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=s4-uI7jFq6I",
-                "duration": 5126,
-                "title": "Searching For Aliens and Our Place in the Universe | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DX3tn_ADw0M",
-                "duration": 3611,
-                "title": "Brian Cox- The Fermi Paradox Will Change How You See The Universe",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=SLrBcD9b5f0",
-                "duration": 3118,
-                "title": "Steps To The Future: Are We Alone In The Universe? | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=o6mRLwyDFDY",
-                "duration": 2577,
-                "title": "The Artemis Program: Return to the Moon | Free Documentary Space",
+                "url": "https://www.youtube.com/watch?v=c08Zzc0xepI",
+                "duration": 2667,
+                "title": "The Universe: New Evidence of Parallel Worlds (S3, E2) | Full Episode | History",
                 "skip": [],
                 "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WiKt9FO4jTA",
-                "duration": 3937,
-                "title": "TRAPPIST-1: The Seven-Planet System That Challenges Astronomy | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=isdLel273rQ",
-                "duration": 681,
-                "title": "The Paradox of an Infinite Universe",
-                "skip": [
-                    [
-                        574.2,
-                        667.0
-                    ]
-                ],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GSBN4ctRwoI",
-                "duration": 3170,
-                "title": "The Universe's SECRET Weapons and How they Affect Earth! | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=vVHsvvySwfY",
-                "duration": 1561,
-                "title": "BepiColombo Discovered Something Scientists Never Expected at Mercury",
-                "skip": [],
-                "skip_checked": 1794875754
             },
             {
                 "url": "https://www.youtube.com/watch?v=tiGHASY-1f4",
@@ -639,37 +539,27 @@
                 "skip_checked": 1793917727
             },
             {
-                "url": "https://www.youtube.com/watch?v=-PX0CtMF7ko",
-                "duration": 3794,
-                "title": "Dark Matter and Dark Energy | How the Universe Works | Science Channel",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=hh7wfElw4g0",
-                "duration": 1367,
-                "title": "VOYAGER 1: The Story of the Next 10 Trillion Years | 4K",
+                "url": "https://www.youtube.com/watch?v=pZh5BWCNmmE",
+                "duration": 2397,
+                "title": "Uranus: The Weirdest Planet in the Solar System",
                 "skip": [
                     [
-                        1345.0,
-                        1355.1
+                        533.5,
+                        619.8
+                    ],
+                    [
+                        2357.7,
+                        2396.1
                     ]
                 ],
-                "skip_checked": 1794875754
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=b0Is41R2d4k",
-                "duration": 3796,
-                "title": "Strangest Planets | Space Documentary 2026",
+                "url": "https://www.youtube.com/watch?v=BBFNKF_EeJ4",
+                "duration": 2556,
+                "title": "Black Holes: The Ultimate Mystery of the Universe | Strip the Cosmos | Free Documentary Space",
                 "skip": [],
                 "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=hrC5LMRgh_o",
-                "duration": 4481,
-                "title": "Nobody Has Solved These 7 Quantum Paradoxes | Quantum Physics Documentary 2026",
-                "skip": [],
-                "skip_checked": 1793917727
             },
             {
                 "url": "https://www.youtube.com/watch?v=VLVNni--Q2M",
@@ -679,6 +569,13 @@
                 "skip_checked": 1794875754
             },
             {
+                "url": "https://www.youtube.com/watch?v=TK_r1GraMSg",
+                "duration": 1320,
+                "title": "Mysteries of the Universe | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=H7iWCrXbmqY",
                 "duration": 3121,
                 "title": "Collisions: Life and Death From Outer Space ✦ The Secrets of the Universe 🪐",
@@ -686,23 +583,151 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=2lys3cyLbyk",
-                "duration": 4928,
-                "title": "These Planets Shouldn’t Exist… But They Do - Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1794875754
+                "url": "https://www.youtube.com/watch?v=c8dfuXDGbB4",
+                "duration": 2689,
+                "title": "This New Theory of Everything Will Change How You See the Universe",
+                "skip": [
+                    [
+                        175.5,
+                        205.4
+                    ],
+                    [
+                        469.3,
+                        554.8
+                    ]
+                ],
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=IgFcU02FpM4",
-                "duration": 361,
-                "title": "Why Is Space Black? | Space Video | The Dr Binocs Show | Peekaboo Kidz",
+                "url": "https://www.youtube.com/watch?v=-PX0CtMF7ko",
+                "duration": 3794,
+                "title": "Dark Matter and Dark Energy | How the Universe Works | Science Channel",
                 "skip": [],
-                "skip_checked": 1794875754
+                "skip_checked": 1794522652
             },
             {
-                "url": "https://www.youtube.com/watch?v=BaOb-iB06SY",
-                "duration": 1223,
-                "title": "Something Was Here Before Us… And Scientists Are Shocked by What the Universe Is Hiding",
+                "url": "https://www.youtube.com/watch?v=GSBN4ctRwoI",
+                "duration": 3170,
+                "title": "The Universe's SECRET Weapons and How they Affect Earth! | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=hlooGiqHpE8",
+                "duration": 2479,
+                "title": "What NASA Knows About Mars | Ancient Aliens",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=SLmWY_ycFUA",
+                "duration": 2665,
+                "title": "Uncovering the Secrets of the Sun (Full Episode) | National Geographic",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Z7AECr2EeYg",
+                "duration": 2202,
+                "title": "Mars: All About The Red Planet | BBC Earth Science",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=5PU-9tXFrJQ",
+                "duration": 3856,
+                "title": "The Universe's Biggest Stars ☀️⭐️ How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZkA8ppNE_nc",
+                "duration": 3126,
+                "title": "The Star That Destroys Everything — The Biggest Star Ever Found  | Space Documentary",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DX3tn_ADw0M",
+                "duration": 3611,
+                "title": "Brian Cox- The Fermi Paradox Will Change How You See The Universe",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OlZ0WPrf0VY",
+                "duration": 1911,
+                "title": "Unsolved Mysteries Of The Milky Way | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=5pJ-8s7fkFY",
+                "duration": 3695,
+                "title": "Blackholes, Aliens, and the Sun! | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=x7okwqx-uaM",
+                "duration": 2614,
+                "title": "Supermassive Black Holes: Where Space and Time Break Down | Strip the Cosmos | Space Documentary",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LFP5wgG5HgM",
+                "duration": 3279,
+                "title": "JWST’s Recent Images Are Even More Breathtaking",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Vi1e81dWUQU",
+                "duration": 3249,
+                "title": "What If an Asteroid Hit New York City? ☄️ How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GC7w_HFW64I",
+                "duration": 1686,
+                "title": "Space power struggle: Is a new space race looming? | DW Documentary",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=xREekltR7lo",
+                "duration": 3567,
+                "title": "The Planets that Shape Our Solar System | How the Universe Works | Science Channel",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FwpPrG7_fXw",
+                "duration": 4971,
+                "title": "The Most Unusual Planets in the Universe | Space Documentary 2024",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WiKt9FO4jTA",
+                "duration": 3937,
+                "title": "TRAPPIST-1: The Seven-Planet System That Challenges Astronomy | Space Documentary 2026",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OT6XUHVyuHw",
+                "duration": 3191,
+                "title": "Solar Storms: Humanity’s Biggest Threat? | FULL DOCUMENTARY ABC Original",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=nAlCB3fB6W4",
+                "duration": 2597,
+                "title": "Oumuamua - A mysterious object from another star | DW Documentary",
                 "skip": [],
                 "skip_checked": 1794875754
             },
@@ -714,35 +739,28 @@
                 "skip_checked": 1794875754
             },
             {
-                "url": "https://www.youtube.com/watch?v=ph-hRRw2KSM",
-                "duration": 3604,
-                "title": "The Moon 2026: Humanity Returns",
+                "url": "https://www.youtube.com/watch?v=o6mRLwyDFDY",
+                "duration": 2577,
+                "title": "The Artemis Program: Return to the Moon | Free Documentary Space",
+                "skip": [],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IgFcU02FpM4",
+                "duration": 361,
+                "title": "Why Is Space Black? | Space Video | The Dr Binocs Show | Peekaboo Kidz",
                 "skip": [],
                 "skip_checked": 1794875754
             },
             {
-                "url": "https://www.youtube.com/watch?v=ZtOFXHN8rn4",
-                "duration": 349,
-                "title": "The Latest Space Discoveries of June 2026 That Are Changing Astronomy | 4K",
+                "url": "https://www.youtube.com/watch?v=bnvDdsKOWFk",
+                "duration": 4807,
+                "title": "Is Time Travel Possible In Our Universe | Space Documentary 2025",
                 "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BBFNKF_EeJ4",
-                "duration": 2556,
-                "title": "Black Holes: The Ultimate Mystery of the Universe | Strip the Cosmos | Free Documentary Space",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=m4-1IpwdItY",
-                "duration": 3258,
-                "title": "The Most Terrifying Planets in the Universe | Space Documentary 2026",
-                "skip": [],
-                "skip_checked": 1794875754
+                "skip_checked": 1795993067
             }
         ],
         "search_query": "space astronomy documentary",
-        "last_refreshed": 1794875746
+        "last_refreshed": 1795993054
     }
 }

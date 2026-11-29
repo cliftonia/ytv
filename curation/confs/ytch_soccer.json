@@ -7,60 +7,191 @@
         "stream_rotation": "clock",
         "streams": [
             {
-                "url": "https://www.youtube.com/watch?v=iXTg27Lenug",
-                "duration": 1063,
-                "title": "Los Angeles Chargers vs Baltimore Ravens Game Highlights | 2026 NFL Season Week 10",
+                "url": "https://www.youtube.com/watch?v=8s9Xn8TZc2U",
+                "duration": 507,
+                "title": "South Carolina vs. Clemson Game Highlights | 2026 ACC Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MafaSaRZiBg",
+                "duration": 700,
+                "title": "Denver Broncos vs. Pittsburgh Steelers Game Highlights | NFL 2026 Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=XCIFxOf4Pno",
+                "duration": 724,
+                "title": "Columbus Crew vs. Inter Miami CF | Full Match Highlights | 2026 Audi MLS Cup Playoffs",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=W8dlp3KW5OY",
+                "duration": 1359,
+                "title": "Louisville Cardinals vs. Kentucky Wildcats | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6mDrkExeNSY",
+                "duration": 1114,
+                "title": "Chicago Bears vs. Detroit Lions Thanksgiving Day Game Highlights | 2026 NFL Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=__40m4hxmdA",
+                "duration": 758,
+                "title": "Green Bay Packers vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=41LV2X8Ksdg",
+                "duration": 641,
+                "title": "Real Madrid vs Malaga 4-0 All Goals and Football Highlights 2026 HD",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=C3ZJX7on7OE",
+                "duration": 907,
+                "title": "Cincinnati Bengals vs Washington Commanders Game Highlights | 2026 NFL Season Week 11",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wCJF-wBqM7A",
+                "duration": 799,
+                "title": "UCF vs Colorado - FULL GAME HIGHLIGHTS | November 28, 2026 BIG 12 College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jXmdND-z0_8",
+                "duration": 1042,
+                "title": "Philadelphia Eagles vs. Dallas Cowboys Thanksgiving Day Game Highlights | 2026 NFL Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=E3uo8z5P29Y",
+                "duration": 702,
+                "title": "Cristiano Ronaldo Scores Twice! | Portugal v Uzbekistan | 2026 FIFA World Cup EXTENDED HIGHLIGHTS",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ISIuQbfqmO8",
+                "duration": 1257,
+                "title": "IRON BOWL: Auburn Tigers vs. Alabama Crimson Tide | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=yUuEOpR9yEE",
+                "duration": 1843,
+                "title": "South Carolina Gamecocks vs. Clemson Tigers | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WDYynoHb2Bs",
+                "duration": 780,
+                "title": "Kansas City Chiefs vs Buffalo Bills Thanksgiving Day Game Highlights | 2026 NFL Season Week 12",
+                "skip": [
+                    [
+                        16.0,
+                        24.3
+                    ]
+                ],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ymr9iF5Kavo",
+                "duration": 1240,
+                "title": "Mississippi State vs. Ole Miss | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZUNIU9wILqw",
+                "duration": 686,
+                "title": "Manchester United v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=VFJ5DTTNN9A",
+                "duration": 991,
+                "title": "Jacksonville Jaguars vs. New York Giants Game Highlights | NFL 2026 Season Week 11",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ceMTl2eqYDA",
+                "duration": 873,
+                "title": "Minnesota Vikings vs San Francisco 49ers Game Highlights | 2026 NFL Season Week 11 Mexico City Game",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=PrKNrnTT8ew",
+                "duration": 453,
+                "title": "Real Madrid Vs PSV Extended Highlights | UEFA Champions League 2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=x3uGRe2gMMY",
+                "duration": 2405,
+                "title": "France vs. Brazil EXTENDED HIGHLIGHTS [March 26, 2026] | ESPN FC",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-3QfTbjQM1g",
+                "duration": 556,
+                "title": "Brazil Vs Japan Extended Highlights | FIFA Friendly Match 2026",
                 "skip": [],
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=aVnJuKA8fSw",
-                "duration": 788,
-                "title": "Germany vs Netherlands Highlights | UEFA Nations League",
+                "url": "https://www.youtube.com/watch?v=Avdf5AnKaFc",
+                "duration": 862,
+                "title": "Tennessee Titans vs Jacksonville Jaguars Game Highlights | 2026 NFL Season Week 12",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=2vwjrJF6RxQ",
-                "duration": 864,
-                "title": "Seattle Seahawks vs Las Vegas Raiders Game Highlights | 2026 NFL Season Week 10",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LO2tQ3yo9Cc",
-                "duration": 313,
-                "title": "Germany vs Netherlands Highlights | UEFA Nations League 2026/27",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IeXG9UkMiI0",
-                "duration": 1010,
-                "title": "Kansas City Chiefs vs Atlanta Falcons Game Highlights | 2026 NFL Season Week 10",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=pSGcCPMQGdA",
-                "duration": 902,
-                "title": "USC vs Indiana - FULL GAME HIGHLIGHTS | November 14, 2026 BIG 10 Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rBJmWAPjYYg",
-                "duration": 299,
-                "title": "RLWC 2026 | Australia Kangaroos v New Zealand Kiwis | Match Highlights | Final",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WCDi1sj1FXM",
+                "url": "https://www.youtube.com/watch?v=mTZRSq3s0T0",
                 "duration": 629,
-                "title": "New Zealand v India | International Friendly Match Highlights | 15 November 2026",
+                "title": "England vs Spain INSANE 5-Goal Thriller! 🤯| 2026 UEFA Nations League | Highlights",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=c3bQO4dsAm8",
+                "duration": 481,
+                "title": "Arsenal vs Manchester City | All Goals & Highlights | Premier League 2026/27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=u_JEmTLUBng",
+                "duration": 636,
+                "title": "HIGHLIGHTS | Kerala Blasters Hold Off a Late Goa Fightback | FCG vs KBFC | MG ISL 2026-27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bzX2maMeGuw",
+                "duration": 630,
+                "title": "Boston College vs. Miami Game Highlights | 2026 ACC Football",
+                "skip": [],
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=u9ggzabBnEo",
@@ -70,16 +201,100 @@
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=qAXGD0Me5WU",
+                "url": "https://www.youtube.com/watch?v=MniuE5vS8Mg",
+                "duration": 564,
+                "title": "Florida vs. Florida State Game Highlights | 2026 ACC Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jKmUSSkYVYk",
+                "duration": 592,
+                "title": "Nottingham Forest 3-2 Chelsea | HIGHLIGHTS - Extended | Premier League 2026/27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
+                "duration": 1046,
+                "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7FO9vPbudn4",
+                "duration": 578,
+                "title": "Chelsea 1-4 Leeds Utd | HIGHLIGHTS - Extended | Premier League 2026/27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=0tNQcp_AkEQ",
                 "duration": 696,
-                "title": "New Zealand v India | International Friendly Match Highlights | 12 November 2026",
+                "title": "Everton v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=eXELoC3-FGE",
+                "duration": 648,
+                "title": "BYU vs Cincinnati | FULL GAME HIGHLIGHTS | BYU FOOTBALL",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WCDi1sj1FXM",
+                "duration": 629,
+                "title": "New Zealand v India | International Friendly Match Highlights | 15 November 2026",
                 "skip": [],
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=dX-8SadWf_w",
-                "duration": 599,
-                "title": "Chargers vs. Ravens Full Game Highlights | 2026 Week 10",
+                "url": "https://www.youtube.com/watch?v=VHEebuVORyY",
+                "duration": 480,
+                "title": "Washington vs Oregon - FULL GAME HIGHLIGHTS | November 28, 2026 BIG 10 College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=q_oHaSZLQ4Y",
+                "duration": 898,
+                "title": "New Orleans Saints vs. Cincinnati Bengals Game Highlights | NFL 2026 Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gu9ueHxEWIk",
+                "duration": 632,
+                "title": "Inter Miami CF vs. Columbus Crew | Full Match Highlights | 2026 Audi MLS Cup Playoffs",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MXCPu40WTug",
+                "duration": 712,
+                "title": "Nebraska vs Iowa - FULL GAME HIGHLIGHTS | November 27, 2026 BIG 10 College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=SEedAmiWXW0",
+                "duration": 633,
+                "title": "Philadelphia Union vs. New England Revolution | Full Match Highlights | 2026 Audi MLS Cup Playoffs",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wxAQZGgC-c4",
+                "duration": 569,
+                "title": "Oregon State vs. Fresno State Highlights 2026 Pac-12 College Football Game | The CW",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=9hbvNzp5qSI",
+                "duration": 903,
+                "title": "Pittsburgh Steelers vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 10",
                 "skip": [],
                 "skip_checked": 1794959000
             },
@@ -91,25 +306,11 @@
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=SUEqAb1hUm0",
-                "duration": 1637,
-                "title": "Ole Miss Rebels vs. Oklahoma Sooners | Full Game Highlights | ESPN College Football",
+                "url": "https://www.youtube.com/watch?v=PWphJLZ89e4",
+                "duration": 772,
+                "title": "Tampa Bay Buccaneers vs Detroit Lions Game Highlights | 2026 NFL Season Week 11",
                 "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9hbvNzp5qSI",
-                "duration": 903,
-                "title": "Pittsburgh Steelers vs Cincinnati Bengals Game Highlights | 2026 NFL Season Week 10",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_Uh4QCmxeDI",
-                "duration": 886,
-                "title": "Germany vs Netherlands 5-0 Highlights (UEFA Nations League 2026/27) Germany Netherlands",
-                "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=dIfN83Krivs",
@@ -119,88 +320,20 @@
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=XtfgwJani0E",
-                "duration": 311,
-                "title": "Wales v New Zealand | Match Highlights | Nations Championship",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=bLCBXvJn9eY",
-                "duration": 1464,
-                "title": "Tennessee Volunteers vs. Texas A&M Aggies | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=U6v1QEamzD8",
-                "duration": 1494,
-                "title": "Alabama Crimson Tide vs. Vanderbilt Commodores | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7UsUSgeGEqo",
-                "duration": 1062,
-                "title": "Washington Commanders vs New York Giants Highlights | 2026 NFL Season Week 10",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LjDhgwmm9DQ",
-                "duration": 365,
-                "title": "Brazil vs Singapore 7-0 HIGHLIGHTS 🇸🇬🇧🇷 INTERNATIONAL FRIENDLY 2026(1080p)(",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=l7-MlYGtDnw",
-                "duration": 1862,
-                "title": "NO. 11 FALLS 😱 Florida Gators vs. Kentucky Wildcats | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_TKitJd4W6I",
-                "duration": 734,
-                "title": "Belgium 4-1 Italy | #UNL quarter-finals secured! | #REDDEVILS",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-3QfTbjQM1g",
-                "duration": 556,
-                "title": "Brazil Vs Japan Extended Highlights | FIFA Friendly Match 2026",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=hoMWvTHl29I",
-                "duration": 299,
-                "title": "Kansas City Chiefs vs. Atlanta Falcons Game Highlights | NFL 2026 Season - Week 10",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=OqlV6DDh94A",
-                "duration": 485,
-                "title": "Spain vs England 2-3| Match Highlights & All Goals | resumen España Inglaterra UEFA Nations League",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=zxdJnIenKKA",
-                "duration": 1929,
-                "title": "Texas Longhorns vs. LSU Tigers | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qaq4Hv74_CY",
-                "duration": 1503,
-                "title": "Florida State Seminoles vs. Pitt Panthers | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
+                "url": "https://www.youtube.com/watch?v=fx-Xi51MNqU",
+                "duration": 1428,
+                "title": "Highlights | Semi Final 1 | Sri Lanka  'A' v India 'A' | DP World Men's Asia Cup Rising Stars 2026",
+                "skip": [
+                    [
+                        462.0,
+                        479.6
+                    ],
+                    [
+                        963.6,
+                        984.6
+                    ]
+                ],
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=j8XRNpYOsos",
@@ -210,95 +343,39 @@
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=h8m2JLD4fbQ",
-                "duration": 932,
-                "title": "Highlights | South Africa vs Bangladesh | 1st Test | Day 1 | Bangladesh tour of South Africa 2026",
+                "url": "https://www.youtube.com/watch?v=7W2JilziWqM",
+                "duration": 633,
+                "title": "Houston Dynamo FC vs. San Jose Earthquakes | Full Match Highlights | 2026 Audi MLS Cup Playoffs",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wdlsXc0by8U",
+                "duration": 977,
+                "title": "Baltimore Ravens vs. Carolina Panthers Game Highlights | 2026 NFL Season Week 11",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wzcOumJMY2g",
+                "duration": 299,
+                "title": "Chicago Bears Highlights vs. Detroit Lions | 2026 Regular Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ONX73PsPFD8",
+                "duration": 1053,
+                "title": "Green Bay Packers vs. New England Patriots Game Highlights | NFL 2026 Season Week 9",
                 "skip": [],
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=--WHDAoBqgo",
-                "duration": 494,
-                "title": "Cincinnati Bengals Vs. Pittsburgh Steelers WEEK 10 | Nov 15, 2026 |  Game Highlights | NFL Season",
+                "url": "https://www.youtube.com/watch?v=TAvO7hOMR70",
+                "duration": 796,
+                "title": "New Orleans Saints vs. Chicago Bears Game Highlights | NFL 2026 Season Week 11",
                 "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IrmYFFskfGA",
-                "duration": 297,
-                "title": "Argentina Vs Uruguay Highlights | IST Match After Messi Retired",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=H82sLvw_lcU",
-                "duration": 1128,
-                "title": "Chicago Bears vs Atlanta Falcons Game Highlights | 2026 NFL Season Week 6",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=lgLiXL-Qc-E",
-                "duration": 1470,
-                "title": "Duke Blue Devils vs. Miami Hurricanes | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LJRRMbR4BrE",
-                "duration": 979,
-                "title": "Cincinnati Bengals vs. Baltimore Ravens Game Highlights | 2026 NFL Season Week 7",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KFraLya5TBM",
-                "duration": 966,
-                "title": "Spain vs England 2-3 FULL HIGHLIGHTS 🇪🇸🏴 UEFA Nations League 2026/2027(1080p)",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=hsw0xmOZpoY",
-                "duration": 1722,
-                "title": "Memphis Tigers vs. South Florida Bulls | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Nm4yjf8SrBw",
-                "duration": 1174,
-                "title": "Spain vs England Live Score eFootball Game Highlights Nations League Football Match Today Lions",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Wb-pcRK-LH8",
-                "duration": 1031,
-                "title": "Dallas Cowboys vs. Indianapolis Colts Game Highlights | 2026 NFL Season Week 9",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qAuPabwIZdY",
-                "duration": 585,
-                "title": "BYU Women's Soccer vs Baylor || Big 12 Tournament Championship || Full Game Highlights 2026",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=6PDASNSZQFI",
-                "duration": 1002,
-                "title": "San Francisco 49ers vs Atlanta Falcons Game Highlights | 2026 NFL Season Week 7",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=oM0Y3qX0Yj4",
-                "duration": 785,
-                "title": "NIGERIA🇳🇬 VS 🇹🇿TANZANIA (3-1)-MATCH HIGHLIGHTS & GOALS-2026 AFCON QUALIFIERS",
-                "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=fZ27uy5PB7I",
@@ -308,6 +385,27 @@
                 "skip_checked": 1794002085
             },
             {
+                "url": "https://www.youtube.com/watch?v=b-v0LSXa6vA",
+                "duration": 241,
+                "title": "Sporting vs Manchester United Highlights | UEFA Champions League 2026/27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8oWgHgf_c_w",
+                "duration": 907,
+                "title": "Tennessee Titans vs Dallas Cowboys Game Highlights | 2026 NFL Season Week 11",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RjklwQQifag",
+                "duration": 1426,
+                "title": "Kansas City Chiefs vs. Buffalo Bills - Extended Highlights | NFL 2026 Season Week 12",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=Urfce838vEc",
                 "duration": 1191,
                 "title": "New England Patriots vs Chicago Bears Game Highlights | 2026 NFL Season Week 7",
@@ -315,58 +413,16 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=hMRf0TEjcCM",
-                "duration": 357,
-                "title": "Italy vs France Highlights | UEFA Nations League 2026/27",
+                "url": "https://www.youtube.com/watch?v=uJUN2WCrxuU",
+                "duration": 1417,
+                "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=sNQJenFh30k",
-                "duration": 915,
-                "title": "Las Vegas Raiders vs. San Francisco 49ers Game Highlights | 2026 NFL Season Week 9",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=r3NBIs-ABLA",
-                "duration": 913,
-                "title": "Green Bay Packers vs Detroit Lions Game Highlights | 2026 NFL Season Week 7",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=CpkujKwL7d4",
-                "duration": 939,
-                "title": "Italy vs France Highlights | UEFA Nations League",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=40wesZPReUc",
-                "duration": 1078,
-                "title": "Philadelphia Eagles vs Washington Commanders Game Highlights | 2026 NFL Season Week 8",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=TEA-phM1XMU",
-                "duration": 441,
-                "title": "Germany 5 - Netherlands 0 | Highlights | UEFA Nations League 2026/27",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GbN4hCxlSmM",
-                "duration": 1249,
-                "title": "Auburn Tigers vs. Mississippi State Bulldogs | Full Game Highlights | ESPN College Football",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2_ruHrqYSI4",
-                "duration": 997,
-                "title": "Buffalo Bills vs Minnesota Vikings Highlights | 2026 NFL Season Week 9",
+                "url": "https://www.youtube.com/watch?v=7UsUSgeGEqo",
+                "duration": 1062,
+                "title": "Washington Commanders vs New York Giants Highlights | 2026 NFL Season Week 10",
                 "skip": [],
                 "skip_checked": 1794959000
             },
@@ -378,88 +434,53 @@
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=_tkkFK0248w",
-                "duration": 1045,
-                "title": "Cleveland Browns vs. Pittsburgh Steelers Game Highlights | NFL 2026 Week 8",
+                "url": "https://www.youtube.com/watch?v=E4M4HIAfJl4",
+                "duration": 814,
+                "title": "Indianapolis Colts vs Houston Texans Game Highlights | 2026 NFL Season Week 11",
                 "skip": [],
-                "skip_checked": 1794002085
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=cfpgrM5JfsQ",
-                "duration": 738,
-                "title": "Detroit Lions vs. Miami Dolphins Game Highlights | NFL 2026 Season Week 9",
+                "url": "https://www.youtube.com/watch?v=i13fzifkiE8",
+                "duration": 1037,
+                "title": "Las Vegas Raiders vs Denver Broncos Game Highlights | 2026 NFL Season Week 11",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=gUg9leCHXMY",
-                "duration": 648,
-                "title": "Czechia vs Spain Highlights | UEFA Nations League",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Tj71A_YItgE",
-                "duration": 839,
-                "title": "Kansas City Chiefs vs. Denver Broncos Game Highlights | NFL 2026 Season Week 8",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GP9zR_SKRr0",
-                "duration": 1345,
-                "title": "Buffalo Bills vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 5",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=pB59Bt0uklY",
-                "duration": 897,
-                "title": "Minnesota Vikings vs. Detroit Lions Game Highlights | NFL 2026 Season Week 8",
-                "skip": [],
-                "skip_checked": 1794002085
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=gdTWLJwstRY",
+                "url": "https://www.youtube.com/watch?v=7BVN8hKq56I",
                 "duration": 242,
-                "title": "Italy vs France 3-1 HIGHLIGHTS - Esposito Brace & Frattesi, Olise Goals! - UEFA Nations League 2026",
+                "title": "Sabah vs Barcelona Highlights | UEFA Champions League 2026/27",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=kXX4xq2el10",
-                "duration": 1011,
-                "title": "Arizona Cardinals vs. Los Angeles Rams Game Highlights | NFL 2026 Season Week 6",
+                "url": "https://www.youtube.com/watch?v=q59xYJlUmmU",
+                "duration": 339,
+                "title": "PSG vs Roma Highlights | UEFA Champions League 2026/27",
                 "skip": [],
-                "skip_checked": 1795569206
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=_4OJ6iu8K1I",
-                "duration": 878,
-                "title": "Cleveland Browns vs. Tennessee Titans Game Highlights | NFL 2026 Season Week 7",
+                "url": "https://www.youtube.com/watch?v=40wesZPReUc",
+                "duration": 1078,
+                "title": "Philadelphia Eagles vs Washington Commanders Game Highlights | 2026 NFL Season Week 8",
                 "skip": [],
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=ONX73PsPFD8",
-                "duration": 1053,
-                "title": "Green Bay Packers vs. New England Patriots Game Highlights | NFL 2026 Season Week 9",
+                "url": "https://www.youtube.com/watch?v=9ORFm2xTKNs",
+                "duration": 751,
+                "title": "Pittsburgh Steelers vs. Philadelphia Eagles Game Highlights | 2026 NFL Season Week 11",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=IFMku2Sz3bA",
-                "duration": 909,
-                "title": "Cincinnati Bengals vs. Atlanta Falcons Game Highlights | 2026 NFL Season Week 9",
+                "url": "https://www.youtube.com/watch?v=WwsNx--B79g",
+                "duration": 766,
+                "title": "Arizona Cardinals vs Kansas City Chiefs Game Highlights | 2026 NFL Season Week 11",
                 "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=R7zUguz0Aag",
-                "duration": 841,
-                "title": "Indianapolis Colts vs. Jacksonville Jaguars Game Highlights | NFL 2026 Week 8",
-                "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=O1fZ6Zkabgc",
@@ -469,51 +490,30 @@
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=SQXU72lAcB4",
-                "duration": 550,
-                "title": "Türkiye vs Belgium Highlights | UEFA Nations League",
+                "url": "https://www.youtube.com/watch?v=Nv7EdZRG6HQ",
+                "duration": 634,
+                "title": "Congo DR v Uzbekistan | EXTENDED MATCH HIGHLIGHTS | 2026 FIFA World Cup",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=qS-NKMa7LV8",
-                "duration": 486,
-                "title": "Bafana Bafana vs Kenya | Afcon Qualifiers | Highlights and Goals | South Africa vs Kenya",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=B1hjRUzIduc",
-                "duration": 1122,
-                "title": "San Francisco 49ers vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 5",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-fuyn2BZZAI",
-                "duration": 940,
-                "title": "Las Vegas Raiders vs. New York Jets Game Highlights | NFL 2026 Season Week 8",
+                "url": "https://www.youtube.com/watch?v=pB59Bt0uklY",
+                "duration": 897,
+                "title": "Minnesota Vikings vs. Detroit Lions Game Highlights | NFL 2026 Season Week 8",
                 "skip": [],
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=wlsz9L78_o8",
-                "duration": 807,
-                "title": "New York Jets vs. Kansas City Chiefs Game Highlights | NFL 2026 Season Week 9",
+                "url": "https://www.youtube.com/watch?v=H82sLvw_lcU",
+                "duration": 1128,
+                "title": "Chicago Bears vs Atlanta Falcons Game Highlights | 2026 NFL Season Week 6",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=d6wKdU-5kME",
-                "duration": 1060,
-                "title": "Green Bay Packers vs. Minnesota Vikings Game Highlights | NFL 2026 Season Week 1",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=04k2ARJ05UU",
-                "duration": 1013,
-                "title": "Houston Texans vs. Los Angeles Chargers Game Highlights | NFL 2026 Season Week 9",
+                "url": "https://www.youtube.com/watch?v=2_ruHrqYSI4",
+                "duration": 997,
+                "title": "Buffalo Bills vs Minnesota Vikings Highlights | 2026 NFL Season Week 9",
                 "skip": [],
                 "skip_checked": 1794959000
             },
@@ -525,46 +525,130 @@
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=EL-uDgYSYlI",
-                "duration": 1422,
-                "title": "Los Angeles Rams vs Denver Broncos Game Highlights | 2026 NFL Season Week 3",
+                "url": "https://www.youtube.com/watch?v=F69kepglAY0",
+                "duration": 919,
+                "title": "Miami Dolphins vs. Buffalo Bills Game Highlights | NFL 2026 Season Week 11",
                 "skip": [],
-                "skip_checked": 1793566524
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=lGnOFwQPXD4",
-                "duration": 565,
-                "title": "Atlanta Falcons vs. Tampa Bay Buccaneers Game Highlights | NFL 2026 Week 8",
+                "url": "https://www.youtube.com/watch?v=FsALKPLvE6g",
+                "duration": 562,
+                "title": "Chelsea 2-0 Man Utd | HIGHLIGHTS - Extended | Premier League 2026/27",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=hyEng1b5j8o",
+                "duration": 951,
+                "title": "New England Patriots vs. Seattle Seahawks Game Highlights Week 1 | NFL 2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Tj71A_YItgE",
+                "duration": 839,
+                "title": "Kansas City Chiefs vs. Denver Broncos Game Highlights | NFL 2026 Season Week 8",
                 "skip": [],
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=yidVkmPmxcU",
-                "duration": 1193,
-                "title": "Cleveland Browns vs. New Orleans Saints Game Highlights | 2026 NFL Season Week 9",
+                "url": "https://www.youtube.com/watch?v=OQyi-t9ynNM",
+                "duration": 2016,
+                "title": "🔴 Arsenal vs Manchester City 2-2 | HIGHLIGHTS & GOALS | EPL Premier League 2026 | eFootball PES 21",
                 "skip": [],
-                "skip_checked": 1794959000
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=eyM7QUODW6c",
-                "duration": 861,
-                "title": "Kansas City Chiefs vs. Miami Dolphins Game Highlights | NFL 2026 Season Week 3",
+                "url": "https://www.youtube.com/watch?v=TyVh8GoGpVU",
+                "duration": 704,
+                "title": "Philadelphia Eagles VS Dallas Cowboys | WEEK 12 Highlights",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6Hdk00wyWZk",
+                "duration": 852,
+                "title": "Dallas Cowboys vs Philadelphia Eagles Game Highlights | 2026 NFL Season Week 7",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GP9zR_SKRr0",
+                "duration": 1345,
+                "title": "Buffalo Bills vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 5",
                 "skip": [],
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=kDTsaLsawAA",
-                "duration": 576,
-                "title": "Michigan State Spartans vs. Michigan Wolverines | COLLEGE FOOTBALL HIGHLIGHTS | 11/7/2026",
+                "url": "https://www.youtube.com/watch?v=WyJJGWj09To",
+                "duration": 950,
+                "title": "Liverpool v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 11/22/2026",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qAXGD0Me5WU",
+                "duration": 696,
+                "title": "New Zealand v India | International Friendly Match Highlights | 12 November 2026",
                 "skip": [],
                 "skip_checked": 1794959000
             },
             {
-                "url": "https://www.youtube.com/watch?v=Z5w0O7Jprdk",
-                "duration": 837,
-                "title": "Los Angeles Chargers vs Los Angeles Rams Game Highlights | 2026 NFL Season Week 8",
+                "url": "https://www.youtube.com/watch?v=9R8P93W2iKE",
+                "duration": 979,
+                "title": "Dallas Cowboys vs New York Giants Game Highlights | NFL 2026 Season Week 1",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=C9sL5j_iUiE",
+                "duration": 900,
+                "title": "San Francisco 49ers vs Los Angeles Rams Game Highlights | 2026 Week 1 Melbourne Game",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=_tkkFK0248w",
+                "duration": 1045,
+                "title": "Cleveland Browns vs. Pittsburgh Steelers Game Highlights | NFL 2026 Week 8",
                 "skip": [],
                 "skip_checked": 1794002085
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LJRRMbR4BrE",
+                "duration": 979,
+                "title": "Cincinnati Bengals vs. Baltimore Ravens Game Highlights | 2026 NFL Season Week 7",
+                "skip": [],
+                "skip_checked": 1794002085
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1P-l-ZspTac",
+                "duration": 890,
+                "title": "Houston vs West Virginia - FULL GAME HIGHLIGHTS | November 21, 2026 BIG 12 College Football",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=U6v1QEamzD8",
+                "duration": 1494,
+                "title": "Alabama Crimson Tide vs. Vanderbilt Commodores | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1794959000
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=zxdJnIenKKA",
+                "duration": 1929,
+                "title": "Texas Longhorns vs. LSU Tigers | Full Game Highlights | ESPN College Football",
+                "skip": [],
+                "skip_checked": 1794959000
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=B1hjRUzIduc",
+                "duration": 1122,
+                "title": "San Francisco 49ers vs Seattle Seahawks Game Highlights | 2026 NFL Season Week 5",
+                "skip": [],
+                "skip_checked": 1794522652
             },
             {
                 "url": "https://www.youtube.com/watch?v=OmJqJI7pJpI",
@@ -574,35 +658,21 @@
                 "skip_checked": 1794002085
             },
             {
-                "url": "https://www.youtube.com/watch?v=qJn2zHTs9BY",
-                "duration": 1189,
-                "title": "Pittsburgh Steelers vs Cleveland Browns Game Highlights | 2026 NFL Season Week 4",
+                "url": "https://www.youtube.com/watch?v=y1NZ--JmycU",
+                "duration": 1501,
+                "title": "Argentina vs. Iceland | Full Game Highlights | ESPN FC",
                 "skip": [],
-                "skip_checked": 1794002085
+                "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=N9qwPsA9FI0",
-                "duration": 765,
-                "title": "Los Angeles Rams vs. Washington Commanders Game Highlights | NFL 2026 Season Week 9",
+                "url": "https://www.youtube.com/watch?v=EDmkXqJYzKk",
+                "duration": 559,
+                "title": "CR7 Hits 988 & Felix’s Unreal Bicycle Kick! | Al Nassr Club v Al Sadd SC | Highlights ACL Elite™",
                 "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=TBVPzx6iB14",
-                "duration": 721,
-                "title": "No. 1 Miami vs. No. 11 Notre Dame | COLLEGE FOOTBALL HIGHLIGHTS | 11/7/2026",
-                "skip": [],
-                "skip_checked": 1794959000
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UH-pYLB0KQ4",
-                "duration": 956,
-                "title": "Kansas City Chiefs vs. Las Vegas Raiders Game Highlights | NFL 2026 Season Week 4",
-                "skip": [],
-                "skip_checked": 1794522652
+                "skip_checked": 1795993067
             }
         ],
         "search_query": "football match highlights",
-        "last_refreshed": 1794958966
+        "last_refreshed": 1795993045
     }
 }
