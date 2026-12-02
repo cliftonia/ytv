@@ -37,23 +37,6 @@
    "sub": "Action"
   },
   {
-   "number": 102,
-   "name": "Rakuten TV Action Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Action Movies UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Action",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "action-rakuten-tv"
-  },
-  {
    "number": 110,
    "name": "BET Comedy Movies",
    "kind": "live",
@@ -124,23 +107,6 @@
    },
    "block": "Movies",
    "sub": "Comedy"
-  },
-  {
-   "number": 114,
-   "name": "Rakuten TV Comedy Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://9be783d652cd4b099cf63e1dc134c4a3.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6181/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Comedy Movies UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Comedy",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "comedy-rakuten-tv"
   },
   {
    "number": 120,
@@ -214,23 +180,6 @@
    "sub": "Romance"
   },
   {
-   "number": 124,
-   "name": "Rakuten TV Romance Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://2c88ed8c4df9479aa0c7138dc42115e2.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6194/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Romance Movies UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Romance",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "romance-rakuten-tv"
-  },
-  {
    "number": 125,
    "name": "Spark TV",
    "kind": "live",
@@ -299,23 +248,6 @@
    },
    "block": "Movies",
    "sub": "Sci-Fi"
-  },
-  {
-   "number": 132,
-   "name": "Rakuten TV Sci-Fi UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://sci-fi-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6241/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Sci-Fi UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Sci-Fi",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "sci-fi-rakuten-tv"
   },
   {
    "number": 140,
@@ -420,24 +352,6 @@
    },
    "block": "Movies",
    "sub": "Family"
-  },
-  {
-   "number": 152,
-   "name": "Rakuten TV Family Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Family Movies UK",
-     "route": "us"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Family",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "family-rakuten-tv"
   },
   {
    "number": 160,
@@ -546,23 +460,6 @@
    },
    "block": "Movies",
    "sub": "Drama"
-  },
-  {
-   "number": 173,
-   "name": "Rakuten TV Drama Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://fee09fd665814f51b939b6d106cf5f66.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6093/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Drama Movies UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Drama",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "drama-rakuten-tv"
   },
   {
    "number": 180,
@@ -1134,23 +1031,6 @@
    "guide_id": "GBAJ400045P5"
   },
   {
-   "number": 244,
-   "name": "Rakuten Top Movies UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten Top Movies UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Movies – Mixed",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "top-movies-rakuten-tv"
-  },
-  {
    "number": 245,
    "name": "WBTV At the Movies",
    "kind": "live",
@@ -1362,23 +1242,6 @@
    },
    "block": "Movies",
    "sub": "Thriller"
-  },
-  {
-   "number": 265,
-   "name": "Rakuten TV Thrillers UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://thriller-rakuten-tv-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6482/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Thrillers UK"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Thriller",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "thriller-rakuten-tv"
   },
   {
    "number": 300,
@@ -1859,24 +1722,6 @@
    "guide_id": "400000059"
   },
   {
-   "number": 351,
-   "name": "More TV Sci-fi",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8",
-     "duration": 600,
-     "title": "More TV Sci-fi"
-    }
-   ],
-   "pluto": {
-    "id": "645e00d5d3fdde000829463a",
-    "region": "uk"
-   },
-   "block": "Series",
-   "sub": "Sci-Fi & Fantasy"
-  },
-  {
    "number": 352,
    "name": "Pluto TV Adventure",
    "kind": "live",
@@ -2196,24 +2041,6 @@
    "sub": "Drama"
   },
   {
-   "number": 371,
-   "name": "Stories by AMC",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://jmp2.uk/plu-62f2ce24f328e00007e7f55a.m3u8",
-     "duration": 600,
-     "title": "Stories by AMC"
-    }
-   ],
-   "pluto": {
-    "id": "62f2ce24f328e00007e7f55a",
-    "region": "us"
-   },
-   "block": "Series",
-   "sub": "Drama"
-  },
-  {
    "number": 380,
    "name": "Classic TV Drama",
    "kind": "live",
@@ -2353,24 +2180,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "US410000230"
-  },
-  {
-   "number": 391,
-   "name": "Degrassi",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
-     "duration": 600,
-     "title": "Degrassi",
-     "route": "us"
-    }
-   ],
-   "block": "Series",
-   "sub": "Family & Teen Drama",
-   "breaks": "cue",
-   "guide": "samsung",
-   "guide_id": "USBD700010XU"
   },
   {
    "number": 392,
@@ -2640,23 +2449,6 @@
    "guide_id": "GB4600003RY"
   },
   {
-   "number": 416,
-   "name": "Dance Moms",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/a9cb26a5-5662-400d-87b2-bd77b3e98295/playlist.m3u8",
-     "duration": 600,
-     "title": "Dance Moms"
-    }
-   ],
-   "block": "Series",
-   "sub": "Reality",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000086"
-  },
-  {
    "number": 417,
    "name": "E! Keeping Up",
    "kind": "live",
@@ -2798,23 +2590,6 @@
    "sub": "Reality"
   },
   {
-   "number": 425,
-   "name": "Rakuten TV Reality UK",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://68f6dfd1f2bd415b9c42f1d383004b69.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6233/master.m3u8",
-     "duration": 600,
-     "title": "Rakuten TV Reality UK"
-    }
-   ],
-   "block": "Series",
-   "sub": "Reality",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "reality-rakuten-tv"
-  },
-  {
    "number": 426,
    "name": "Real Housewives Vault",
    "kind": "live",
@@ -2954,23 +2729,6 @@
    "guide_id": "99951318"
   },
   {
-   "number": 435,
-   "name": "The Biggest Loser",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/5e65c946-0563-42f1-ae32-0d260c85fc63/playlist.m3u8",
-     "duration": 600,
-     "title": "The Biggest Loser"
-    }
-   ],
-   "block": "Series",
-   "sub": "Competition Reality",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "677790"
-  },
-  {
    "number": 436,
    "name": "Bring It!",
    "kind": "live",
@@ -3023,23 +2781,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "USBD2700014QW"
-  },
-  {
-   "number": 439,
-   "name": "The Masked Singer",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/af138c2c-c4f2-49f7-88d7-64eeabbad414/index.m3u8",
-     "duration": 600,
-     "title": "The Masked Singer"
-    }
-   ],
-   "block": "Series",
-   "sub": "Competition Reality",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "650666"
   },
   {
    "number": 440,
@@ -3344,23 +3085,6 @@
    "guide_id": "US2900010UT"
   },
   {
-   "number": 471,
-   "name": "Duck Dynasty",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8",
-     "duration": 600,
-     "title": "Duck Dynasty"
-    }
-   ],
-   "block": "Series",
-   "sub": "Docu-Reality",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "duck-dynasty"
-  },
-  {
    "number": 472,
    "name": "Hoarders",
    "kind": "live",
@@ -3660,23 +3384,6 @@
    },
    "block": "Series",
    "sub": "Crime"
-  },
-  {
-   "number": 497,
-   "name": "ION Mystery",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/3b6afc3b-97f7-4f22-99f4-7bcff60fc39d/playlist.m3u8",
-     "duration": 600,
-     "title": "ION Mystery"
-    }
-   ],
-   "block": "Series",
-   "sub": "Crime",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "684167"
   },
   {
    "number": 499,
@@ -4820,24 +4527,6 @@
    "guide_id": "US9000032J"
   },
   {
-   "number": 844,
-   "name": "Caillou",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://d2mshoh3usf646.cloudfront.net/playlist.m3u8",
-     "duration": 600,
-     "title": "Caillou",
-     "route": "us"
-    }
-   ],
-   "block": "Cartoons & Kids",
-   "sub": "Preschool",
-   "breaks": "cue",
-   "guide": "samsung",
-   "guide_id": "USBD50000048H"
-  },
-  {
    "number": 845,
    "name": "ducktv",
    "kind": "live",
@@ -5132,24 +4821,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "US270000585"
-  },
-  {
-   "number": 904,
-   "name": "It’s Anime",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://d1isoijd9dbbf7.cloudfront.net/playlist.m3u8",
-     "duration": 600,
-     "title": "It’s Anime",
-     "route": "us"
-    }
-   ],
-   "block": "Anime",
-   "sub": "Anime",
-   "breaks": "cue",
-   "guide": "samsung",
-   "guide_id": "US11000020V"
   },
   {
    "number": 905,
@@ -7343,24 +7014,6 @@
    "guide_id": "GB2100006GK"
   },
   {
-   "number": 1321,
-   "name": "Terra Mater WILD",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://amg01775-amg01775c1-amgplt0002.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0002/playlist.m3u8",
-     "duration": 600,
-     "title": "Terra Mater WILD",
-     "route": "us"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "Nature",
-   "breaks": "cue",
-   "guide": "samsung",
-   "guide_id": "GB700006X7"
-  },
-  {
    "number": 1322,
    "name": "WaterBear",
    "kind": "live",
@@ -8296,23 +7949,6 @@
    "guide_id": "GBBD260000189"
   },
   {
-   "number": 1393,
-   "name": "Crime Beat TV",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://8e6c868c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0NyaW1lQmVhdF9ITFM/playlist.m3u8",
-     "duration": 600,
-     "title": "Crime Beat TV"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "True Crime",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "crime-beat-tv"
-  },
-  {
    "number": 1394,
    "name": "Crimes Cults Killers",
    "kind": "live",
@@ -8790,23 +8426,6 @@
    "guide_id": "GB1000002RV"
   },
   {
-   "number": 1431,
-   "name": "Cops",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
-     "duration": 600,
-     "title": "Cops"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "Cops & Courts",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "cops"
-  },
-  {
    "number": 1432,
    "name": "Cops & Docs",
    "kind": "live",
@@ -8857,23 +8476,6 @@
    "breaks": "cue",
    "guide": "rakuten",
    "guide_id": "dog-the-bounty-hunter"
-  },
-  {
-   "number": 1436,
-   "name": "Jail",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://langleyproductions-jail-1-eu.rakuten.wurl.tv/playlist.m3u8",
-     "duration": 600,
-     "title": "Jail"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "Cops & Courts",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "jail"
   },
   {
    "number": 1437,
@@ -9775,24 +9377,6 @@
    "sub": "Combat"
   },
   {
-   "number": 1522,
-   "name": "Dominance FC TV",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://jmp2.uk/plu-685aa802fb6023de7cc56357.m3u8",
-     "duration": 600,
-     "title": "Dominance FC TV"
-    }
-   ],
-   "pluto": {
-    "id": "685aa802fb6023de7cc56357",
-    "region": "uk"
-   },
-   "block": "Sports",
-   "sub": "Combat"
-  },
-  {
    "number": 1523,
    "name": "Hard Knocks",
    "kind": "live",
@@ -9968,23 +9552,6 @@
    },
    "block": "Sports",
    "sub": "Soccer"
-  },
-  {
-   "number": 1542,
-   "name": "GFN Football",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://e562e489.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9HRk5Tb2NjZXJfSExT/manifest.m3u8",
-     "duration": 600,
-     "title": "GFN Football"
-    }
-   ],
-   "block": "Sports",
-   "sub": "Soccer",
-   "breaks": "cue",
-   "guide": "samsung",
-   "guide_id": "GB2200002CC"
   },
   {
    "number": 1543,

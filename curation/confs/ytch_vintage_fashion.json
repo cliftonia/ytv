@@ -7,11 +7,30 @@
         "stream_rotation": "clock",
         "streams": [
             {
+                "url": "https://www.youtube.com/watch?v=nRmsX685pQY",
+                "duration": 1967,
+                "title": "The (ancient) History of Modern Fashion Trends",
+                "skip": [
+                    [
+                        202.0,
+                        314.0
+                    ]
+                ],
+                "skip_checked": 1795654105
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=f76dBH5kKoA",
                 "duration": 1530,
                 "title": "What It's Like to Wear Vintage vs. Historical Fashion Daily ft. @KarolinaZebrowskax",
                 "skip": [],
                 "skip_checked": 1793743834
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=xGaAwWg_edE",
+                "duration": 1047,
+                "title": "Fashion History 3: The 1930s: Escapism During The Great Depression",
+                "skip": [],
+                "skip_checked": 1793663159
             },
             {
                 "url": "https://www.youtube.com/watch?v=ROU1r-CRrsE",
@@ -26,16 +45,11 @@
                 "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=nRmsX685pQY",
-                "duration": 1967,
-                "title": "The (ancient) History of Modern Fashion Trends",
-                "skip": [
-                    [
-                        202.0,
-                        314.0
-                    ]
-                ],
-                "skip_checked": 1795654105
+                "url": "https://www.youtube.com/watch?v=KeLVMc3CTVk",
+                "duration": 1528,
+                "title": "Vintage Fashion Radical Values",
+                "skip": [],
+                "skip_checked": 1795569206
             },
             {
                 "url": "https://www.youtube.com/watch?v=4fZmUj_95WY",
@@ -50,20 +64,6 @@
                 "skip_checked": 1793743834
             },
             {
-                "url": "https://www.youtube.com/watch?v=xGaAwWg_edE",
-                "duration": 1047,
-                "title": "Fashion History 3: The 1930s: Escapism During The Great Depression",
-                "skip": [],
-                "skip_checked": 1793663159
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=x0atlufYOhg",
-                "duration": 1209,
-                "title": "Explaining 1970s Fashion",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=ho6OloxLh_0",
                 "duration": 790,
                 "title": "The Actual Origins Of Clothing",
@@ -74,92 +74,6 @@
                     ]
                 ],
                 "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KeLVMc3CTVk",
-                "duration": 1528,
-                "title": "Vintage Fashion Radical Values",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=g_bk7HdP2cc",
-                "duration": 413,
-                "title": "How Women Really Dressed for Winter, 1900–1960",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Ab7OqEzm4M4",
-                "duration": 2902,
-                "title": "A COMPREHENSIVE GUIDE TO VINTAGE || how to figure out what era vintage clothing is with examples",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=XHEt1X8dc3A",
-                "duration": 2150,
-                "title": "THE ULTIMATE FASHION HISTORY: The 1940s",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3Bet2YiPcbA",
-                "duration": 797,
-                "title": "Plus Size Fashion Through the Decades: Uncovering Survival Bias",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=remc6xSlWs8",
-                "duration": 720,
-                "title": "THE FASHION OF THE 1920'S - FASHION HISTORY SESSIONS",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-vXaZ50k2yc",
-                "duration": 563,
-                "title": "Vintage Style Guide: The History of Fashion in the 1930s",
-                "skip": [],
-                "skip_checked": 1793663159
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8FvDJJfkBvA",
-                "duration": 520,
-                "title": "1920s Fashion Encyclopedia, Pt 1: Daywear",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=iqZLbQvk9_I",
-                "duration": 1105,
-                "title": "Explaining 1960s Fashion",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=syGN9FqDwUM",
-                "duration": 1513,
-                "title": "Why is French Fashion is \"the best\"? The History of Haute Couture",
-                "skip": [
-                    [
-                        123.1,
-                        241.2
-                    ],
-                    [
-                        1498.8,
-                        1505.5
-                    ]
-                ],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=pDGZ2OgV0hE",
-                "duration": 929,
-                "title": "The ULTIMATE GUIDE to THRIFTING VINTAGE (+How to make modern clothes LOOK vintage!)",
-                "skip": [],
-                "skip_checked": 1795654105
             },
             {
                 "url": "https://www.youtube.com/watch?v=fHpbch0rb-c",
@@ -178,159 +92,30 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=wzpz59cw6B8",
-                "duration": 1884,
-                "title": "Tips for Achieving Historical Styles with Modern Clothes",
-                "skip": [
-                    [
-                        55.1,
-                        115.3
-                    ]
-                ],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_AiJFhoEvqE",
-                "duration": 656,
-                "title": "Weird Fashion Trends Throughout History",
+                "url": "https://www.youtube.com/watch?v=8FvDJJfkBvA",
+                "duration": 520,
+                "title": "1920s Fashion Encyclopedia, Pt 1: Daywear",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=EM5US2zEmUU",
-                "duration": 3391,
-                "title": "A Black History of Style",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2VSz5G_qeS8",
-                "duration": 810,
-                "title": "19th Century Fashion - How To Tell Different Decades Apart?",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WhmxbMmasIg",
-                "duration": 369,
-                "title": "100 years History of Fashion (1900s - 2000s) Evolution of Women’s Fashion through the 20th century",
-                "skip": [],
-                "skip_checked": 1795825161
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=c3YOz3ZdtUI",
-                "duration": 2142,
-                "title": "THE ULTIMATE FASHION HISTORY: The 1900s",
-                "skip": [],
-                "skip_checked": 1793663159
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Z9b2lY3pxnY",
-                "duration": 883,
-                "title": "1940's FASHION- FASHION HISTORY SESSIONS",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=FdbNABYmD0c",
-                "duration": 676,
-                "title": "1930s Details - A Style Guide",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=0XdJomqqD84",
-                "duration": 287,
-                "title": "American Pickers: Vintage Levi's Jeans Collection is 90-Years-Old (Season 17) | History",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=EgPBziX3ymQ",
-                "duration": 394,
-                "title": "What is \"vintage\" clothing?",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8gJs84kKzdc",
-                "duration": 301,
-                "title": "Conserving a Rare 360-Year-Old Dress | The Silver Tissue Dress",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=mf6FfIiIA80",
-                "duration": 1804,
-                "title": "What Women REALLY Wore in The 1920s (Part 1) || Fashion Archaeology Ep. 3",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=MCxx-ffyExM",
-                "duration": 1161,
-                "title": "1920s Fashion Is Not What You Think It Is",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=1rNqpqE-Xas",
-                "duration": 961,
-                "title": "Why LAURA ASHLEY is the Queen of Cottagecore 💐 Vintage Laura Ashley History",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KvUcPSRDoQ0",
-                "duration": 1041,
-                "title": "100+ Years of Halloween Costumes: A History 🎃",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ENO2rYroPIs",
-                "duration": 610,
-                "title": "Fashion on a Ration! How did they do it in the 1940's?",
-                "skip": [
-                    [
-                        607.0,
-                        609.8
-                    ]
-                ],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=6q-oh1RWS9s",
-                "duration": 2009,
-                "title": "Ralph Lauren 101: History and Pre-Owned Buyer's Guide to America's Most Iconic Brand",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=AvfCVvm3xs4",
-                "duration": 976,
-                "title": "I Tested Old-School Fashion Hacks from History (WTF?!)",
-                "skip": [],
-                "skip_checked": 1793663159
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=4E77JUTW9ds",
-                "duration": 2800,
-                "title": "Inside the Forgotten Origin of Lane Bryant: The Widow Who Invented Maternity Clothes in America",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ihjHB13x0Hs",
-                "duration": 773,
-                "title": "Vintage & Fashion History People on Instagram I Consider Worth Stalking",
+                "url": "https://www.youtube.com/watch?v=Ab7OqEzm4M4",
+                "duration": 2902,
+                "title": "A COMPREHENSIVE GUIDE TO VINTAGE || how to figure out what era vintage clothing is with examples",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=hiHJku0M7PM",
-                "duration": 2257,
-                "title": "HISTORY OF WESTERN FASHION:1700s to 2000s",
+                "url": "https://www.youtube.com/watch?v=3Bet2YiPcbA",
+                "duration": 797,
+                "title": "Plus Size Fashion Through the Decades: Uncovering Survival Bias",
+                "skip": [],
+                "skip_checked": 1794083847
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=g_bk7HdP2cc",
+                "duration": 413,
+                "title": "How Women Really Dressed for Winter, 1900–1960",
                 "skip": [],
                 "skip_checked": 1795130505
             },
@@ -347,39 +132,97 @@
                 "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=LbPw9AlVKVM",
-                "duration": 1710,
-                "title": "I Tried Wedding Dresses Through History",
-                "skip": [
-                    [
-                        1685.9,
-                        1695.5
-                    ]
-                ],
-                "skip_checked": 1793663159
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IlbAv-GhnMs",
-                "duration": 1042,
-                "title": "I Investigated Vintage Picking in the Deep South",
+                "url": "https://www.youtube.com/watch?v=_AiJFhoEvqE",
+                "duration": 656,
+                "title": "Weird Fashion Trends Throughout History",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=X0aCr1jr3Ww",
-                "duration": 1752,
-                "title": "Why I Don't Wear Vintage Anymore (a closet purge!)",
+                "url": "https://www.youtube.com/watch?v=mf6FfIiIA80",
+                "duration": 1804,
+                "title": "What Women REALLY Wore in The 1920s (Part 1) || Fashion Archaeology Ep. 3",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=remc6xSlWs8",
+                "duration": 720,
+                "title": "THE FASHION OF THE 1920'S - FASHION HISTORY SESSIONS",
+                "skip": [],
+                "skip_checked": 1793917727
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=syGN9FqDwUM",
+                "duration": 1513,
+                "title": "Why is French Fashion is \"the best\"? The History of Haute Couture",
                 "skip": [
                     [
-                        1244.4,
-                        1282.9
+                        123.1,
+                        241.2
                     ],
                     [
-                        1679.0,
-                        1688.2
+                        1498.8,
+                        1505.5
                     ]
                 ],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8gJs84kKzdc",
+                "duration": 301,
+                "title": "Conserving a Rare 360-Year-Old Dress | The Silver Tissue Dress",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iqZLbQvk9_I",
+                "duration": 1105,
+                "title": "Explaining 1960s Fashion",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=XHEt1X8dc3A",
+                "duration": 2150,
+                "title": "THE ULTIMATE FASHION HISTORY: The 1940s",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=cNsCZCzOJns",
+                "duration": 1145,
+                "title": "Why I Only Buy These Brands When I Thrift (The High Quality Thrift Store Clothing Guide)",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-vXaZ50k2yc",
+                "duration": 563,
+                "title": "Vintage Style Guide: The History of Fashion in the 1930s",
+                "skip": [],
                 "skip_checked": 1793663159
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7uX-F2oLk1U",
+                "duration": 1094,
+                "title": "All About Vintage Lingerie: History, Terms, and Some of Our Favorite Vintage Lingerie Designers",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=piP8GCOElzU",
+                "duration": 884,
+                "title": "Fashion Through History: Episode 4 – Elizabethans",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FAwm75cNC54",
+                "duration": 345,
+                "title": "10 Vintage Fashion Trends That Defined the 1960s | RetroNest",
+                "skip": [],
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=-EVWQGzxEwU",
@@ -394,205 +237,46 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=ouFRQGl_A0I",
-                "duration": 286,
-                "title": "I'm a Vintage Clothing Dealer  | Behind the Seams★ Glam.com",
+                "url": "https://www.youtube.com/watch?v=hiHJku0M7PM",
+                "duration": 2257,
+                "title": "HISTORY OF WESTERN FASHION:1700s to 2000s",
                 "skip": [],
-                "skip_checked": 1793663159
+                "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=3tkWceKNPww",
-                "duration": 1181,
-                "title": "How and Where To Study Fashion History From Home? Online and (Mostly) Free Sources For Beginners",
-                "skip": [],
-                "skip_checked": 1793566524
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Ee_mY7caXEs",
-                "duration": 1676,
-                "title": "Vintage Men Dressed Better--Here Are 10 Keys to Their Style!",
+                "url": "https://www.youtube.com/watch?v=WhmxbMmasIg",
+                "duration": 369,
+                "title": "100 years History of Fashion (1900s - 2000s) Evolution of Women’s Fashion through the 20th century",
                 "skip": [],
                 "skip_checked": 1795825161
             },
             {
-                "url": "https://www.youtube.com/watch?v=VhrQunQYp5M",
-                "duration": 891,
-                "title": "Vintage barbie fashions of 1959 - the complete line",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=VZnmi8BK6HE",
-                "duration": 3678,
-                "title": "20 Iconic 1970s Fashion Fads We’ll Never Forget!",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IjI8TlvAFPA",
-                "duration": 368,
-                "title": "THE HISTORY OF TALBOTS | A RESELLER'S GUIDE TO VINTAGE TALBOTS",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7EEDopqKIwk",
-                "duration": 916,
-                "title": "American vs French Workwear",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=F4lQ_sLuVOU",
-                "duration": 362,
-                "title": "Why Does All Vintage Clothing Look So Expensive?",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ntcmC4WKBJs",
-                "duration": 1472,
-                "title": "The History of Fashion Through The Decades (1900s-2020s)",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=TeUx7wqcxqM",
-                "duration": 1049,
-                "title": "Why Are We So Obsessed With Vintage? | The History Of Thrifting 🛍️",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=fjyB6RlANMs",
-                "duration": 3022,
-                "title": "Whatever Happened to Catherine Walker? The Designer Behind Diana's Most Elegant 1990s Gowns",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=OcOmKlBCWDs",
-                "duration": 1972,
-                "title": "1960s European vs American Fashion: A Tale of two Styles",
+                "url": "https://www.youtube.com/watch?v=pDGZ2OgV0hE",
+                "duration": 929,
+                "title": "The ULTIMATE GUIDE to THRIFTING VINTAGE (+How to make modern clothes LOOK vintage!)",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=xk8QD-PzFU8",
-                "duration": 1668,
-                "title": "Explaining 1960s Menswear",
+                "url": "https://www.youtube.com/watch?v=EM5US2zEmUU",
+                "duration": 3391,
+                "title": "A Black History of Style",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=TPNw8fFHLIQ",
-                "duration": 635,
-                "title": "How I Source Vintage Clothing Worldwide (After 30,000+ Sales)",
+                "url": "https://www.youtube.com/watch?v=2VSz5G_qeS8",
+                "duration": 810,
+                "title": "19th Century Fashion - How To Tell Different Decades Apart?",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=stUZ4ibtKIo",
-                "duration": 1496,
-                "title": "What Men REALLY Wore in the 1930s",
+                "url": "https://www.youtube.com/watch?v=y13v3OjWx9I",
+                "duration": 283,
+                "title": "No Fash in Vintage Fashion",
                 "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=b_SC2OLpSoc",
-                "duration": 863,
-                "title": "100 Years of Fashionable Womenswear: 1830s – 1930s | V&A",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8BPxgu3XGTo",
-                "duration": 2288,
-                "title": "I Bought the SAME CLOTHES from Different Decades",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9IrGjrCOvXo",
-                "duration": 1267,
-                "title": "These Horrifying Victorian Fashion Trends Actually KILLED People...",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ZMJjSoQFW6I",
-                "duration": 1549,
-                "title": "⊹₊ ULTIMATE GUIDE TO 80s FASHION ☆ 80s Subcultures & Celebrity Fashion Icons ₊⊹",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=G-SJAtiBEL4",
-                "duration": 2871,
-                "title": "Whatever Happened to Jonathan Logan? The Dress Label Every 1960s American Woman Had in Her Closet",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Dzzh4pQt_2M",
-                "duration": 1006,
-                "title": "How Did Victorian Ladies Stay Warm in Winter? || THE EXPERIMENT",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=D5w_ScczvL0",
-                "duration": 2212,
-                "title": "I Wore a 1920s Capsule Wardrobe for a Month: Vintage Cruise Reveal",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=o6F_kHN6lyA",
-                "duration": 1169,
-                "title": "1950s Fashion Is Not What You Think It Is",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ACrD7WaKXDc",
-                "duration": 986,
-                "title": "We Tried New Orleans Vintage Clothes and Mardi Gras Fashion • Ladylike",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9n7wHjrU9Dk",
-                "duration": 1276,
-                "title": "Letting My Boyfriend Control My Vintage Wardrobe (7 Outfits!)",
-                "skip": [],
-                "skip_checked": 1794083847
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=65XgYthn2kY",
-                "duration": 586,
-                "title": "Fashion History Myths Are Kinda Sexist",
-                "skip": [
-                    [
-                        144.8,
-                        268.9
-                    ]
-                ],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7IP5zAefiiQ",
-                "duration": 265,
-                "title": "100 Years of French Fashion | Glamour",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KQ7mrJuLykg",
-                "duration": 2775,
-                "title": "the controversial history of chanel 👜🖤💸",
-                "skip": [],
-                "skip_checked": 1795130505
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=he7XlB8GZz4",
@@ -607,32 +291,79 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=XrRxu5bMcC0",
-                "duration": 1067,
-                "title": "How I Survive Winter Wearing Only Historical Clothing (ft. Some VOLGA TATAR FASHION!)",
-                "skip": [],
-                "skip_checked": 1795130505
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DrJsX047EdE",
-                "duration": 1127,
-                "title": "HISTORY in COLOR: The 1930s",
+                "url": "https://www.youtube.com/watch?v=oaPsJQXSf0E",
+                "duration": 887,
+                "title": "My Vintage Fashion Inspirations (1950s-1960s) | Carolina Pinglo",
                 "skip": [],
                 "skip_checked": 1794083847
             },
             {
-                "url": "https://www.youtube.com/watch?v=H0CgqOfrDgg",
-                "duration": 1533,
-                "title": "What Men REALLY Wore in the 1960s",
+                "url": "https://www.youtube.com/watch?v=6q-oh1RWS9s",
+                "duration": 2009,
+                "title": "Ralph Lauren 101: History and Pre-Owned Buyer's Guide to America's Most Iconic Brand",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=TDs-X-iOeSg",
-                "duration": 1281,
-                "title": "A day in 1882, getting dressed from dawn till night",
+                "url": "https://www.youtube.com/watch?v=x0atlufYOhg",
+                "duration": 1209,
+                "title": "Explaining 1970s Fashion",
                 "skip": [],
                 "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=yDnlQRjuCcc",
+                "duration": 2425,
+                "title": "The History Of the Vintage Clothing Business with David Heifetz EP #2",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LbPw9AlVKVM",
+                "duration": 1710,
+                "title": "I Tried Wedding Dresses Through History",
+                "skip": [
+                    [
+                        1685.9,
+                        1695.5
+                    ]
+                ],
+                "skip_checked": 1793663159
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ihjHB13x0Hs",
+                "duration": 773,
+                "title": "Vintage & Fashion History People on Instagram I Consider Worth Stalking",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7EEDopqKIwk",
+                "duration": 916,
+                "title": "American vs French Workwear",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=09cW4XppRvU",
+                "duration": 1437,
+                "title": "What It’s Like to Wear Historical Fashion as a Male ft. Vintagebursche",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Z9b2lY3pxnY",
+                "duration": 883,
+                "title": "1940's FASHION- FASHION HISTORY SESSIONS",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=XvE5IUQOC0Q",
+                "duration": 1012,
+                "title": "Giving your OCs Vintage Fashion!",
+                "skip": [],
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=sJmRgC4ZKzo",
@@ -642,32 +373,210 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=cVM9wAtQOug",
-                "duration": 437,
-                "title": "HOW TO IDENTIFY VINTAGE T-SHIRTS / Do's & Don'ts",
+                "url": "https://www.youtube.com/watch?v=VhrQunQYp5M",
+                "duration": 891,
+                "title": "Vintage barbie fashions of 1959 - the complete line",
+                "skip": [],
+                "skip_checked": 1794608374
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ouFRQGl_A0I",
+                "duration": 286,
+                "title": "I'm a Vintage Clothing Dealer  | Behind the Seams★ Glam.com",
+                "skip": [],
+                "skip_checked": 1793663159
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jorlhaPhhJ4",
+                "duration": 1486,
+                "title": "Giving your OCs MORE Vintage Fashion! (Part 2)",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=65XgYthn2kY",
+                "duration": 586,
+                "title": "Fashion History Myths Are Kinda Sexist",
+                "skip": [
+                    [
+                        144.8,
+                        268.9
+                    ]
+                ],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=o6F_kHN6lyA",
+                "duration": 1169,
+                "title": "1950s Fashion Is Not What You Think It Is",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=jnHRVhPEKIg",
-                "duration": 725,
-                "title": "The Rarest Vintage in Los Angeles - LA Vintage Rendezvous Bidstitch Vlog",
+                "url": "https://www.youtube.com/watch?v=i2eloGwIHus",
+                "duration": 305,
+                "title": "What Women Wore in Autumn & Winter 1955 | Vintage Fashion Magazine",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IObJqiAi2mI",
+                "duration": 2751,
+                "title": "Whatever Happened to Gunne Sax? The Prairie Dress Every 70s Girl Wore to Prom and Her Wedding",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RjjsI27O4Pg",
+                "duration": 1495,
+                "title": "The Quiet History of Adjustable Clothing [from a non-historian]",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=KQ7mrJuLykg",
+                "duration": 2775,
+                "title": "the controversial history of chanel 👜🖤💸",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=20AxWHvIGxo",
-                "duration": 386,
-                "title": "A History of the Fashion Show Front Row (1950s to Now) | Vogue",
+                "url": "https://www.youtube.com/watch?v=vWqyfC_aATI",
+                "duration": 3727,
+                "title": "From Goodwill to Grunge: The Joyful Rebellion of Vintage Fashion",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OcOmKlBCWDs",
+                "duration": 1972,
+                "title": "1960s European vs American Fashion: A Tale of two Styles",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=l9iM--Ej9m8",
+                "duration": 447,
+                "title": "Greasers 1950s fashion and Modern Rockabilly l Vintage Outfit Ideas l History of Fashion",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LfA1nlCpgt0",
+                "duration": 632,
+                "title": "Vogue - The illustration Years - FASHION HISTORY SESSIONS",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZMJjSoQFW6I",
+                "duration": 1549,
+                "title": "⊹₊ ULTIMATE GUIDE TO 80s FASHION ☆ 80s Subcultures & Celebrity Fashion Icons ₊⊹",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=dpxv6MvUr5M",
-                "duration": 845,
-                "title": "A Vintage Resellers Guide to Identifying Vintage Clothing - Ditch the Fast Fashion and Buy Vintage",
+                "url": "https://www.youtube.com/watch?v=QsiQVeRaXVQ",
+                "duration": 673,
+                "title": "Vintage Fashion History: 11 Unusual American Fashions Of The Past",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WMciEGwXxWk",
+                "duration": 2965,
+                "title": "Why American Women Stopped Wearing White Gloves — The Rule Every 1950s Lady Followed to Church",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=THu9E1QImFE",
+                "duration": 314,
+                "title": "VINTAGE CLOTHING - From 1920s to 1970s (MOD IT UP!)",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=F4lQ_sLuVOU",
+                "duration": 362,
+                "title": "Why Does All Vintage Clothing Look So Expensive?",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IlbAv-GhnMs",
+                "duration": 1042,
+                "title": "I Investigated Vintage Picking in the Deep South",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=TeUx7wqcxqM",
+                "duration": 1049,
+                "title": "Why Are We So Obsessed With Vintage? | The History Of Thrifting 🛍️",
                 "skip": [],
                 "skip_checked": 1794083847
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3eLcLfQzNys",
+                "duration": 627,
+                "title": "HOW TO DATE VINTAGE CLOTHING",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=pqQo0AccOsc",
+                "duration": 485,
+                "title": "Forties Fashions - Everyday Women's Clothing in 1940s USA [COLORIZED]",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=9IrGjrCOvXo",
+                "duration": 1267,
+                "title": "These Horrifying Victorian Fashion Trends Actually KILLED People...",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=w0e-V1chOvk",
+                "duration": 465,
+                "title": "1960s Fashion Trends | Vintage Fashion Archive",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=H0CgqOfrDgg",
+                "duration": 1533,
+                "title": "What Men REALLY Wore in the 1960s",
+                "skip": [],
+                "skip_checked": 1795130505
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Ymvzi8S4YVI",
+                "duration": 706,
+                "title": "Vintage Fashion Treasures That Leave Experts & Owners Astonished | Antiques Roadshow UK",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GEu_pX8FNpI",
+                "duration": 1659,
+                "title": "The Packed History of Travel Clothing - Victorian Capsule Wardrobes",
+                "skip": [
+                    [
+                        255.6,
+                        366.6
+                    ]
+                ],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=oLoX-RH0b68",
+                "duration": 335,
+                "title": "Let's talk about pants in women's vintage fashion!",
+                "skip": [],
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=Tn5fzidDZTQ",
@@ -677,25 +586,25 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=drInAGf5ogY",
-                "duration": 571,
-                "title": "1950s Fashion Revolution: How World War II Changed Style Forever",
+                "url": "https://www.youtube.com/watch?v=4iwsioyP92o",
+                "duration": 616,
+                "title": "Books Reccomendations on Vintage Fashion",
                 "skip": [],
-                "skip_checked": 1795130505
+                "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=oaPsJQXSf0E",
-                "duration": 887,
-                "title": "My Vintage Fashion Inspirations (1950s-1960s) | Carolina Pinglo",
+                "url": "https://www.youtube.com/watch?v=0XdJomqqD84",
+                "duration": 287,
+                "title": "American Pickers: Vintage Levi's Jeans Collection is 90-Years-Old (Season 17) | History",
                 "skip": [],
-                "skip_checked": 1794083847
+                "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=09cW4XppRvU",
-                "duration": 1437,
-                "title": "What It’s Like to Wear Historical Fashion as a Male ft. Vintagebursche",
+                "url": "https://www.youtube.com/watch?v=EtSoC62oOPg",
+                "duration": 510,
+                "title": "RE:SEWN FASHION HISTORY PODCAST I 1930s Fashion #fashion #vintage #clothing",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=TUj1jfGnR9s",
@@ -710,74 +619,151 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=8flNNO0XUuU",
-                "duration": 2876,
-                "title": "Inside the Forgotten Origin of Talbots: The Red Door Store Every New England Woman Trusted",
+                "url": "https://www.youtube.com/watch?v=SHOl42QRgrI",
+                "duration": 441,
+                "title": "10 Rare 1950 Garments You Won’t Believe Still Exist! | Vintage Fashion",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MCxx-ffyExM",
+                "duration": 1161,
+                "title": "1920s Fashion Is Not What You Think It Is",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=6rtxIKIzuDg",
-                "duration": 1017,
-                "title": "SOURCING FOR ST JOHN! BEHIND THE SCENES AS A VINTAGE SOURCER!",
+                "url": "https://www.youtube.com/watch?v=rRsmfC6BzeI",
+                "duration": 704,
+                "title": "The Evolution of Archive Fashion",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=j5gKFxPdNKQ",
-                "duration": 563,
-                "title": "Fashion Through History: Episode 6 – The 1940s",
+                "url": "https://www.youtube.com/watch?v=d8PThTICaAQ",
+                "duration": 498,
+                "title": "Vintage Fashion Trends 2026: The Old Money & Luxury Styles Making a Comeback",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8BPxgu3XGTo",
+                "duration": 2288,
+                "title": "I Bought the SAME CLOTHES from Different Decades",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=O_TxkFDcLUg",
-                "duration": 483,
-                "title": "Is It VINTAGE? Clothing Tags and Labels",
+                "url": "https://www.youtube.com/watch?v=a1CosehYHWc",
+                "duration": 854,
+                "title": "Paris, The City of Fashion (1950s) | Vintage Fashions",
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=pqQo0AccOsc",
-                "duration": 485,
-                "title": "Forties Fashions - Everyday Women's Clothing in 1940s USA [COLORIZED]",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=PUn5_00YTL0",
-                "duration": 618,
-                "title": "100 Years of Fashion Trends | 1922 - 2022",
+                "url": "https://www.youtube.com/watch?v=xk8QD-PzFU8",
+                "duration": 1668,
+                "title": "Explaining 1960s Menswear",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=KEex1iCxV6c",
-                "duration": 534,
-                "title": "Vintage Barbie fashions of 1962 - the complete line",
+                "url": "https://www.youtube.com/watch?v=Ee_mY7caXEs",
+                "duration": 1676,
+                "title": "Vintage Men Dressed Better--Here Are 10 Keys to Their Style!",
                 "skip": [],
-                "skip_checked": 1794083847
+                "skip_checked": 1795825161
             },
             {
-                "url": "https://www.youtube.com/watch?v=xmaqrw6GJPM",
-                "duration": 459,
-                "title": "How to see vintage Levi's 501s | FASHION AS DESIGN",
+                "url": "https://www.youtube.com/watch?v=nmR0Y-QDtzo",
+                "duration": 1651,
+                "title": "Let's Talk Vintage Fashion with Rare Jule Vintage - Julia Marchenko",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=cVM9wAtQOug",
+                "duration": 437,
+                "title": "HOW TO IDENTIFY VINTAGE T-SHIRTS / Do's & Don'ts",
                 "skip": [],
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=NkSSyUFo-TE",
-                "duration": 1694,
-                "title": "⊹₊ ULTIMATE GUIDE TO 2000s FASHION ☆ 2000s Subcultures & Celebrity Fashion Icons ₊⊹",
+                "url": "https://www.youtube.com/watch?v=W8YbJTVn0jQ",
+                "duration": 3063,
+                "title": "Why American Women Stopped Wearing Chenille Robes — The Roadside Robe Every 1950s Mother Owned",
                 "skip": [],
-                "skip_checked": 1795130505
+                "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=6d_Zd26VDsg",
-                "duration": 380,
-                "title": "What is Heritage Fashion? | SON OF A STAG",
+                "url": "https://www.youtube.com/watch?v=9e2Fy1B1UC0",
+                "duration": 518,
+                "title": "Vintage Fashion  A Timeless Journey",
                 "skip": [],
-                "skip_checked": 1795130505
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=cEh53QIboQU",
+                "duration": 779,
+                "title": "WHY ARE VINTAGE CLOTHES SO SMALL? Survival Bias in vintage fashion || Historical Ponderings",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=mabduZd4Csc",
+                "duration": 493,
+                "title": "Punk Fashion History and Style",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=VTI7mFhw2-c",
+                "duration": 2464,
+                "title": "Great Fashion Sense | VIVIENNE WESTWOOD: GOD SAVE THE QUEEN | Full Documentary",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=9BWEtNENMEM",
+                "duration": 324,
+                "title": "Vintage Fashion | Discover the world of vintage fashion | Part 2 | Fashion Trends",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WS1F21yDe7A",
+                "duration": 1300,
+                "title": "5 Workwear Essentials: History, Styling & Why They've Lasted 100+ Years",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GEJdRitOux8",
+                "duration": 3240,
+                "title": "America Forgot Miriam Haskell: The Woman Whose Fake Pearls Hollywood Stars Wore Over Real Ones",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=UOyS7oq1pvE",
+                "duration": 272,
+                "title": "Vintage fashion trends part2",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=PoCx191lypA",
+                "duration": 682,
+                "title": "5 Most Iconic Wedding Dresses in Old Hollywood Movies | Vintage Bridal Fashion History",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NQn9yXAo8Hg",
+                "duration": 539,
+                "title": "Vintage Fashion Archive | Flipping Through Burda 1965 Fashion Magazine",
+                "skip": [],
+                "skip_checked": 1796220954
             },
             {
                 "url": "https://www.youtube.com/watch?v=xOgzSOuRVWU",
@@ -792,19 +778,14 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=ABRaUlJBcsY",
-                "duration": 1655,
-                "title": "VINTAGE Preppy vs NEW Preppy",
-                "skip": [
-                    [
-                        1122.1,
-                        1136.5
-                    ]
-                ],
-                "skip_checked": 1795130505
+                "url": "https://www.youtube.com/watch?v=NQInwDlS4Ys",
+                "duration": 359,
+                "title": "Vintage Fashion and Historical Accuracy - Vintage Tea With Me Chat | pinup Miss Lady Lace",
+                "skip": [],
+                "skip_checked": 1796220954
             }
         ],
         "search_query": "vintage fashion history",
-        "last_refreshed": 1795130479
+        "last_refreshed": 1796220924
     }
 }
