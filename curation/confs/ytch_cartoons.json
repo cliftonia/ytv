@@ -7,14 +7,42 @@
         "stream_rotation": "clock",
         "streams": [
             {
-                "url": "https://www.youtube.com/watch?v=xFCpWQfUtfo",
-                "duration": 636,
-                "title": "SATURDAY MORNING MINIONS Episode 20 \"Food Fright\" (NEW 2021) Animated Series HD",
+                "url": "https://www.youtube.com/watch?v=SS947vxofBY",
+                "duration": 1445,
+                "title": "Berenstain Bears: Bears For All Seasons/ Grow It - Ep.39",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Q8vIdUehDvw",
+                "duration": 1360,
+                "title": "Max & Ruby - Episode 79 | FULL EPISODE | TREEHOUSE DIRECT",
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=d-DBKxUyaFk",
+                "duration": 2975,
+                "title": "Justice League Action Full Season 1 Ep 1 22 2022",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=rzihC6gsJV8",
+                "duration": 1365,
+                "title": "The Wishing Bear | The New Adventures of Winnie the Pooh S1 E16 | Full Episode | @disneykids",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-UtUuT8AJjQ",
+                "duration": 1352,
+                "title": "Recess First Full Episode | The Break In / The New Kid | S1 E1 | Disney Channel",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=rHWI-_FQu5w",
@@ -27,38 +55,19 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=nQ0maWdpMEM",
-                "duration": 411,
-                "title": "SATURDAY MORNING MINIONS Episode 40 \"Clip Clip Hooray\" (NEW 2022) Animated Series HD",
+                "url": "https://www.youtube.com/watch?v=d_vahxFi-0g",
+                "duration": 1368,
+                "title": "Kim Possible Full Episode | Bueno Nacho 🌮  | S1 E6 | Disney Channel",
                 "parts": [
                     "breakfast"
                 ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=SS947vxofBY",
-                "duration": 1445,
-                "title": "Berenstain Bears: Bears For All Seasons/ Grow It - Ep.39",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=X168JZOhZe4",
-                "duration": 1355,
-                "title": "American Dragon Jake Long First Full Episode! | S1 E1 | Old School Training |Disney Channel",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-UtUuT8AJjQ",
-                "duration": 1352,
-                "title": "Recess First Full Episode | The Break In / The New Kid | S1 E1 | Disney Channel",
-                "parts": [
-                    "breakfast"
+                "skip": [
+                    [
+                        2.7,
+                        6.0
+                    ]
                 ],
-                "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=ocgKFDweKHA",
@@ -78,57 +87,17 @@
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=rIhP_1bxJBM",
-                "duration": 1448,
-                "title": "Little Bear | The Rain Dance Play / Your Friend, Little Bear / Fall Dream - Ep. 13",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=d-DBKxUyaFk",
-                "duration": 2975,
-                "title": "Justice League Action Full Season 1 Ep 1 22 2022",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Q8vIdUehDvw",
-                "duration": 1360,
-                "title": "Max & Ruby - Episode 79 | FULL EPISODE | TREEHOUSE DIRECT",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=XC4DFZbOChk",
-                "duration": 1338,
-                "title": "PB&J Otter First Full Episode! | Bye-Bye, PB&J! / Babbleberry Day | S1 E1 | Disney Jr.",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DVN0qUtT0vo",
-                "duration": 1451,
-                "title": "Little Bear | Up All Night / Little Bear's Bath / Father Bear Comes Home - Ep. 3",
+                "url": "https://www.youtube.com/watch?v=gDKaSciBF3k",
+                "duration": 1417,
+                "title": "Stay Tooned | The Real Ghostbusters | S6E13 | Throwback Toons",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=rwp384TLmKs",
@@ -141,44 +110,24 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=7Pl2PhOeHC8",
-                "duration": 1493,
-                "title": "After School Special Podcast Ep 92 - Inhumanoids Revisited: A Retreat into 80s📺",
+                "url": "https://www.youtube.com/watch?v=XcOWOLX1z14",
+                "duration": 2636,
+                "title": "DuckTales First Episode | Woo-oo! 💸 | S1 E1 & E2 | Full Episode | Disney Channel",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=jcbcYJkRZsM",
-                "duration": 1364,
-                "title": "A Pooh Day Afternoon | The New Adventures of Winnie the Pooh S4 E3 | @disneykids",
+                "url": "https://www.youtube.com/watch?v=_879X68fBL4",
+                "duration": 1326,
+                "title": "Great Power | Ultimate Spider-Man S1 E1 | Full Episode",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GZcmKNDgf8I",
-                "duration": 1441,
-                "title": "Mickey Mouse Clubhouse Full Episode | Mickey's Color Adventure 🎨🌈 | S1 E22 | Disney Jr.   ​",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=d0zt3IEC2SQ",
-                "duration": 1495,
-                "title": "Bear in the Big Blue House First Full Episode! | Home Is Where the Bear Is | S1 E1 | Disney Jr.",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=lAn8agLYeA4",
@@ -188,28 +137,27 @@
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=qDm3SaNjJdE",
-                "duration": 2888,
-                "title": "Tom and Jerry | Full Episode Mega Compilation | Vol. 48 | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=DVN0qUtT0vo",
+                "duration": 1451,
+                "title": "Little Bear | Up All Night / Little Bear's Bath / Father Bear Comes Home - Ep. 3",
+                "parts": [
+                    "afternoon"
+                ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=ALfpvnWjNAg",
-                "duration": 3358,
-                "title": "Looney Tunes | Bugs, Porky, Daffy, Sylvester, Elmer, Yosemite Sam Mega Compilation | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=Lo4Og0HCYDg",
+                "duration": 1292,
+                "title": "My Little Pony: Friendship is Magic S8 E7 |  Horse Play | MLP FULL EPISODE",
+                "parts": [
+                    "afternoon"
+                ],
                 "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=HEi0wlQl4w4",
-                "duration": 2509,
-                "title": "Looney Tunes | Yosemite Sam, Bugs Bunny Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1794348411
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=Fg_KxhW8-PY",
@@ -219,16 +167,30 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=kUO_PSVUrRU",
-                "duration": 2245,
-                "title": "Looney Tunes | Yosemite Sam, Bugs, Daffy Mega Compilation | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=iYHrd97CM8E",
+                "duration": 2253,
+                "title": "Looney Tunes | Bugs Bunny & Pals Full Episodes | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=mVc8NMldpls",
+                "duration": 2185,
+                "title": "Looney Tunes | Bugs Bunny 1950's Full Episode Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=M21UsdJnkBY",
-                "duration": 468,
-                "title": "Mickey Mouse - The Worm Turns - 1937",
+                "url": "https://www.youtube.com/watch?v=hr8MJxHN4LE",
+                "duration": 2714,
+                "title": "Tom and Jerry | Golden Era Mega Compilation | Vol. 49 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=kUO_PSVUrRU",
+                "duration": 2245,
+                "title": "Looney Tunes | Yosemite Sam, Bugs, Daffy Mega Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -240,51 +202,23 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=mVc8NMldpls",
-                "duration": 2185,
-                "title": "Looney Tunes | Bugs Bunny 1950's Full Episode Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=F_ETvHtwA10",
-                "duration": 1833,
-                "title": "Looney Tunes | Marvin The Martian Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=R4-3uXHR9og",
-                "duration": 2460,
-                "title": "Looney Tunes | Halloween Episodes Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UMnXBND9J4c",
-                "duration": 494,
-                "title": "Susie, The Little Blue Coupe (1952)",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=oS779xczKdk",
-                "duration": 2110,
-                "title": "Looney Tunes | Classic Bugs, Daffy, Wile, & Porky Cartoon Icons Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=B_fj30b1p_g",
-                "duration": 5015,
-                "title": "Chip And Dale Donald Duck Cartoons Full Episodes | Cartoon Movie for Kids",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=AgLu_dI7y0g",
                 "duration": 5273,
                 "title": "Chip And Dale & Donald Duck Classic Cartoon Over 1 Hour Full Movie",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ubBn-UTpWxw",
+                "duration": 869,
+                "title": "Brown Evil: FULL EPISODE | The Grim Adventures of Billy & Mandy | Cartoon Cartoons",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=pEl3-0GHyoQ",
+                "duration": 3169,
+                "title": "Tom and Jerry | Mega Compilation | Vol. 12 | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -296,41 +230,6 @@
                 "skip_checked": 1794348411
             },
             {
-                "url": "https://www.youtube.com/watch?v=AmwPJ4XoTyc",
-                "duration": 1808,
-                "title": "Looney Tunes🐰| Relaxation Before Winter!🎄| Kids Entertainment😍| Classic Cartoon🤩| @cnindia​",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rehNT9wIjUg",
-                "duration": 4520,
-                "title": "Gulliver's Travels (1939) Jonathan Swift | Adventure, Comedy | Animated Movie",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=g5F-hLzmwTM",
-                "duration": 2710,
-                "title": "Looney Tunes | Classic Porky Pig and Daffy Duck Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=JE4xmxXAfyY",
-                "duration": 4016,
-                "title": "Looney Tunes | Classic Bugs Bunny and Yosemite Sam Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WL43S8SBHHM",
-                "duration": 4315,
-                "title": "Thundercats Saturday Morning MARATHON 🗡️📺 | @GenerationWB",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=H7U7qOseNeI",
                 "duration": 4210,
                 "title": "Scooby-Doo! Where Are You? MARATHON Vol.2  📺 | Classic Scooby-Doo MEGA COMP ⭐️ |  @wbkids",
@@ -338,378 +237,9 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=pEl3-0GHyoQ",
-                "duration": 3169,
-                "title": "Tom and Jerry | Mega Compilation | Vol. 12 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=--nT4ykK9Uw",
-                "duration": 2194,
-                "title": "Looney Tunes | Classic Tweety Bird & Sylvester Compilation | Vol. 9 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7gZQcEM_uQc",
-                "duration": 2933,
-                "title": "Looney Tunes | Bugs Bunny vs. Yosemite Sam Mega Full Episodes Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7okMMtyI5gI",
-                "duration": 1288,
-                "title": "Blackstarr | Kingdom of Neptul | TV Series Full Episodes | Old Cartoons",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=NAjaOUbfCDs",
-                "duration": 467,
-                "title": "Tom and Jerry | Tall in the Trap | 1962 Full Episode | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2T1gBvjWVnE",
-                "duration": 5184,
-                "title": "Looney Tunes 1941-1955 | Classic Compilation  1 | Bugs Bunny | Daffy Duck | Porky Pig | Chuck Jones",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ZJJHL5p9UIE",
-                "duration": 471,
-                "title": "LOONEY TUNES (Looney Toons): Rookie Revue (1941) (Remastered) (HD 1080p)",
-                "skip": [],
-                "skip_checked": 1796427459
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-g0n9uSkXi4",
-                "duration": 1610,
-                "title": "Tom & Jerry | A Very Merry Christmas! 🎄🎅 | Classic Cartoon Compilation | @wbkids​",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rJKht7IY-Xg",
-                "duration": 1349,
-                "title": "Inspector Gadget 117 - The Infiltration | HD | Full Episode",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8mH-stCeanM",
-                "duration": 1404,
-                "title": "Classic Care Bears | FULL EPISODE! Thanksgiving Showdown! Grams Bears Vs. Sour Sam!",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=yGuQLvdzRiE",
                 "duration": 3953,
                 "title": "Mickey's Once Upon a Christmas🎄🎁🎅 | Full Episode | @disneykids",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rfvq3CzrJls",
-                "duration": 2524,
-                "title": "Looney Tunes | Classic Daffy Duck Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=riZ-WualjYA",
-                "duration": 2422,
-                "title": "Tom and Jerry | Full Episode Mega Compilation | Vol. 47 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8qI4zOL2co8",
-                "duration": 2502,
-                "title": "Looney Tunes | Ralph Wolf and Sam Sheepdog Full Episodes Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=c8Z-Yi-Jqy8",
-                "duration": 3889,
-                "title": "Looney Tunes | Classic Foghorn Leghorn Mega Compilation | Vol. 2 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=nSdz5ln2rME",
-                "duration": 2635,
-                "title": "Popeye The Sailor Man Classic Collection HD",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-SdGBMiUWsw",
-                "duration": 427,
-                "title": "Mad Hatter [Columbia/Screen Gems, 1940]",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Rb3gDFLguUI",
-                "duration": 2480,
-                "title": "Looney Tunes | Wile E. Coyote vs Road Runner Episodes Compilation | Vol. 14 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=E__Qk3h18SY",
-                "duration": 2180,
-                "title": "Pink Panther And The Tuba  | 35-Minute Compilation | Pink Panther Show",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=OBMBUks8zCE",
-                "duration": 2625,
-                "title": "Tom and Jerry | Spike The Bulldog Mega Compilation | Full Episodes | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=G_PSxMSupdg",
-                "duration": 324,
-                "title": "The Flintstones | The Invention of Flight | 1960 Pilot Episode Clip | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=4ERPrxW_w60",
-                "duration": 2312,
-                "title": "Looney Tunes | Classic Foghorn Leghorn Mega Compilation | Vol. 1 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=a7To0-PEZOs",
-                "duration": 2116,
-                "title": "Looney Tunes | Classic Tasmanian Devil Moments Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=mCWtvPIUJj4",
-                "duration": 1867,
-                "title": "Looney Tunes | Classic Tweety & Sylvester Compilation | Vol. 2 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=equDXjlJZd0",
-                "duration": 3030,
-                "title": "Looney Tunes | Bugs Bunny Full Episode Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=U-noH_hzCQ0",
-                "duration": 3620,
-                "title": "Looney Tunes | 1 Hour Tweety & Sylvester Compilation | Vol. 8 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_mHcWWOa3aI",
-                "duration": 4557,
-                "title": "Looney Tunes | Wile E. Coyote vs Road Runner Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Pnq_8TiiYUw",
-                "duration": 405,
-                "title": "Popeye's Origin: How He Discovered Spinach - Greek Mirthology (1954) 🎬 - Refurbished Cartoon",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YgDH-GhhqWU",
-                "duration": 3650,
-                "title": "Tom and Jerry | Mega Episode: Golden Era Vol. 10 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ueHkKj_aXxs",
-                "duration": 3565,
-                "title": "Looney Tunes | Classic Tweety & Sylvester Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=XPrF8zuLodw",
-                "duration": 4559,
-                "title": "What's New, Scooby-Doo? MARATHON Vol.2 👻 | Scooby-Doo! MEGA COMP | #KidsCartoons @wbkids",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jNuQ6QL7g-4",
-                "duration": 2502,
-                "title": "Looney Tunes | Witch Hazel and Spooky Scenes Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=znNB46laMkU",
-                "duration": 458,
-                "title": "Cow's Instincts Don't It?: FULL EPISODE | Cow And Chicken | Cartoon Cartoons",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ugJNvkg8o8M",
-                "duration": 3633,
-                "title": "Looney Tunes | Sylvester & Tweety Mega Compilation | Vol. 6 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8kk4Glh6bKY",
-                "duration": 3010,
-                "title": "Tom and Jerry | Full Episodes Mega Compilation | Vol. 32 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=bPgiiPCZt60",
-                "duration": 4788,
-                "title": "Smurftastic adventures with the Smurfs! • Remastered episodes • 1 hour compilation",
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2MURbXaBjjI",
-                "duration": 1719,
-                "title": "Tom & Jerry | Home for Christmas | Classic Cartoon Compilation | WB Kids",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UqTzJpTwFFc",
-                "duration": 1349,
-                "title": "Funny Money 🔍 Inspector Gadget | Full Episode | Season One | Classic Cartoons",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=SAaUjt0N-tA",
-                "duration": 2705,
-                "title": "Tom and Jerry | 1950's Mega Episode | Classic Full Episodes | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=0g355lFHwMs",
-                "duration": 1643,
-                "title": "Looney Tunes | Classic Bugs Bunny Compilation | Vol. 3 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LQ7gni_c_MA",
-                "duration": 2322,
-                "title": "Looney Tunes | Classic Bugs Bunny Mega Compilation | Vol. 3 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=QJzC19JQWr8",
-                "duration": 2884,
-                "title": "Looney Tunes | Classic Bugs Bunny Mega Compilation | Vol. 2 | Warner Classics",
-                "skip": [
-                    [
-                        2872.9,
-                        2883.2
-                    ]
-                ],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=w7sICPn17uE",
-                "duration": 3299,
-                "title": "Looney Tunes | Bugs, Daffy, Porky, & Wile Cartoon Icons Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=P7fy97pEhHs",
-                "duration": 1549,
-                "title": "Looney Tunes | Classic Foghorn Leghorn Compilation | Vol. 3 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=T-mqWkJ99RY",
-                "duration": 3017,
-                "title": "Looney Tunes | Yosemite Sam Mega Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ZCaAuKLc2nI",
-                "duration": 673,
-                "title": "Sir Ed-A-Lot: FULL EPISODE | Ed, Edd n Eddy | Cartoon Cartoons",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DuvKvwdHyKU",
-                "duration": 2138,
-                "title": "Tom and Jerry | Mega Compilation 1940's Episodes | Vol. 44 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YE-pFTEgsjI",
-                "duration": 3705,
-                "title": "Ben 10 👾 Every Episode Season 1 CLASSIC Ben 10 Marathon | Cartoon Network",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=PGbHceB9KV8",
-                "duration": 3217,
-                "title": "Tom and Jerry | Mega Episode: Golden Era Vol. 12 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=06tEl6aackM",
-                "duration": 2193,
-                "title": "Looney Tunes | Wile E. Coyote vs Road Runner Full Episodes | Vol. 13 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DuXwFlL8Usk",
-                "duration": 1508,
-                "title": "Looney Tunes | Classic Bugs Bunny and Daffy Duck Compilation | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=kmhVFHF0w7s",
-                "duration": 559,
-                "title": "Where There's a Wilt There's a Way: FULL EPISODE | Foster's Home for Imaginary Friends",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=heMJpbCXFbA",
-                "duration": 3321,
-                "title": "Looney Tunes | Bugs Bunny Mega Compilation | Vol. 6 | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -721,16 +251,156 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=BYVoZ-NPW80",
-                "duration": 1943,
-                "title": "Looney Tunes | Classic Bugs Bunny vs. Yosemite Sam Compilation | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=F_ETvHtwA10",
+                "duration": 1833,
+                "title": "Looney Tunes | Marvin The Martian Mega Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=7M2FA2rjYg4",
-                "duration": 636,
-                "title": "Betty Boop - Poor Cinderella (1934) Comedy Animated Short",
+                "url": "https://www.youtube.com/watch?v=ZJJHL5p9UIE",
+                "duration": 471,
+                "title": "LOONEY TUNES (Looney Toons): Rookie Revue (1941) (Remastered) (HD 1080p)",
+                "skip": [],
+                "skip_checked": 1796427459
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ccheK0xcqx4",
+                "duration": 3670,
+                "title": "Strawberry Shortcake Classic 🍓 Piece of Cake 🍰 Strawberry Shortcake 🍓 Full Episodes",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=c8Z-Yi-Jqy8",
+                "duration": 3889,
+                "title": "Looney Tunes | Classic Foghorn Leghorn Mega Compilation | Vol. 2 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wH5eg73iE48",
+                "duration": 3928,
+                "title": "Classic Cartoon MARATHON Vol. 6 📺 | Tom & Jerry, Looney Tunes, Scooby-Doo! MEGA COMP ⭐️ | @wbkids",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=nSdz5ln2rME",
+                "duration": 2635,
+                "title": "Popeye The Sailor Man Classic Collection HD",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=M21UsdJnkBY",
+                "duration": 468,
+                "title": "Mickey Mouse - The Worm Turns - 1937",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=JE4xmxXAfyY",
+                "duration": 4016,
+                "title": "Looney Tunes | Classic Bugs Bunny and Yosemite Sam Mega Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8mH-stCeanM",
+                "duration": 1404,
+                "title": "Classic Care Bears | FULL EPISODE! Thanksgiving Showdown! Grams Bears Vs. Sour Sam!",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=R4-3uXHR9og",
+                "duration": 2460,
+                "title": "Looney Tunes | Halloween Episodes Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NAjaOUbfCDs",
+                "duration": 467,
+                "title": "Tom and Jerry | Tall in the Trap | 1962 Full Episode | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YE-pFTEgsjI",
+                "duration": 3705,
+                "title": "Ben 10 👾 Every Episode Season 1 CLASSIC Ben 10 Marathon | Cartoon Network",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=HXh6VTikQDE",
+                "duration": 2470,
+                "title": "Looney Tunes | Classic Foghorn Leghorn & Dog Mega Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Re7laEZVPFc",
+                "duration": 1462,
+                "title": "Winnie the Pooh and a Day for Eeyore.1983.",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-SdGBMiUWsw",
+                "duration": 427,
+                "title": "Mad Hatter [Columbia/Screen Gems, 1940]",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qDm3SaNjJdE",
+                "duration": 2888,
+                "title": "Tom and Jerry | Full Episode Mega Compilation | Vol. 48 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=--nT4ykK9Uw",
+                "duration": 2194,
+                "title": "Looney Tunes | Classic Tweety Bird & Sylvester Compilation | Vol. 9 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=g5F-hLzmwTM",
+                "duration": 2710,
+                "title": "Looney Tunes | Classic Porky Pig and Daffy Duck Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gV_Y2Bs44rI",
+                "duration": 414,
+                "title": "Woody Woodpecker | Pantry Panic | Full Episodes",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=w7sICPn17uE",
+                "duration": 3299,
+                "title": "Looney Tunes | Bugs, Daffy, Porky, & Wile Cartoon Icons Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=UMnXBND9J4c",
+                "duration": 494,
+                "title": "Susie, The Little Blue Coupe (1952)",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2MURbXaBjjI",
+                "duration": 1719,
+                "title": "Tom & Jerry | Home for Christmas | Classic Cartoon Compilation | WB Kids",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -739,82 +409,19 @@
                 "duration": 1377,
                 "title": "FULL EPISODE: The Eds Are Coming | Ed, Edd n Eddy | Cartoon Network",
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=-UAgcfA6TLQ",
-                "duration": 2519,
-                "title": "Looney Tunes | Classic Bugs Bunny Mega Compilation | Vol. 4 | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=jNuQ6QL7g-4",
+                "duration": 2502,
+                "title": "Looney Tunes | Witch Hazel and Spooky Scenes Mega Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=AZbq2Gt2zCg",
-                "duration": 1154,
-                "title": "Chilly Willy Full Episodes 🐧Legend Of Rockabye Point 🐧Kids Show",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Edr6_-L3bi4",
-                "duration": 1424,
-                "title": "Scooby-Doo! | Scaredy Cats Scooby & Shaggy | Classic Cartoon Compilation | WB Kids",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IhJdoBo_wm8",
-                "duration": 634,
-                "title": "BETTY BOOP: Poor Cinderella - Full Cartoon Episode - HD",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8JuVMoGj6fE",
-                "duration": 1441,
-                "title": "Looney Tunes | Classic Wile E. Coyote & Road Runner Compilation | Vol. 2 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=R8MmWAt7QRg",
-                "duration": 2203,
-                "title": "Tom and Jerry | Mega Compilation | Vol. 42 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2Mb3gViBg04",
-                "duration": 3271,
-                "title": "Looney Tunes | Classic Foghorn Leghorn Mega Compilation | Vol. 3 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=NYCzCADT3yM",
-                "duration": 3631,
-                "title": "Looney Tunes | Bugs Bunny Mega Compilation | Vol. 7 | Warner Classics",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Ul99OQEXEdc",
-                "duration": 3343,
-                "title": "CLASSIC POWERPUFF MARATHON | The Powerpuff Girls COMPILATIONS | Cartoon Network",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=xh0t_vOmvpA",
-                "duration": 1295,
-                "title": "Busted: FULL EPISODE | Foster's Home for Imaginary Friends | Cartoon Cartoons",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=yldUtqaDd7w",
-                "duration": 622,
-                "title": "Betty Boop: Poor Cinderella",
+                "url": "https://www.youtube.com/watch?v=ALfpvnWjNAg",
+                "duration": 3358,
+                "title": "Looney Tunes | Bugs, Porky, Daffy, Sylvester, Elmer, Yosemite Sam Mega Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -826,16 +433,149 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=BRf7DWy0_-s",
-                "duration": 3689,
-                "title": "It's Moving Day! | 1 Hour of Woody Woodpecker Full Episodes",
+                "url": "https://www.youtube.com/watch?v=f-vwXP0XNXc",
+                "duration": 2410,
+                "title": "Tom and Jerry | Mega Compilation | Vol. 34 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7gZQcEM_uQc",
+                "duration": 2933,
+                "title": "Looney Tunes | Bugs Bunny vs. Yosemite Sam Mega Full Episodes Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=zSkpE3WThek",
-                "duration": 1422,
-                "title": "Casper The Friendly Ghost | Frightday The 13th |  Full Episode | Cartoons For Kids",
+                "url": "https://www.youtube.com/watch?v=vX2g-VnhbU8",
+                "duration": 4082,
+                "title": "The Land Before Time | The Bright Circle Celebration | Cartoons For Kids | Kids Movies",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=sbLS_v7DNlc",
+                "duration": 1384,
+                "title": "FULL EPISODE Moral Decay / Meet The Beat Alls | Classic Powerpuff Girls | Cartoon Network",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=hx76uPpiaOk",
+                "duration": 3247,
+                "title": "Tom and Jerry | Mega Episode: Golden Era Vol. 9 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Vhczg0RE_rQ",
+                "duration": 3642,
+                "title": "60 MINUTES of the Loud House Kids on the Clock ⏰ | @Nicktoons",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=oS779xczKdk",
+                "duration": 2110,
+                "title": "Looney Tunes | Classic Bugs, Daffy, Wile, & Porky Cartoon Icons Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=4ERPrxW_w60",
+                "duration": 2312,
+                "title": "Looney Tunes | Classic Foghorn Leghorn Mega Compilation | Vol. 1 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=equDXjlJZd0",
+                "duration": 3030,
+                "title": "Looney Tunes | Bugs Bunny Full Episode Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=JmFiRwntHwc",
+                "duration": 4084,
+                "title": "The New Adventures of Winnie the Pooh Full Episode Marathon 🧸🍿| @disneykids",
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=PGbHceB9KV8",
+                "duration": 3217,
+                "title": "Tom and Jerry | Mega Episode: Golden Era Vol. 12 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=AmwPJ4XoTyc",
+                "duration": 1808,
+                "title": "Looney Tunes🐰| Relaxation Before Winter!🎄| Kids Entertainment😍| Classic Cartoon🤩| @cnindia​",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-g0n9uSkXi4",
+                "duration": 1610,
+                "title": "Tom & Jerry | A Very Merry Christmas! 🎄🎅 | Classic Cartoon Compilation | @wbkids​",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=0n6HvjoWct8",
+                "duration": 1600,
+                "title": "Cozy Christmas Classics! ☕️🎁 | Tom & Jerry | @wbkids",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=tqb1LjUZ_Fo",
+                "duration": 1349,
+                "title": "The Law 🚓 Full Episode | The Amazing World of Gumball | Cartoon Network",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Pnq_8TiiYUw",
+                "duration": 405,
+                "title": "Popeye's Origin: How He Discovered Spinach - Greek Mirthology (1954) 🎬 - Refurbished Cartoon",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=y-HZZ-uutxw",
+                "duration": 2640,
+                "title": "Tom and Jerry | Golden Era Mega Compilation | Vol. 35 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=yUclh37YWCQ",
+                "duration": 1265,
+                "title": "A Scooby-Doo! Christmas | FULL EPISODE | What's New, Scooby Doo?! | Boomerang UK",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ugJNvkg8o8M",
+                "duration": 3633,
+                "title": "Looney Tunes | Sylvester & Tweety Mega Compilation | Vol. 6 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=B_fj30b1p_g",
+                "duration": 5015,
+                "title": "Chip And Dale Donald Duck Cartoons Full Episodes | Cartoon Movie for Kids",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=06tEl6aackM",
+                "duration": 2193,
+                "title": "Looney Tunes | Wile E. Coyote vs Road Runner Full Episodes | Vol. 13 | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
@@ -847,47 +587,261 @@
                 "skip_checked": 1794348411
             },
             {
-                "url": "https://www.youtube.com/watch?v=Ph7iu3xlpFY",
-                "duration": 3348,
-                "title": "Tom and Jerry | Mega Episode: Golden Era Vol. 1 | Warner Classics",
+                "url": "https://www.youtube.com/watch?v=Iid-b2qUlV4",
+                "duration": 663,
+                "title": "Snoopy & The Giant Pumpkin & more Snoopy clips! | The Snoopy Show Compilation | Apple TV+",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=eorZPofEdko",
+                "duration": 1205,
+                "title": "CARTOON ONLY: The World Of Peter Rabbit & Friends - The Tale of the Flopsy Bunnies & Mrs Tittlemouse",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OBMBUks8zCE",
+                "duration": 2625,
+                "title": "Tom and Jerry | Spike The Bulldog Mega Compilation | Full Episodes | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Pd7kbdpiusc",
+                "duration": 2173,
+                "title": "A Christmas Carol with a Looney Twist 🎄 | Looney Tunes | @wbkids",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=INbJ7CIWCp0",
+                "duration": 3489,
+                "title": "Halloween Episodes | Full Episodes | Clifford's Puppy Days",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DLct1oqOv2I",
+                "duration": 689,
+                "title": "The Magic Tree of Nowhere: FULL EPISODE | Courage The Cowardly Dog | Cartoon Cartoons",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=UCImdP7JxNU",
+                "duration": 662,
+                "title": "Heads of Beef: FULL EPISODE | Courage The Cowardly Dog | Cartoon Cartoons",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=mCWtvPIUJj4",
+                "duration": 1867,
+                "title": "Looney Tunes | Classic Tweety & Sylvester Compilation | Vol. 2 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=_mHcWWOa3aI",
+                "duration": 4557,
+                "title": "Looney Tunes | Wile E. Coyote vs Road Runner Mega Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=rJKht7IY-Xg",
+                "duration": 1349,
+                "title": "Inspector Gadget 117 - The Infiltration | HD | Full Episode",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=oJHuDu9bLV4",
+                "duration": 3730,
+                "title": "Welcome to Mr Bean's Christmas Kingdom! | Funny Episodes | 4K | Mr Bean TV",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GaSM5qlU5Vg",
+                "duration": 2408,
+                "title": "Looney Tunes | Classic Wile E. Coyote vs. Road Runner Mega Compilation | Vol. 4 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3YHO81QWQmU",
+                "duration": 1451,
+                "title": "Tom and Jerry Singapore Full Episodes | Cartoon Network Asia | @wbkids​",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8kk4Glh6bKY",
+                "duration": 3010,
+                "title": "Tom and Jerry | Full Episodes Mega Compilation | Vol. 32 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Rucid0bIvM4",
+                "duration": 3361,
+                "title": "George's Broken Leg 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gV3Nfuhkr3Y",
+                "duration": 3409,
+                "title": "Arthur FULL MOVIE | Arthur and the Haunted Tree House 🫣 | PBS KIDS",
                 "skip": [
                     [
-                        1774.6,
-                        1782.2
+                        0.0,
+                        5.3
+                    ],
+                    [
+                        3390.1,
+                        3408.1
                     ]
                 ],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=sebXceA9Jcc",
-                "duration": 1789,
-                "title": "Jerry’s Daily Routine is PURE CHAOS!😂🐭| Tom & Jerry | Classic Cartoon🤓|@cnindia ​",
+                "url": "https://www.youtube.com/watch?v=ml1V0P3VOyM",
+                "duration": 712,
+                "title": "The Downer | FULL EPISODE | The Amazing World of Gumball | Cartoon Network UK",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=kOcXd1tbr_Y",
+                "duration": 700,
+                "title": "Several Leagues Above the Sea: FULL EPISODE | The Marvelous Misadventures of Flapjack",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DuXwFlL8Usk",
+                "duration": 1508,
+                "title": "Looney Tunes | Classic Bugs Bunny and Daffy Duck Compilation | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=mIBY9GqoRsU",
-                "duration": 2559,
-                "title": "Bean Picking | Funny Episodes | Mr Bean Official",
+                "url": "https://www.youtube.com/watch?v=8tS-IVgdP14",
+                "duration": 1980,
+                "title": "Parasailing Fishing | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Nostalgic Cartoon",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=AZbq2Gt2zCg",
+                "duration": 1154,
+                "title": "Chilly Willy Full Episodes 🐧Legend Of Rockabye Point 🐧Kids Show",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=CJDBuCBCh_A",
-                "duration": 1323,
-                "title": "TMNT (1987) FULL EPISODE: \"Return of the Technodrome\" 🌎 | Teenage Mutant Ninja Turtles",
+                "url": "https://www.youtube.com/watch?v=rnis8lg1DbA",
+                "duration": 303,
+                "title": "George goes to Japan 🇯🇵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MUyWV16cGys",
+                "duration": 2308,
+                "title": "Tom and Jerry | Quackers and Bird Friends Mega Compilation | Vol. 40 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8JuVMoGj6fE",
+                "duration": 1441,
+                "title": "Looney Tunes | Classic Wile E. Coyote & Road Runner Compilation | Vol. 2 | Warner Classics",
                 "skip": [],
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=ZcLhESBgLfo",
-                "duration": 1363,
-                "title": "FULL EPISODE - Operation: I.-S.C.R.E.A.M. | Codename: Kids Next Door | Cartoon Network",
+                "url": "https://www.youtube.com/watch?v=G_PSxMSupdg",
+                "duration": 324,
+                "title": "The Flintstones | The Invention of Flight | 1960 Pilot Episode Clip | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=xh0t_vOmvpA",
+                "duration": 1295,
+                "title": "Busted: FULL EPISODE | Foster's Home for Imaginary Friends | Cartoon Cartoons",
+                "skip": [],
+                "skip_checked": 1794875754
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2l8pGpm13G4",
+                "duration": 4247,
+                "title": "Get Into the Holiday Spirit with Bugs, Tom & Jerry | FULL EPISODE MARATHON | Boomerang UK",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZCaAuKLc2nI",
+                "duration": 673,
+                "title": "Sir Ed-A-Lot: FULL EPISODE | Ed, Edd n Eddy | Cartoon Cartoons",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iT-ozlJGiE0",
+                "duration": 2971,
+                "title": "The great pumpkin (Charlie brown)",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bPgiiPCZt60",
+                "duration": 4788,
+                "title": "Smurftastic adventures with the Smurfs! • Remastered episodes • 1 hour compilation",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=HEi0wlQl4w4",
+                "duration": 2509,
+                "title": "Looney Tunes | Yosemite Sam, Bugs Bunny Mega Compilation | Warner Classics",
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RhQ_TWK9gFM",
+                "duration": 1346,
+                "title": "Pups Save Christmas (FULL EPISODE) | Limited Time Special Episode! 🎅🏻 | PAW Patrol",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DuvKvwdHyKU",
+                "duration": 2138,
+                "title": "Tom and Jerry | Mega Compilation 1940's Episodes | Vol. 44 | Warner Classics",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=BltGPUU5OG0",
+                "duration": 1332,
+                "title": "Octonauts 🦜 Amazon Adventure 🌳 Season 3 Special Full Episode 🐙 Cartoon for Kids",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Ul99OQEXEdc",
+                "duration": 3343,
+                "title": "CLASSIC POWERPUFF MARATHON | The Powerpuff Girls COMPILATIONS | Cartoon Network",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1795385758
             },
             {
                 "url": "https://www.youtube.com/watch?v=7daF-MW3xXU",
@@ -897,47 +851,7 @@
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=CKLpJpVqpJo",
-                "duration": 4443,
-                "title": "Tom and Jerry Tales Saturday Morning MARATHON 📺 | @GenerationWB",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LdjYoXc9jrc",
-                "duration": 3615,
-                "title": "An 80s Saturday Morning with SPACE STARS | Complete with Commercials From 1981",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=NIxmzVli_aY",
-                "duration": 4079,
-                "title": "The Land Before Time Full Episodes | The Great Egg Adventure | Kids Cartoon | Videos For Kids",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tg7ovSctPX8",
-                "duration": 700,
-                "title": "⚔️ FULL EPISODE: Hall of Egress ⚔️ | Adventure Time | Cartoon Network",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=LDsweqVjyc4",
@@ -948,6 +862,16 @@
                 ],
                 "skip": [],
                 "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=tg7ovSctPX8",
+                "duration": 700,
+                "title": "⚔️ FULL EPISODE: Hall of Egress ⚔️ | Adventure Time | Cartoon Network",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
             },
             {
                 "url": "https://www.youtube.com/watch?v=mMb2rPd04oc",
@@ -970,142 +894,43 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=gV3Nfuhkr3Y",
-                "duration": 3409,
-                "title": "Arthur FULL MOVIE | Arthur and the Haunted Tree House 🫣 | PBS KIDS",
+                "url": "https://www.youtube.com/watch?v=AzC0GiZmu-M",
+                "duration": 2947,
+                "title": "Space Ghost EPIC Crossover movie 💥 ｜ Super Adventures ｜ 💥 ｜ Cartoon Network 1993",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [
                     [
                         0.0,
-                        5.3
+                        64.9
                     ],
                     [
-                        3390.1,
-                        3408.1
-                    ]
-                ],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=PR3R21dpW5U",
-                "duration": 375,
-                "title": "Saturday Morning Minions | Season One | Episodes 1-10",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8fKNkiJl_Ro",
-                "duration": 1719,
-                "title": "Looney Tunes | Summer Vacation! | WB Kids",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=50htNj0VRio",
-                "duration": 1927,
-                "title": "Happy Heelerween! 🎃 💙 | 30 MINUTES of Spooky Fun and Games 👻 | Bluey",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_BR2WnlTaqU",
-                "duration": 1559,
-                "title": "Elmo and Abby’s Morning Routine | Sesame Street Full Episode",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Bg9qw4GbGfk",
-                "duration": 4007,
-                "title": "PJ Masks Full Episodes | PJ Seeker | 1 Hour | Cartoons for Kids | Animation for Kids",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=VhMkrudxLXQ",
-                "duration": 1430,
-                "title": "🥧 Garfield's Thanksgiving 🦃 Garfield & Friends 🍂",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GF6XgLXaZOY",
-                "duration": 2360,
-                "title": "VeggieTales | Making Good Choices | 30 Steps to Being Good (Step 1)",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ufk0_UwrkbA",
-                "duration": 1594,
-                "title": "Daniel Tiger FULL EPISODE | Daniel’s Job at the Market/Job at the Enchanted Garden | PBS KIDS",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [
-                    [
-                        0.0,
-                        5.1
+                        493.6,
+                        649.4
                     ],
                     [
-                        1575.2,
-                        1593.1
+                        1015.4,
+                        1075.4
+                    ],
+                    [
+                        1447.9,
+                        1553.5
+                    ],
+                    [
+                        1925.9,
+                        2054.7
+                    ],
+                    [
+                        2427.0,
+                        2511.6
+                    ],
+                    [
+                        2888.2,
+                        2903.9
                     ]
                 ],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ebiDCZSGVEw",
-                "duration": 4451,
-                "title": "Paw Print Picasso + more| Full Episodes | Clifford's Puppy Days",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=vX2g-VnhbU8",
-                "duration": 4082,
-                "title": "The Land Before Time | The Bright Circle Celebration | Cartoons For Kids | Kids Movies",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Hj3oHnI8ULE",
-                "duration": 3748,
-                "title": "Looney Goes Haywire! 😜 | Looney Tunes🐰| Funny Video | Compilation | Cartoon for Kids 😍| @cnindia",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=tSAKzVP2IGk",
@@ -1120,7 +945,147 @@
                         5.1
                     ]
                 ],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=08UYIjX2LWc",
+                "duration": 1770,
+                "title": "OUR FIRST SATURDAY DETENTION",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NWG8T2WOSVQ",
+                "duration": 1272,
+                "title": "6 FULL EPISODES of Teeny Mutant Ninja Turtles! 🐢🍕 | Episodes 1-6 | Nick Jr.",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8fKNkiJl_Ro",
+                "duration": 1719,
+                "title": "Looney Tunes | Summer Vacation! | WB Kids",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=PR3R21dpW5U",
+                "duration": 375,
+                "title": "Saturday Morning Minions | Season One | Episodes 1-10",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=we8amlzi-jg",
+                "duration": 1308,
+                "title": "Caillou English Full Episodes | Caillou and the Loud Lunch | Cartoon Movie | Cartoons for Kids",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Hj3oHnI8ULE",
+                "duration": 3748,
+                "title": "Looney Goes Haywire! 😜 | Looney Tunes🐰| Funny Video | Compilation | Cartoon for Kids 😍| @cnindia",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=BhKjUYfY9NE",
+                "duration": 448,
+                "title": "Saturday Morning Minions | Season 2 | Episodes 11-20",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=aoBRfh1q9x8",
+                "duration": 3976,
+                "title": "Marvel's Avengers Assemble S3 Eps 4-6 | Full Episodes | ‪@MarvelHQ",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZcLhESBgLfo",
+                "duration": 1363,
+                "title": "FULL EPISODE - Operation: I.-S.C.R.E.A.M. | Codename: Kids Next Door | Cartoon Network",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=j2wRH-Gx8Tk",
+                "duration": 3798,
+                "title": "Season 4 - FULL EPISODE MARATHON 🐢 | TMNT (1987) | Teenage Mutant Ninja Turtles",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=O9Nw51J1r8E",
+                "duration": 1391,
+                "title": "FULL EPISODE: Moral Decay/Meet the Beat Alls | Powerpuff Girls | Cartoon Network",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CKLpJpVqpJo",
+                "duration": 4443,
+                "title": "Tom and Jerry Tales Saturday Morning MARATHON 📺 | @GenerationWB",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3BmxbmedMMc",
+                "duration": 1322,
+                "title": "Twas the Night Before Spongemas FULL EPISODE | SpongeBob Christmas Special",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=NIxmzVli_aY",
+                "duration": 4079,
+                "title": "The Land Before Time Full Episodes | The Great Egg Adventure | Kids Cartoon | Videos For Kids",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=WJQJQrbsuIE",
@@ -1143,37 +1108,7 @@
                         1608.2
                     ]
                 ],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ccheK0xcqx4",
-                "duration": 3670,
-                "title": "Strawberry Shortcake Classic 🍓 Piece of Cake 🍰 Strawberry Shortcake 🍓 Full Episodes",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=O9Nw51J1r8E",
-                "duration": 1391,
-                "title": "FULL EPISODE: Moral Decay/Meet the Beat Alls | Powerpuff Girls | Cartoon Network",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=we8amlzi-jg",
-                "duration": 1308,
-                "title": "Caillou English Full Episodes | Caillou and the Loud Lunch | Cartoon Movie | Cartoons for Kids",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=BnOkMxQ8TPc",
@@ -1186,74 +1121,14 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=5lp4DVPFb5g",
-                "duration": 1527,
-                "title": "Hero Elementary FULL EPISODE | Heroes in Space! | PBS KIDS",
+                "url": "https://www.youtube.com/watch?v=PcD_9i7sfFE",
+                "duration": 1365,
+                "title": "FULL EPISODE: My Fair Mandy | Grim Adventures of Bill and Mandy | Cartoon Network",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GTk44O_So7o",
-                "duration": 3368,
-                "title": "George's New Job 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Xn-oLJ_XtkE",
-                "duration": 1496,
-                "title": "Dinosaurs | The Busasaurus | Full Episode | The Magic School Bus",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3BmxbmedMMc",
-                "duration": 1322,
-                "title": "Twas the Night Before Spongemas FULL EPISODE | SpongeBob Christmas Special",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=c0KlvkCKpE4",
-                "duration": 1324,
-                "title": "🔊FULL EPISODE: Bubblevicious/The Bare Facts | Powerpuff Girls | Cartoon Network",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=roV4dIuhSNk",
-                "duration": 1328,
-                "title": "TMNT (1987) FULL EPISODE: \"Usagi Yojimbo\" 🐰 | Teenage Mutant Ninja Turtles",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Vhczg0RE_rQ",
-                "duration": 3642,
-                "title": "60 MINUTES of the Loud House Kids on the Clock ⏰ | @Nicktoons",
-                "parts": [
-                    "breakfast"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=P-Bjjj-yERE",
@@ -1266,14 +1141,63 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=Q73E0G4YkDs",
-                "duration": 1560,
-                "title": "Time For Family Fun! | Full Episodes | Bluey",
+                "url": "https://www.youtube.com/watch?v=Xn-oLJ_XtkE",
+                "duration": 1496,
+                "title": "Dinosaurs | The Busasaurus | Full Episode | The Magic School Bus",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ufk0_UwrkbA",
+                "duration": 1594,
+                "title": "Daniel Tiger FULL EPISODE | Daniel’s Job at the Market/Job at the Enchanted Garden | PBS KIDS",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [
+                    [
+                        0.0,
+                        5.1
+                    ],
+                    [
+                        1575.2,
+                        1593.1
+                    ]
+                ],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=VhMkrudxLXQ",
+                "duration": 1430,
+                "title": "🥧 Garfield's Thanksgiving 🦃 Garfield & Friends 🍂",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Ydk3PgfTmVU",
+                "duration": 4012,
+                "title": "Ultimate Spider-Man S1 Eps 4-6 | Full Episode Compilation | ‪@MarvelHQ",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=J3gIu1vnOUM",
+                "duration": 1416,
+                "title": "SuperKitties Full Episode \"Friendsgiving Feast\"! 🎬🍁 | Disney Jr.",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=3l-jVpuVlcQ",
@@ -1291,6 +1215,56 @@
                 "skip_checked": 1794348411
             },
             {
+                "url": "https://www.youtube.com/watch?v=P6cTjxyyUIc",
+                "duration": 3452,
+                "title": "Owlette's Mistake 🦉 PJ Masks Full Episodes 🦸 Superhero Cartoons for Kids #pjmasks",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=roV4dIuhSNk",
+                "duration": 1328,
+                "title": "TMNT (1987) FULL EPISODE: \"Usagi Yojimbo\" 🐰 | Teenage Mutant Ninja Turtles",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ebiDCZSGVEw",
+                "duration": 4451,
+                "title": "Paw Print Picasso + more| Full Episodes | Clifford's Puppy Days",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1795993067
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=AoIaElLldhM",
+                "duration": 1366,
+                "title": "FULL EPISODE: Haunted | Teen Titans | Cartoon Network",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FwjIctlLXgY",
+                "duration": 1811,
+                "title": "Pet Rescue | 30 Minute Compilation | Doc McStuffins | Disney Jr.",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=F4TUODIjFv8",
                 "duration": 2478,
                 "title": "👻 FULL EPISODES: Terror Tales of the Park I & II 🎃 | Halloween Special",
@@ -1298,17 +1272,17 @@
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=NWG8T2WOSVQ",
-                "duration": 1272,
-                "title": "6 FULL EPISODES of Teeny Mutant Ninja Turtles! 🐢🍕 | Episodes 1-6 | Nick Jr.",
+                "url": "https://www.youtube.com/watch?v=8Xz0-khYoro",
+                "duration": 1181,
+                "title": "Curious George 🐵👻HALLOWEEN SPECIAL - In the Dark 🎃🐵 Kids Cartoon 🐵 Kids Movies | Videos for Kids",
                 "parts": [
                     "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1795993067
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=3bLNQgRn-Wg",
@@ -1321,14 +1295,54 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=bcayCcJ36V4",
-                "duration": 4994,
-                "title": "80s Weekday After School Cartoons With Commercials Full Episodes",
+                "url": "https://www.youtube.com/watch?v=Bg9qw4GbGfk",
+                "duration": 4007,
+                "title": "PJ Masks Full Episodes | PJ Seeker | 1 Hour | Cartoons for Kids | Animation for Kids",
                 "parts": [
-                    "afternoon"
+                    "breakfast"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=BVFVa4qup8A",
+                "duration": 440,
+                "title": "Bluey \"Omelette\" Full Episode! 💙 | Bingo helps Mum Cook! | Disney Jr.",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=PzDcvFgn42k",
+                "duration": 4015,
+                "title": "Marvel's Avengers Assemble S1 Eps 1-3 | Full Episode Compilation | @MarvelHQ",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bmLklzwS1Wk",
+                "duration": 3301,
+                "title": "Mr HATES The Rain | Mr Bean Animated Season 2 | Full Episodes | Mr Bean Adventures",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=HquuJWrJbLY",
+                "duration": 4425,
+                "title": "It's Time for School! 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+                "parts": [
+                    "breakfast"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
             },
             {
                 "url": "https://www.youtube.com/watch?v=j56AbKtYR84",
@@ -1341,84 +1355,14 @@
                 "skip_checked": 1795993067
             },
             {
-                "url": "https://www.youtube.com/watch?v=LMTdyZzLYvo",
-                "duration": 4271,
-                "title": "Flash back to Saturday morning for kids in the 70s and 80s. Schoolhouse Rock!",
+                "url": "https://www.youtube.com/watch?v=mXrzz5gJJMw",
+                "duration": 4879,
+                "title": "One Day at Horrorland  | FULL EPISODES | Spooky Cartoons | Goosebumps | Scholastic After School",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=am-tMHpFE2c",
-                "duration": 1027,
-                "title": "The 3pm AFTER SCHOOL 80s Cartoon RITUAL - That RULED EVERY Gen X AFTERNOON",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=eQxB70XIgNw",
-                "duration": 3432,
-                "title": "ABC Afterschool Specials - \"Stoned\" - WLS Channel 7 (Complete Broadcast, 11/12/1980) 📺 🚬 😵",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=OC6WA9VN904",
-                "duration": 2650,
-                "title": "Back To School with MONSTERS! 😈 | Aaahh!!! Real Monsters | Nicktoons",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8h6_YoHQwP8",
-                "duration": 534,
-                "title": "1980s Saturday Morning Cartoons - Nothing Like This Today!",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Nyrn_prvr08",
-                "duration": 2821,
-                "title": "Back to School with Franklin Special",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=pWDYVJhlUaQ",
-                "duration": 2821,
-                "title": "Franklin Back To School Special",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=HFY_Q6kl6II",
-                "duration": 3757,
-                "title": "Tom and Jerry 😺🐭| The Chase Gets Wild! 🐾 | Compilation | 90s cartoons | Kids Cartoon | @cnindia",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=RVqEjOP8C5c",
@@ -1428,57 +1372,77 @@
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=HquuJWrJbLY",
-                "duration": 4425,
-                "title": "It's Time for School! 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
+                "url": "https://www.youtube.com/watch?v=aUulQLqOaRY",
+                "duration": 1256,
+                "title": "1980s Saturday Morning British Cartoons - Nothing Like This Today!",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1794348411
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=UisLIsbHQaE",
-                "duration": 1442,
-                "title": "Curious George 🐑 George Goes to the Farm 🚜 Kids Cartoon 🐵 Kids Movies 🐵 Videos for Kids",
+                "url": "https://www.youtube.com/watch?v=FGdWZpC5byY",
+                "duration": 3252,
+                "title": "ABC Afterschool Special - \"My Mom's Having a Baby\" (Complete Broadcast, 2/16/1977) 👶 📺",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795905647
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=u_Ux3jOgmGo",
-                "duration": 2230,
-                "title": "Retro 80s Halloween Specials",
+                "url": "https://www.youtube.com/watch?v=yd0UFTsX_oc",
+                "duration": 2959,
+                "title": "25 FORGOTTEN TV Shows Every 1970s Kid Watched After School",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=JmFiRwntHwc",
-                "duration": 4084,
-                "title": "The New Adventures of Winnie the Pooh Full Episode Marathon 🧸🍿| @disneykids",
+                "url": "https://www.youtube.com/watch?v=db752noDmQU",
+                "duration": 3756,
+                "title": "She's Diving For GOLD 🥽 Cartoons For Kids | Antiks Full Episodes | After School Club",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795993067
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=uGKeb2hTl90",
-                "duration": 1496,
-                "title": "Takes a Dive | Coral Reefs | Sharks | Underwater Habitats | Full Episode | The Magic School Bus",
+                "url": "https://www.youtube.com/watch?v=OC6WA9VN904",
+                "duration": 2650,
+                "title": "Back To School with MONSTERS! 😈 | Aaahh!!! Real Monsters | Nicktoons",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1E2BUELaC7Y",
+                "duration": 2634,
+                "title": "Woody Woodpecker | Woody Dines Out | Old Cartoon | Woody Woodpecker Full Episodes",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=F2gZQUWND74",
+                "duration": 640,
+                "title": "10 Saturday Morning Cartoons That Ruled the 1980s",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=K52mrHptn08",
@@ -1491,49 +1455,39 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=OIktUIEbbHA",
-                "duration": 533,
-                "title": "Kipper Gets a Visitor | Kipper the Dog | Season 1 Full Episode | Kids Cartoon Show",
+                "url": "https://www.youtube.com/watch?v=pWDYVJhlUaQ",
+                "duration": 2821,
+                "title": "Franklin Back To School Special",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795993067
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=3lT0tcnFjvU",
-                "duration": 3081,
-                "title": "Time for School with Elmo & Friends! | TWO Sesame Street Full Episodes",
+                "url": "https://www.youtube.com/watch?v=bkqVyfV9CHY",
+                "duration": 1281,
+                "title": "Bobby's World - Swim By Me | Full Episode | Classic 90s Cartoon | Kabillion",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=XVpDSxezAAs",
-                "duration": 1207,
-                "title": "Curious George 🐵  Bath Time! 🐵 20 Minute Show 🐵  Kids Cartoon 🐵  Kids Movies 🐵 Videos for Kids",
+                "url": "https://www.youtube.com/watch?v=Nyrn_prvr08",
+                "duration": 2821,
+                "title": "Back to School with Franklin Special",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=ey15OFV4YS4",
-                "duration": 4580,
-                "title": "Let's Learn Routines with Elmo!☀️🛁 | THREE Sesame Street Full Episodes!",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=CtGSqncxnTE",
-                "duration": 5315,
-                "title": "A Disney Halloween",
+                "url": "https://www.youtube.com/watch?v=rehNT9wIjUg",
+                "duration": 4520,
+                "title": "Gulliver's Travels (1939) Jonathan Swift | Adventure, Comedy | Animated Movie",
                 "parts": [
                     "afternoon"
                 ],
@@ -1548,137 +1502,7 @@
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=PqEYwJF9tb0",
-                "duration": 378,
-                "title": "Sesame Street: 80s Music Mashup Parody",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=kZ-IOh9-f90",
-                "duration": 1351,
-                "title": "Dude, We're Getting the Band Back Together 🎸 | Full Episode | Phineas and Ferb |Disney Channel",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=va9N_PNimvA",
-                "duration": 3405,
-                "title": "Mister Rogers Visits Sesame Street | Sesame Street Classics Full Episode",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=5WZ_MxhB634",
-                "duration": 744,
-                "title": "MONEY MONEY MONEY! 🤑 | Teen Titans Go! | @dckids",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rs3J_o_DdtY",
-                "duration": 3344,
-                "title": "George's First Camping Trip! 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=T4uKrmq5i1U",
-                "duration": 2384,
-                "title": "Bluey Season 3 New Full Episodes 💙🧡 | Featuring Granny Mobile, Faceytalk and more! | Bluey",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=1f4nhhq4VOU",
-                "duration": 2581,
-                "title": "Meet Strawberry Shortcake | Strawberry Shortcake Classic | Full Movie",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Rucid0bIvM4",
-                "duration": 3361,
-                "title": "George's Broken Leg 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wXLBNFd1xro",
-                "duration": 402,
-                "title": "EVEN MORE Full Bluey Minisodes! - Part 2 💙 | Butlers, Alongside, Robo Bingo | Bluey",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BvCX_Vo-v38",
-                "duration": 1485,
-                "title": "Curious George gets a New Toy! | 25 Minutes of Curious George | Animated Cartoons For Children",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1793917727
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wzD7zXuhY4k",
-                "duration": 3444,
-                "title": "The Donuts are Everywhere! 🐵 Curious George 🐵 Kids Cartoon 🐵 Kids Movies",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1794348411
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=x8KjtQiolfg",
-                "duration": 3444,
-                "title": "George Goes to Kindergarten 📚🚌 | Curious George Compilation | Adventure & Play",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=hZdDFePVmwY",
-                "duration": 2178,
-                "title": "A Looney Christmas Carol! 🎁 | Looney Tuesdays | #ChristmasCartoons #KidsCartoons @wbkids",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=Mz6U_sDUyHQ",
@@ -1691,14 +1515,203 @@
                 "skip_checked": 1794348411
             },
             {
-                "url": "https://www.youtube.com/watch?v=6qt6-uarltw",
-                "duration": 364,
-                "title": "Persephone in the Underworld",
+                "url": "https://www.youtube.com/watch?v=8FPQa7X4nXE",
+                "duration": 1301,
+                "title": "Pawn of Shadows: FULL EPISODE | Scooby-Doo Mystery Incorporated",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1795385758
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=H1Grdy-o1x8",
+                "duration": 3089,
+                "title": "Elmo's Rainbow and Bubbles! | TWO Sesame Street Full Episodes",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YlsN25GLQKI",
+                "duration": 1496,
+                "title": "Spins a Web | Halloween Full Episode | The Magic School Bus",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=HFY_Q6kl6II",
+                "duration": 3757,
+                "title": "Tom and Jerry 😺🐭| The Chase Gets Wild! 🐾 | Compilation | 90s cartoons | Kids Cartoon | @cnindia",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ph_MWX3SrT8",
+                "duration": 2881,
+                "title": "George Builds an Igloo! __ Curious George __ 40 Minute Compilation __Kids Movies __ Videos for Kids",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=pFjpVMpieGc",
+                "duration": 4118,
+                "title": "Being Brave 💪🏼 | 1 Hour of Full Episodes | The Land Before Time",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1794348411
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3Dw44RV4-tY",
+                "duration": 2662,
+                "title": "Let's Get Dangerous 💰 | Full Episode | DuckTales",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jnf6H1MuD_I",
+                "duration": 685,
+                "title": "The Truth About 80s Cartoon Remakes & 5 Shows You Won't Admit You Loved",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ej7ERG1zFU4",
+                "duration": 1295,
+                "title": "Escape from Mystery Manor: FULL EPISODE | Scooby-Doo Mystery Incorporated",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=T4uKrmq5i1U",
+                "duration": 2384,
+                "title": "Bluey Season 3 New Full Episodes 💙🧡 | Featuring Granny Mobile, Faceytalk and more! | Bluey",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1794875754
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=nGRmfNZaSBM",
+                "duration": 3803,
+                "title": "Karma Spreads Kindness 💜 | Full Episodes | Karma's World | 1+ Hour",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=KjQ_u2T7-CE",
+                "duration": 3294,
+                "title": "Arthur FULL MOVIE | Arthur's Perfect Christmas | PBS KIDS",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [
+                    [
+                        0.0,
+                        5.1
+                    ],
+                    [
+                        3275.1,
+                        3293.5
+                    ]
+                ],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qILmr6nhowQ",
+                "duration": 2405,
+                "title": "Magic Changes the Unicorns and Riders 😯 | Unicorn Academy: Secrets Revealed | Magical Kids Cartoons",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DDDfRNTtsEc",
+                "duration": 1289,
+                "title": "A Haunting In Crystal Cove: FULL EPISODE | Scooby-Doo Mystery Incorporated",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2PJwdgVyHr0",
+                "duration": 1822,
+                "title": "A Letter from Dad 💌 😯 | 30 MINUTES NEW Bluey Compilation 💙 + FULL MINISODE ✨ | Bluey",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=5ZYHM8uXbZo",
+                "duration": 1371,
+                "title": "He-Man and the Masters of the Universe 🗡  FULL EPISODE S2 Premiere | Netflix Family",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=j2WhBtmpqCA",
+                "duration": 3294,
+                "title": "Cookie Monster Thinks the Moon is a Cookie | Sesame Street Full Episode",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=4qT4ypTuGLM",
+                "duration": 304,
+                "title": "Looney Tunes | Taz's Meal | Classic Cartoon | WB Kids",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ey15OFV4YS4",
+                "duration": 4580,
+                "title": "Let's Learn Routines with Elmo!☀️🛁 | THREE Sesame Street Full Episodes!",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1795993067
             },
             {
                 "url": "https://www.youtube.com/watch?v=OBvRfQ3l2yI",
@@ -1711,26 +1724,6 @@
                 "skip_checked": 1794348411
             },
             {
-                "url": "https://www.youtube.com/watch?v=sF-k3j_R31w",
-                "duration": 1677,
-                "title": "Transformers: Rescue Bots | Optimus Prime & High Tide | Kids Cartoon | Transformers Junior",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=21GDbwQ5Bsg",
-                "duration": 1559,
-                "title": "Elmo’s Butterfly Friend | Sesame Street Full Episode",
-                "parts": [
-                    "afternoon"
-                ],
-                "skip": [],
-                "skip_checked": 1795993067
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=OUsNcAxAq8M",
                 "duration": 2272,
                 "title": "Barney and Friends | Full Episodes | Love",
@@ -1741,18 +1734,58 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=pFjpVMpieGc",
-                "duration": 4118,
-                "title": "Being Brave 💪🏼 | 1 Hour of Full Episodes | The Land Before Time",
+                "url": "https://www.youtube.com/watch?v=6qt6-uarltw",
+                "duration": 364,
+                "title": "Persephone in the Underworld",
                 "parts": [
                     "afternoon"
                 ],
                 "skip": [],
-                "skip_checked": 1794348411
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jwio5qGg8o4",
+                "duration": 3610,
+                "title": "Sesame Street: Classic Animations Compilation | #Sesame50",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1f4nhhq4VOU",
+                "duration": 2581,
+                "title": "Meet Strawberry Shortcake | Strawberry Shortcake Classic | Full Movie",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1794875754
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3lT0tcnFjvU",
+                "duration": 3081,
+                "title": "Time for School with Elmo & Friends! | TWO Sesame Street Full Episodes",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=So4iqTxRVx4",
+                "duration": 810,
+                "title": "Saturday Morning Cartoons: Why They Disappeared",
+                "parts": [
+                    "afternoon"
+                ],
+                "skip": [],
+                "skip_checked": 1796511285
             }
         ],
         "search_query": "classic cartoon full episode",
-        "last_refreshed": 1795385747,
+        "last_refreshed": 1796511285,
         "part_queries": {
             "breakfast": "saturday morning cartoons full episode",
             "afternoon": "after school cartoon full episode 1980s"
