@@ -7,6 +7,13 @@
         "stream_rotation": "clock",
         "streams": [
             {
+                "url": "https://www.youtube.com/watch?v=trT5jT-nGJo",
+                "duration": 859,
+                "title": "The State of Retro Gaming in 2026...",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=Z_1OIPhwKr0",
                 "duration": 1332,
                 "title": "The Most DANGEROUS Console Hacks We All Tried | Retro Gaming Documentary",
@@ -23,23 +30,21 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=-qkmvMS3GoU",
-                "duration": 2521,
-                "title": "The Console That Almost Changed Gaming Forever | Game Changers",
-                "skip": [],
-                "skip_checked": 1796110076
+                "url": "https://www.youtube.com/watch?v=VvaK2x2V4zM",
+                "duration": 1048,
+                "title": "2026's Biggest Retro Convention! Midwest Gaming Classic",
+                "skip": [
+                    [
+                        167.1,
+                        177.6
+                    ]
+                ],
+                "skip_checked": 1795569206
             },
             {
                 "url": "https://www.youtube.com/watch?v=kKPvIJXbn5M",
                 "duration": 1488,
                 "title": "The Ultimate Retro Gaming Gift Guide 2026",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=m3kiHt80bh0",
-                "duration": 1174,
-                "title": "Don't Buy A Retro Console Until You Watch This! (2026 Guide)",
                 "skip": [],
                 "skip_checked": 1795569206
             },
@@ -60,20 +65,32 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=lnzMHQ7Wr1E",
-                "duration": 1221,
-                "title": "The \"Upgrades\" That Actually Destroyed Your Consoles / Retro Gaming Documentary",
-                "skip": [
-                    [
-                        234.6,
-                        327.6
-                    ],
-                    [
-                        1081.6,
-                        1199.6
-                    ]
-                ],
-                "skip_checked": 1796427459
+                "url": "https://www.youtube.com/watch?v=MhXTFufgdhU",
+                "duration": 845,
+                "title": "Retro Gaming is BROKEN",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Ki_PR6SY3u0",
+                "duration": 3126,
+                "title": "The COMPLETE History Of Console Gaming (FULL Documentary)",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=USPr73mJVDc",
+                "duration": 335,
+                "title": "Why Retro Gaming Is So Expensive Now (2026)",
+                "skip": [],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=4YghMLQa_TE",
+                "duration": 1416,
+                "title": "The 1990 Chip That Gave the Neo Geo 380 Sprites",
+                "skip": [],
+                "skip_checked": 1796598099
             },
             {
                 "url": "https://www.youtube.com/watch?v=hc_9LJt_HHY",
@@ -92,16 +109,11 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=Lj1pxeTHpA0",
-                "duration": 1071,
-                "title": "The State of Retro Gaming In 2025...",
-                "skip": [
-                    [
-                        1042.6,
-                        1046.1
-                    ]
-                ],
-                "skip_checked": 1795385758
+                "url": "https://www.youtube.com/watch?v=Zh7jU9UlqS8",
+                "duration": 3357,
+                "title": "The Video Game Years 1986 - Full Gaming History Documentary",
+                "skip": [],
+                "skip_checked": 1796598099
             },
             {
                 "url": "https://www.youtube.com/watch?v=5VLCWTVEIeg",
@@ -124,16 +136,11 @@
                 "skip_checked": 1794522652
             },
             {
-                "url": "https://www.youtube.com/watch?v=VvaK2x2V4zM",
-                "duration": 1048,
-                "title": "2026's Biggest Retro Convention! Midwest Gaming Classic",
-                "skip": [
-                    [
-                        167.1,
-                        177.6
-                    ]
-                ],
-                "skip_checked": 1795569206
+                "url": "https://www.youtube.com/watch?v=AS5__97BG8c",
+                "duration": 3000,
+                "title": "The Legend of Zelda 40th Anniversary Special! A Nintendo Retro Gaming History Documentary",
+                "skip": [],
+                "skip_checked": 1796427459
             },
             {
                 "url": "https://www.youtube.com/watch?v=wazkWVEUQNA",
@@ -150,48 +157,6 @@
                     ]
                 ],
                 "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=L3AH0V7JvHI",
-                "duration": 1229,
-                "title": "The Arcades That Became Illegal / Retro Gaming Documentary",
-                "skip": [
-                    [
-                        261.0,
-                        378.0
-                    ],
-                    [
-                        1055.0,
-                        1208.3
-                    ]
-                ],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=bpfxdP2dktM",
-                "duration": 1077,
-                "title": "The Video Game Industry is in Turmoil...",
-                "skip": [
-                    [
-                        1055.7,
-                        1057.9
-                    ]
-                ],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=2W45KZsElLw",
-                "duration": 4029,
-                "title": "Streets Of Rage: The Complete History | RETRO GAMING DOCUMENTARY",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=USPr73mJVDc",
-                "duration": 335,
-                "title": "Why Retro Gaming Is So Expensive Now (2026)",
-                "skip": [],
-                "skip_checked": 1796110076
             },
             {
                 "url": "https://www.youtube.com/watch?v=6Fx3sRW7gH4",
@@ -214,60 +179,30 @@
                 "skip_checked": 1794522652
             },
             {
-                "url": "https://www.youtube.com/watch?v=XcFy9YSCeNk",
-                "duration": 1056,
-                "title": "The Sad State of Retro Gaming",
+                "url": "https://www.youtube.com/watch?v=SOisrL6rdx4",
+                "duration": 3019,
+                "title": "I Returned to The Golden Age of Gaming",
                 "skip": [],
-                "skip_checked": 1794522652
+                "skip_checked": 1796598099
             },
             {
-                "url": "https://www.youtube.com/watch?v=AS5__97BG8c",
-                "duration": 3000,
-                "title": "The Legend of Zelda 40th Anniversary Special! A Nintendo Retro Gaming History Documentary",
-                "skip": [],
-                "skip_checked": 1796427459
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KVZZ_VbBmrU",
-                "duration": 1275,
-                "title": "The Most Dangerous Console \"Fixes\" In History / Retro Gaming Documentary",
+                "url": "https://www.youtube.com/watch?v=bpfxdP2dktM",
+                "duration": 1077,
+                "title": "The Video Game Industry is in Turmoil...",
                 "skip": [
                     [
-                        424.4,
-                        545.1
-                    ],
-                    [
-                        1155.1,
-                        1253.5
+                        1055.7,
+                        1057.9
                     ]
                 ],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=1U8P07aMVzU",
-                "duration": 654,
-                "title": "If I Started a Gaming Channel in 2026, I'd Do This",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qjgjAGAuuNg",
-                "duration": 1259,
-                "title": "Retro Gaming Has Never Been This Modern",
-                "skip": [
-                    [
-                        113.7,
-                        197.1
-                    ]
-                ],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jdFOAzeIy94",
-                "duration": 2076,
-                "title": "DINO CRISIS: The Complete History | Retro Gaming Documentary",
-                "skip": [],
                 "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OWPVzlrzgKQ",
+                "duration": 4441,
+                "title": "The Golden Age of Home Gaming: 1980s Console History Documentary",
+                "skip": [],
+                "skip_checked": 1796598099
             },
             {
                 "url": "https://www.youtube.com/watch?v=ZhCKs7DDePM",
@@ -280,13 +215,6 @@
                     ]
                 ],
                 "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GNEROtv51oI",
-                "duration": 875,
-                "title": "NO DISC, NO BUY: The All Digital Future Of Gaming (A Documentary)",
-                "skip": [],
-                "skip_checked": 1795569206
             },
             {
                 "url": "https://www.youtube.com/watch?v=p8V3THiqNEY",
@@ -305,13 +233,6 @@
                 "skip_checked": 1796110076
             },
             {
-                "url": "https://www.youtube.com/watch?v=dMV9O0RHD_o",
-                "duration": 2401,
-                "title": "Daytona USA: The Complete History | RETRO GAMING DOCUMENTARY",
-                "skip": [],
-                "skip_checked": 1796110076
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=hxBuFfSbkno",
                 "duration": 939,
                 "title": "Collectors Are Destroying Retro Gaming — Not Resellers",
@@ -319,9 +240,105 @@
                 "skip_checked": 1796110076
             },
             {
+                "url": "https://www.youtube.com/watch?v=dMV9O0RHD_o",
+                "duration": 2401,
+                "title": "Daytona USA: The Complete History | RETRO GAMING DOCUMENTARY",
+                "skip": [],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=x5s6EmNTmc8",
+                "duration": 1507,
+                "title": "The Launch of the Sega Genesis (1989) | Classic Gaming Quarterly",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qjgjAGAuuNg",
+                "duration": 1259,
+                "title": "Retro Gaming Has Never Been This Modern",
+                "skip": [
+                    [
+                        113.7,
+                        197.1
+                    ]
+                ],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=zKE7VT2XjlA",
+                "duration": 1155,
+                "title": "Is Retro Gaming REALLY Better on a CRT?",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1U8P07aMVzU",
+                "duration": 654,
+                "title": "If I Started a Gaming Channel in 2026, I'd Do This",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ddzsrdeIPmM",
+                "duration": 1080,
+                "title": "The Rise and Fall of NFL Blitz",
+                "skip": [
+                    [
+                        352.7,
+                        440.2
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=k9PSRSz23PI",
+                "duration": 606,
+                "title": "20-Year-Old Console Games Just Got Cracked Overnight",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=AaseHnf0k2o",
+                "duration": 1983,
+                "title": "RetroPie: A Raspberry Pi Gaming Machine",
+                "skip": [
+                    [
+                        709.1,
+                        821.4
+                    ],
+                    [
+                        1939.9,
+                        1982.6
+                    ]
+                ],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=QUILPDW3bkc",
+                "duration": 1333,
+                "title": "We Sold Our Games at Doncaster Retro Gaming Market. VERDICT IN!",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=pe7D3Tw2L5k",
+                "duration": 296,
+                "title": "Can a Dad Build a Retro Gaming & Tech Channel in 2026? | Week 1",
+                "skip": [],
+                "skip_checked": 1795569206
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=h_H3Y58OKDM",
                 "duration": 545,
                 "title": "Gaming on Plasma TV in 2026",
+                "skip": [],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jdFOAzeIy94",
+                "duration": 2076,
+                "title": "DINO CRISIS: The Complete History | Retro Gaming Documentary",
                 "skip": [],
                 "skip_checked": 1796110076
             },
@@ -346,23 +363,56 @@
                 "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=Xi8dT_-9IL0",
-                "duration": 1475,
-                "title": "NARC: The Complete History | RETRO GAMING DOCUMENTARY",
+                "url": "https://www.youtube.com/watch?v=KpfGQqeJouc",
+                "duration": 588,
+                "title": "2026 Retro Gaming Gift Guide | What to Get the Retro Gamer in Your Life",
                 "skip": [
                     [
-                        118.1,
-                        155.7
+                        14.9,
+                        24.2
                     ]
                 ],
-                "skip_checked": 1795385758
+                "skip_checked": 1796598099
             },
             {
-                "url": "https://www.youtube.com/watch?v=pe7D3Tw2L5k",
-                "duration": 296,
-                "title": "Can a Dad Build a Retro Gaming & Tech Channel in 2026? | Week 1",
+                "url": "https://www.youtube.com/watch?v=Db2zWXuj8l8",
+                "duration": 686,
+                "title": "I bought the VIRAL $25 RETRO Game System (and couldn't believe...)",
                 "skip": [],
-                "skip_checked": 1795569206
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=fOPI75td4Ks",
+                "duration": 1235,
+                "title": "I Created The Ultimate Gamer's Paradise",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=C13i5ZGPMDQ",
+                "duration": 1278,
+                "title": "These Earbuds are Made for Retro Gaming",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LA1qY_l7nVY",
+                "duration": 1793,
+                "title": "Golden Axe: The Complete History | RETRO GAMING DOCUMENTARY",
+                "skip": [],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=frL17gEO8SM",
+                "duration": 2729,
+                "title": "Don't Buy a CRT TV Until You Watch This (ULTIMATE Guide)",
+                "skip": [
+                    [
+                        116.9,
+                        126.5
+                    ]
+                ],
+                "skip_checked": 1794171336
             },
             {
                 "url": "https://www.youtube.com/watch?v=gONKj7rVYmI",
@@ -372,46 +422,76 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=Uw9pqZtotGY",
-                "duration": 711,
-                "title": "Recomps and Decomps have taken over retro gaming...",
+                "url": "https://www.youtube.com/watch?v=ilqXTXU2db0",
+                "duration": 3911,
+                "title": "the gaming Mysteries Iceberg",
                 "skip": [],
-                "skip_checked": 1795569206
+                "skip_checked": 1796598099
             },
             {
-                "url": "https://www.youtube.com/watch?v=PKGcb0zlayI",
-                "duration": 626,
-                "title": "SECRET SITE plays EVERY RETRO GAME (2026)",
+                "url": "https://www.youtube.com/watch?v=MsZwWegGk6E",
+                "duration": 4331,
+                "title": "Why Sega Gave Up After the Dreamcast",
                 "skip": [],
-                "skip_checked": 1795825161
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=N_coSHiqi_Q",
-                "duration": 1227,
-                "title": "The Big AI Lie: How Retro Tech Fooled the World / Retro Gaming Documentary",
-                "skip": [
-                    [
-                        105.0,
-                        150.0
-                    ],
-                    [
-                        1106.8,
-                        1205.4
-                    ]
-                ],
                 "skip_checked": 1794522652
             },
             {
-                "url": "https://www.youtube.com/watch?v=Pvjqk63t2ew",
-                "duration": 2358,
-                "title": "Nintendo's Nastiest War: WonderSwan vs Game Boy",
+                "url": "https://www.youtube.com/watch?v=51foBSsRpJk",
+                "duration": 1053,
+                "title": "I tried 6 pirate game consoles from AliExpress",
                 "skip": [
                     [
-                        415.1,
-                        505.0
+                        53.1,
+                        69.6
+                    ],
+                    [
+                        991.1,
+                        1040.5
                     ]
                 ],
                 "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=THMeyDdAZy8",
+                "duration": 3006,
+                "title": "TMNT Hyperstone Heist — Why Sega Got a Different Turtles in Time",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=u68r0Z3l2DI",
+                "duration": 469,
+                "title": "I'm 40... and I Miss When Gaming Felt Like This",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=T1en3rmIwh4",
+                "duration": 1534,
+                "title": "Hometown Arcade: Connecticut's Newest Retro Video Game Arcade Is Here & It's Awesome!",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=zbhrCVErw1c",
+                "duration": 612,
+                "title": "Super Smash Brothers Documentary RETRO GAMING NIGHT IN DOWNTOWN LA Alamo Drafthouse Vortex gaming 🎮😳",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7hPClSDrA7k",
+                "duration": 661,
+                "title": "Cyber Monday Was LAME… But I Still Found Cool Stuff! (CD Player, Duel, Arcade Classics & More)",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DVm5xOphizk",
+                "duration": 733,
+                "title": "Why Couldn't the Xbox Beat the PS2?",
+                "skip": [],
+                "skip_checked": 1796598099
             },
             {
                 "url": "https://www.youtube.com/watch?v=J5le04xNYs0",
@@ -428,403 +508,6 @@
                     ]
                 ],
                 "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qNEM1dZmaUo",
-                "duration": 3970,
-                "title": "I cried 3x in 'The Odyssey' IT WAS EPIC!! (First Time Watching)",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=lLos5lGXST4",
-                "duration": 1429,
-                "title": "Our PORTLAND RETRO GAMING EXPO Experience - Behind the Scenes, Parties & Highlights",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wN2BOV0oEJY",
-                "duration": 896,
-                "title": "The ONLY Tablets Worth Buying for Black Friday!",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=MsZwWegGk6E",
-                "duration": 4331,
-                "title": "Why Sega Gave Up After the Dreamcast",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=R7UFNVyOzD0",
-                "duration": 1001,
-                "title": "Visiting Las Vegas Right Now Is a HUGE MISTAKE… Here's Why!",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=e3D7Fj1PsWk",
-                "duration": 295,
-                "title": "Salvation (ft. Forts) | For Demacia 2026 Season 1 Cinematic - League of Legends",
-                "skip": [],
-                "skip_checked": 1795043637
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YvT8DChscxs",
-                "duration": 908,
-                "title": "Why Modern Video Gaming Needs a 1983-Style Crash",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=urT7ZZyp4IU",
-                "duration": 2866,
-                "title": "Explaining the Ultimate Minecraft Iceberg",
-                "skip": [
-                    [
-                        1618.4,
-                        1652.0
-                    ]
-                ],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LA1qY_l7nVY",
-                "duration": 1793,
-                "title": "Golden Axe: The Complete History | RETRO GAMING DOCUMENTARY",
-                "skip": [],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-avov0T0esI",
-                "duration": 717,
-                "title": "Why Couldn't the Dreamcast Beat the PlayStation 2?",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=sXziktOzUqA",
-                "duration": 4851,
-                "title": "Why the SNES Won Despite Being 2 Years Late",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=P9ALyptoH-0",
-                "duration": 1955,
-                "title": "Bamboo Warfare | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Nostalgic Cartoon",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=frL17gEO8SM",
-                "duration": 2729,
-                "title": "Don't Buy a CRT TV Until You Watch This (ULTIMATE Guide)",
-                "skip": [
-                    [
-                        116.9,
-                        126.5
-                    ]
-                ],
-                "skip_checked": 1794171336
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=AaseHnf0k2o",
-                "duration": 1983,
-                "title": "RetroPie: A Raspberry Pi Gaming Machine",
-                "skip": [
-                    [
-                        709.1,
-                        821.4
-                    ],
-                    [
-                        1939.9,
-                        1982.6
-                    ]
-                ],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YrgQDETGO00",
-                "duration": 1876,
-                "title": "The First Perfect Game of Tetris Just Happened",
-                "skip": [],
-                "skip_checked": 1796511285
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=s-CFudjmDdY",
-                "duration": 1955,
-                "title": "Extreme Dominos | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Cartoon for Kids",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=iEb2WoeSQuU",
-                "duration": 3148,
-                "title": "A Nintendo Switch Retrospective",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=W9Lrx50CkGA",
-                "duration": 1003,
-                "title": "The Ultimate Nintendo Holiday Gift Guide [2026]",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=eOEWJ9EDdYA",
-                "duration": 400,
-                "title": "THE RETURN - Death Count Short Film - Halloween 2026 #shortfilm #horror #shorts #retrogaming",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BLf1_dWtluI",
-                "duration": 2753,
-                "title": "The Nintendo 64 Thirty Years Later! An LGR Retrospective",
-                "skip": [
-                    [
-                        2720.5,
-                        2743.1
-                    ]
-                ],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=dZTSAlH1NTY",
-                "duration": 4161,
-                "title": "Finals - 2026 Classic Tetris World Championship",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=u4O36nitpVQ",
-                "duration": 1755,
-                "title": "What Happened to Nokia N-Gage? The Gaming Phone That Failed to Change Mobile Gaming",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_1ZiAyiASZ0",
-                "duration": 1955,
-                "title": "No Entrance! | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Nostalgic Cartoon",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ehZpwu657ao",
-                "duration": 3322,
-                "title": "What Happened to the Atari CX40 Joystick? The One-Button Stick Gamers Refused to Let Die",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qMl1rWk41sg",
-                "duration": 1955,
-                "title": "Hero Despite Himself | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Cartoon for Kids",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KHJTM955z6E",
-                "duration": 2066,
-                "title": "The HeartGold / SoulSilver Experience | Peak Remakes",
-                "skip": [
-                    [
-                        89.7,
-                        96.2
-                    ],
-                    [
-                        2019.3,
-                        2049.1
-                    ]
-                ],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=mUXe83Msv_Q",
-                "duration": 1870,
-                "title": "So I own a 40 inch CRT now... and I brought it to a retro video game convention!",
-                "skip": [
-                    [
-                        1611.5,
-                        1627.2
-                    ],
-                    [
-                        1822.1,
-                        1839.4
-                    ]
-                ],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=iouWxLn1UX8",
-                "duration": 991,
-                "title": "🎶 2026 Ultimate Mind Relaxing Lofi Beats | Study,Sleep & Chill 🎧🎵 | Slowed Reverb | mind relaxing",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=uCwbIO9BbTM",
-                "duration": 852,
-                "title": "RX 580: Why AMD Will NEVER Repeat That Mistake",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=iTcY2Sh39KM",
-                "duration": 1208,
-                "title": "I Played 100 Years Of Nintendo!",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Sz_MCctnmZ4",
-                "duration": 4863,
-                "title": "THE PRINCE PROMISE 3&4 - MIKE GODSON, ELLA IDUU 2026 LATEST NOLLYWOOD MOVIE",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=c13C2rC8oq4",
-                "duration": 2549,
-                "title": "I Replayed Ocarina of Time Before the Remake… I Was Wrong",
-                "skip": [],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=K-0JnMOMXCQ",
-                "duration": 1003,
-                "title": "How Sonic Changed Gaming Forever | Evolution of Sonic Games 1991–2026",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8rVd2euHd0o",
-                "duration": 5012,
-                "title": "Why Nobody Could Beat the Game Boy",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=vWoztcK0Yr0",
-                "duration": 271,
-                "title": "How Gaming Consoles Changed Everything (1972-2026) | From Brown Box to PS5",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=z_Lw-Zl7tCM",
-                "duration": 1444,
-                "title": "Commodore’s Weirdest OS Is Back For 2026",
-                "skip": [
-                    [
-                        248.2,
-                        284.9
-                    ]
-                ],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=u_uffShwV04",
-                "duration": 1191,
-                "title": "PLASMA TVs are the WII U of Retro Displays (I Got Mine For $20!)",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YIdldHkSCdo",
-                "duration": 801,
-                "title": "The UNDERGROUND App Turns A $25 Box Into Retro Gaming GOLD",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=p2EnaIo4uwU",
-                "duration": 1801,
-                "title": "🎶2026 Ultimate Mind Relaxing Lofi Beats | Study, Sleep & Chill, Cool Mind🎧",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=b_RYtKTsFtg",
-                "duration": 602,
-                "title": "STEALING A FIGHTER JET FROM GTA 6 MILITARY BASE 😱",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DaKI_9m8mQc",
-                "duration": 801,
-                "title": "Unang NAKAW na VINTAGE CAR sa GTA 6 - Police Station",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=t5FPjy3KNa8",
-                "duration": 895,
-                "title": "Building An Emulation Console Is Stupid Cheap In 2025",
-                "skip": [],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BcQXNjtPrcM",
-                "duration": 1279,
-                "title": "How to Start a Gaming Channel in 2026",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=kL3sJ3zDJuA",
-                "duration": 606,
-                "title": "🎶2026Ultimate Mind Relaxing Lofi Beats | Study,  Sleep & Chill Relax Mind🎧",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=U9q_mo_JdAY",
-                "duration": 1064,
-                "title": "bro WHAT is going on with the 3DS and DS?",
-                "skip": [],
-                "skip_checked": 1796110076
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tL7xyp1VtqY",
-                "duration": 470,
-                "title": "Why Couldn’t Sega’s Game Gear Beat the Game Boy?",
-                "skip": [],
-                "skip_checked": 1794522652
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=U2ZDAqJe5lk",
-                "duration": 1863,
-                "title": "Physical Media ASMR 💿 Calming Game Collection Tour, & Its Importance (Soft Spoken, Rambling, Sleepy)",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=7AojmhTFls0",
-                "duration": 2260,
-                "title": "Franklin Joined Special Forces to Fight Mafia Boss in GTA 5 | SHINCHAN and CHOP",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ARwju5Gyk64",
-                "duration": 2847,
-                "title": "Grand Theft Auto VI Gameplay Walkthrough Part 1 - No Commentary (GTA 6 PS5 Gameplay)",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=I7AeQFk00dQ",
-                "duration": 498,
-                "title": "The PSP in 2026 is insane...",
-                "skip": [],
-                "skip_checked": 1796110076
             },
             {
                 "url": "https://www.youtube.com/watch?v=2sRWJhFl3-k",
@@ -851,38 +534,107 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
-                "duration": 1382,
-                "title": "Moments & Memories | Worlds 2026",
+                "url": "https://www.youtube.com/watch?v=YIdldHkSCdo",
+                "duration": 801,
+                "title": "The UNDERGROUND App Turns A $25 Box Into Retro Gaming GOLD",
                 "skip": [],
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=MXXMLRD9mz8",
-                "duration": 310,
-                "title": "Ola Englund - The Ember Saga (2026)",
+                "url": "https://www.youtube.com/watch?v=8tS-IVgdP14",
+                "duration": 1980,
+                "title": "Parasailing Fishing | Grizzy & the Lemmings | 35' Compilation | 🐻🐹 Nostalgic Cartoon",
                 "skip": [],
-                "skip_checked": 1795569206
+                "skip_checked": 1796598099
             },
             {
-                "url": "https://www.youtube.com/watch?v=1BrfYR_gg2M",
-                "duration": 1345,
-                "title": "A walk through RETRO GAMING 5 in Stargard (video report)",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=51foBSsRpJk",
-                "duration": 1053,
-                "title": "I tried 6 pirate game consoles from AliExpress",
+                "url": "https://www.youtube.com/watch?v=Pvjqk63t2ew",
+                "duration": 2358,
+                "title": "Nintendo's Nastiest War: WonderSwan vs Game Boy",
                 "skip": [
                     [
-                        53.1,
-                        69.6
+                        415.1,
+                        505.0
+                    ]
+                ],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iEb2WoeSQuU",
+                "duration": 3148,
+                "title": "A Nintendo Switch Retrospective",
+                "skip": [],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=rLBJCo7V2cc",
+                "duration": 1955,
+                "title": "The Crime was Almost Yummy | Grizzy & the Lemmings | 35' Compilation | Nostalgic Cartoon",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=BLf1_dWtluI",
+                "duration": 2753,
+                "title": "The Nintendo 64 Thirty Years Later! An LGR Retrospective",
+                "skip": [
+                    [
+                        2720.5,
+                        2743.1
+                    ]
+                ],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wwRCR1uBLAw",
+                "duration": 527,
+                "title": "The Midnight Deal! Behind Galloping Ghost's Rarest Pinball Machine",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=mUXe83Msv_Q",
+                "duration": 1870,
+                "title": "So I own a 40 inch CRT now... and I brought it to a retro video game convention!",
+                "skip": [
+                    [
+                        1611.5,
+                        1627.2
                     ],
                     [
-                        991.1,
-                        1040.5
+                        1822.1,
+                        1839.4
+                    ]
+                ],
+                "skip_checked": 1795569206
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YrgQDETGO00",
+                "duration": 1876,
+                "title": "The First Perfect Game of Tetris Just Happened",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Xi8dT_-9IL0",
+                "duration": 1475,
+                "title": "NARC: The Complete History | RETRO GAMING DOCUMENTARY",
+                "skip": [
+                    [
+                        118.1,
+                        155.7
+                    ]
+                ],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=l947YlCyvsw",
+                "duration": 888,
+                "title": "Don't Choose WRONG! - Handheld gaming in 2026",
+                "skip": [
+                    [
+                        262.6,
+                        377.0
                     ]
                 ],
                 "skip_checked": 1795569206
@@ -900,58 +652,206 @@
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=p0yN2K1G1KQ",
-                "duration": 271,
-                "title": "GTA Vice City 🔥 The Game That Changed Gaming Forever | Full Documentary (2002–2026)",
+                "url": "https://www.youtube.com/watch?v=gYS5kIFfu0U",
+                "duration": 1138,
+                "title": "Retro Tech Bargain Hunting at the Retro Collective Cave 2026",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=e3D7Fj1PsWk",
+                "duration": 295,
+                "title": "Salvation (ft. Forts) | For Demacia 2026 Season 1 Cinematic - League of Legends",
+                "skip": [],
+                "skip_checked": 1795043637
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YJ6yhlEZL7I",
+                "duration": 1701,
+                "title": "I Bought EVERY PlayStation and some of them are Weird",
+                "skip": [
+                    [
+                        38.6,
+                        48.4
+                    ],
+                    [
+                        142.8,
+                        162.4
+                    ],
+                    [
+                        349.0,
+                        394.0
+                    ],
+                    [
+                        1330.7,
+                        1336.1
+                    ],
+                    [
+                        1615.6,
+                        1676.0
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=eOEWJ9EDdYA",
+                "duration": 400,
+                "title": "THE RETURN - Death Count Short Film - Halloween 2026 #shortfilm #horror #shorts #retrogaming",
+                "skip": [],
+                "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ksS4pLsru60",
+                "duration": 1720,
+                "title": "Sadly, the Switch 2 is Now a Great Value",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3_pE_V8AZQ4",
+                "duration": 850,
+                "title": "Your PSP Can Play This (And much More)",
+                "skip": [
+                    [
+                        444.2,
+                        506.8
+                    ],
+                    [
+                        783.5,
+                        849.5
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RTR1bDfqPAs",
+                "duration": 585,
+                "title": "RETRO GAMING TETRIS",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=4inXQLJ48QQ",
+                "duration": 1750,
+                "title": "My Ultimate Games Room Tour 2027 | Consoles, Games & Gaming Setup",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=t5FPjy3KNa8",
+                "duration": 895,
+                "title": "Building An Emulation Console Is Stupid Cheap In 2025",
+                "skip": [],
+                "skip_checked": 1796110076
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3ZxohZhjAkg",
+                "duration": 860,
+                "title": "Dual-Screen GBA is Now a Thing",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-U22f8nYJsI",
+                "duration": 2822,
+                "title": "Castlevania Cast and Artist PRGE 2026 Portland Retro Gaming Expo",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=u4O36nitpVQ",
+                "duration": 1755,
+                "title": "What Happened to Nokia N-Gage? The Gaming Phone That Failed to Change Mobile Gaming",
                 "skip": [],
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=SqMvc6jYA-M",
-                "duration": 938,
-                "title": "I Bought the $330 Handheld Everyone Keeps Recommending",
-                "skip": [
-                    [
-                        127.3,
-                        201.1
-                    ]
-                ],
+                "url": "https://www.youtube.com/watch?v=U2ZDAqJe5lk",
+                "duration": 1863,
+                "title": "Physical Media ASMR 💿 Calming Game Collection Tour, & Its Importance (Soft Spoken, Rambling, Sleepy)",
+                "skip": [],
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=l947YlCyvsw",
-                "duration": 888,
-                "title": "Don't Choose WRONG! - Handheld gaming in 2026",
+                "url": "https://www.youtube.com/watch?v=ojxn1ucTX0M",
+                "duration": 2755,
+                "title": "Neo Geo Pocket Wasn’t Killed by Pokemon",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bfvwBgyoQOE",
+                "duration": 265,
+                "title": "THE WAY OF HONOUR (2026) | International Karate C64 – 40th Anniversary Tribute",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=nQPS_QSOYCU",
+                "duration": 3110,
+                "title": "World of Warcraft: Forever - Deep Dive | BlizzCon 2026",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LLejfBSnKPk",
+                "duration": 1240,
+                "title": "Gaming Setup / Room Tour! - 2026 - Ultimate Small Room Setup!",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=dZTSAlH1NTY",
+                "duration": 4161,
+                "title": "Finals - 2026 Classic Tetris World Championship",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gh3IzkM07Fk",
+                "duration": 1459,
+                "title": "The 50-Year Evolution of RPGs",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IUH70_UjDV4",
+                "duration": 1016,
+                "title": "Media Room Tour: Physical Media Collection, Retro Gaming Corner, Star Wars and Trinkets",
                 "skip": [
                     [
-                        262.6,
-                        377.0
+                        327.0,
+                        453.0
                     ]
                 ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ulNObVeAll8",
+                "duration": 1152,
+                "title": "Kinhank Super Console X5 Pro: The Most Complete Retro Gaming Package?",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=QaHZ6vbxb6E",
+                "duration": 463,
+                "title": "The 2026 Gamer Gift Guide",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=sXziktOzUqA",
+                "duration": 4851,
+                "title": "Why the SNES Won Despite Being 2 Years Late",
+                "skip": [],
                 "skip_checked": 1795569206
             },
             {
-                "url": "https://www.youtube.com/watch?v=1SW51bWvqC4",
-                "duration": 4526,
-                "title": "The Lost WW1 Bunker | Time Team Classic Special",
-                "skip": [
-                    [
-                        701.4,
-                        724.8
-                    ],
-                    [
-                        2721.0,
-                        2736.8
-                    ],
-                    [
-                        3966.9,
-                        3972.0
-                    ],
-                    [
-                        4511.3,
-                        4525.9
-                    ]
-                ],
+                "url": "https://www.youtube.com/watch?v=iTcY2Sh39KM",
+                "duration": 1208,
+                "title": "I Played 100 Years Of Nintendo!",
+                "skip": [],
                 "skip_checked": 1795569206
             },
             {
@@ -960,9 +860,101 @@
                 "title": "The Legend of Zelda 40th Anniversary Direct 9.8.2026",
                 "skip": [],
                 "skip_checked": 1794522652
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=m8AiBbe5Y6w",
+                "duration": 872,
+                "title": "How Civilization 7 Destroyed 35 Years of 4X Gaming",
+                "skip": [
+                    [
+                        127.3,
+                        146.6
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=fYi4T4382nE",
+                "duration": 456,
+                "title": "Atari s Desert Secret",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RoljIQC7Kps",
+                "duration": 837,
+                "title": "We're Back! A Dinosaur's Story Games - All Bosses (No Damage) [1993 - 2026]",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FCU54vsBAog",
+                "duration": 1064,
+                "title": "How I Actually Film My YouTube Videos",
+                "skip": [
+                    [
+                        739.8,
+                        771.7
+                    ],
+                    [
+                        1057.1,
+                        1063.7
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=p8vxpjyrMoM",
+                "duration": 1245,
+                "title": "Unboxing Every Sega Console Ever (1987-2025)",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RQ51a2M9usE",
+                "duration": 3366,
+                "title": "The Uncanny Minecraft Iceberg",
+                "skip": [
+                    [
+                        531.1,
+                        604.2
+                    ],
+                    [
+                        731.6,
+                        736.4
+                    ],
+                    [
+                        2995.5,
+                        3000.5
+                    ],
+                    [
+                        3325.9,
+                        3344.3
+                    ]
+                ],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CXFyOxDXWNM",
+                "duration": 1164,
+                "title": "Why Early Mustangs Are Losing Value in 2026 — The Real Reason",
+                "skip": [],
+                "skip_checked": 1796598099
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=shwFNKP_mI4",
+                "duration": 1144,
+                "title": "Home Alone Games with Macaulay Culkin - Angry Video Game Nerd (AVGN)",
+                "skip": [
+                    [
+                        1117.4,
+                        1123.7
+                    ]
+                ],
+                "skip_checked": 1796598099
             }
         ],
         "search_query": "retro gaming documentary",
-        "last_refreshed": 1795569191
+        "last_refreshed": 1796598091
     }
 }
