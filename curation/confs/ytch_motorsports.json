@@ -7,11 +7,25 @@
         "stream_rotation": "clock",
         "streams": [
             {
+                "url": "https://www.youtube.com/watch?v=gYVEQWkpIMA",
+                "duration": 492,
+                "title": "Race Highlights | 2026 Abu Dhabi Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=Vyk_6bNm7lo",
                 "duration": 494,
                 "title": "Race Highlights | 2026 Las Vegas Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=UWM8WvtjiYU",
+                "duration": 496,
+                "title": "F2 Feature Race Highlights | 2026 Abu Dhabi Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
             },
             {
                 "url": "https://www.youtube.com/watch?v=srLm23RUAH0",
@@ -21,11 +35,32 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=lkb5kqDJYXk",
-                "duration": 492,
-                "title": "Race Highlights | 2026 Sao Paulo Grand Prix",
+                "url": "https://www.youtube.com/watch?v=ONgesYrBVX4",
+                "duration": 523,
+                "title": "F2 Sprint Race Highlights | 2026 Abu Dhabi Grand Prix",
                 "skip": [],
-                "skip_checked": 1794608374
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=4BGr-MZYjRA",
+                "duration": 974,
+                "title": "Race Highlights: Race 37 | 2026 bp Adelaide Grand Final",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=btUfKH8A04s",
+                "duration": 897,
+                "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix | F1 Highlights",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=31e7EOvEBU4",
+                "duration": 754,
+                "title": "Race Highlights: Race 35 | 2026 bp Adelaide Grand Final",
+                "skip": [],
+                "skip_checked": 1796707841
             },
             {
                 "url": "https://www.youtube.com/watch?v=ZPOh8z-Nflc",
@@ -35,37 +70,9 @@
                 "skip_checked": 1794608374
             },
             {
-                "url": "https://www.youtube.com/watch?v=YW8xcqwmrEI",
-                "duration": 1686,
-                "title": "Race Highlights | 24 Hours of Le Mans 2026 | FIA WEC",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tIiRK7hKScU",
-                "duration": 488,
-                "title": "Race Highlights | 2026 Mexico City Grand Prix",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WxZo8KzXyXs",
-                "duration": 876,
-                "title": "Race Highlights | 6 Hours of COTA 2026 | FIA WEC",
-                "skip": [],
-                "skip_checked": 1796220954
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=11eFNPftMiU",
                 "duration": 1440,
                 "title": "2026 IMSA Michelin GT Challenge at VIR | Race Highlights | WeatherTech Championship",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=PAvR4CCvbPg",
-                "duration": 963,
-                "title": "F1 Extended Highlights: Las Vegas Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -77,32 +84,67 @@
                 "skip_checked": 1794270673
             },
             {
-                "url": "https://www.youtube.com/watch?v=jiBlTDJ-mFw",
-                "duration": 481,
-                "title": "Qualifying Highlights | 2026 Las Vegas Grand Prix",
+                "url": "https://www.youtube.com/watch?v=lkb5kqDJYXk",
+                "duration": 492,
+                "title": "Race Highlights | 2026 Sao Paulo Grand Prix",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1794608374
             },
             {
-                "url": "https://www.youtube.com/watch?v=aC0RkHbCM8w",
-                "duration": 1045,
-                "title": "Extended Highlights | Race 1 | Brands Hatch 2026 | GT World Challenge Europe powered by AWS",
+                "url": "https://www.youtube.com/watch?v=WxZo8KzXyXs",
+                "duration": 876,
+                "title": "Race Highlights | 6 Hours of COTA 2026 | FIA WEC",
                 "skip": [],
                 "skip_checked": 1796220954
             },
             {
-                "url": "https://www.youtube.com/watch?v=1pL2dApubgs",
-                "duration": 951,
-                "title": "Race Highlights: Race 32 | 2026 Boost Mobile Gold Coast 500",
+                "url": "https://www.youtube.com/watch?v=7UQZagV0TVk",
+                "duration": 852,
+                "title": "Race Highlights | 6 Hours of Fuji 2026 | FIA WEC",
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1794270673
             },
             {
-                "url": "https://www.youtube.com/watch?v=9mfjHeGnkb4",
-                "duration": 3402,
-                "title": "2026 IMSA Mobil 1 Twelve Hours of Sebring | Highlights | WeatherTech SportsCar Championship",
+                "url": "https://www.youtube.com/watch?v=YW8xcqwmrEI",
+                "duration": 1686,
+                "title": "Race Highlights | 24 Hours of Le Mans 2026 | FIA WEC",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=G_FfByX4QBI",
+                "duration": 490,
+                "title": "Race Highlights | 2026 Qatar Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=lL_d84cN1UY",
+                "duration": 491,
+                "title": "Race Highlights | 2026 Australian Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=dDxiziDgy3k",
+                "duration": 598,
+                "title": "Race Highlights | 2026 INDYCAR at Markham",
+                "skip": [],
+                "skip_checked": 1794608374
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=slwwnfLeQyM",
+                "duration": 481,
+                "title": "Qualifying Highlights | 2026 Abu Dhabi Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=QrRh2vOJQbw",
+                "duration": 494,
+                "title": "Race Highlights | 2026 Canadian Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
             },
             {
                 "url": "https://www.youtube.com/watch?v=T3lCfL3qXoA",
@@ -112,16 +154,9 @@
                 "skip_checked": 1795130505
             },
             {
-                "url": "https://www.youtube.com/watch?v=ipOT9ruRobc",
-                "duration": 500,
-                "title": "Race Highlights | 2026 Monaco Grand Prix",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=glMYTt_8awo",
-                "duration": 477,
-                "title": "Reverse Grid Race Highlights | Las Vegas, 2026 | F1 ACADEMY",
+                "url": "https://www.youtube.com/watch?v=fZ2CoYlnw2Q",
+                "duration": 2192,
+                "title": "2026 IMSA TireRack.com Battle On The Bricks at Indy | Race Highlights | WeatherTech Championship",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -133,37 +168,65 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=gFsI4V-PHHE",
-                "duration": 1694,
-                "title": "Extended Highlights | Circuit Paul Ricard 2026 | Race | GT World Challenge Europe powered by AWS",
+                "url": "https://www.youtube.com/watch?v=MyFpZJxmzM4",
+                "duration": 757,
+                "title": "F1 Extended Highlights: Abu Dhabi Grand Prix",
                 "skip": [],
-                "skip_checked": 1794270673
+                "skip_checked": 1796707841
             },
             {
-                "url": "https://www.youtube.com/watch?v=cd-neGZe-Ws",
-                "duration": 1035,
-                "title": "Full Race Highlights | 2026 Meguiar's Bathurst 12 Hour",
+                "url": "https://www.youtube.com/watch?v=tIiRK7hKScU",
+                "duration": 488,
+                "title": "Race Highlights | 2026 Mexico City Grand Prix",
                 "skip": [],
-                "skip_checked": 1794608374
+                "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=7UQZagV0TVk",
-                "duration": 852,
-                "title": "Race Highlights | 6 Hours of Fuji 2026 | FIA WEC",
+                "url": "https://www.youtube.com/watch?v=8PEy8Voff7c",
+                "duration": 889,
+                "title": "Race Highlights | Rolex 6 Hours of São Paulo 2026 | FIA WEC",
                 "skip": [],
-                "skip_checked": 1794270673
+                "skip_checked": 1795825161
             },
             {
-                "url": "https://www.youtube.com/watch?v=ohgEehLtucc",
+                "url": "https://www.youtube.com/watch?v=aC0RkHbCM8w",
+                "duration": 1045,
+                "title": "Extended Highlights | Race 1 | Brands Hatch 2026 | GT World Challenge Europe powered by AWS",
+                "skip": [],
+                "skip_checked": 1796220954
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=sGsZDQgH2i4",
+                "duration": 904,
+                "title": "Extended Highlights: Race 23 - Bosch Power Tools Perth Super 440 | 2026 Repco Supercars Championship",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ipOT9ruRobc",
+                "duration": 500,
+                "title": "Race Highlights | 2026 Monaco Grand Prix",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=53uM4Bmpo8k",
+                "duration": 483,
+                "title": "F1 Qualifying Highlights | 2026 Abu Dhabi Grand Prix | Formula1 Highlights",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1l_DHESJufo",
+                "duration": 241,
+                "title": "FP1 Highlights | 2026 Abu Dhabi Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Ey8j_BlLvFM",
                 "duration": 482,
-                "title": "Race Highlights | 2026 Singapore Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=_LxhNkPpR8o",
-                "duration": 937,
-                "title": "Race Highlights: Race 31 | 2026 Boost Mobile Gold Coast 500",
+                "title": "Race Highlights | 2026 Barcelona-Catalunya Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -175,112 +238,30 @@
                 "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=YTaXWh9o9Eg",
+                "url": "https://www.youtube.com/watch?v=1pL2dApubgs",
                 "duration": 951,
-                "title": "Race Highlights: Race 34 | 2026 Penrite Oil Sandown 500",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BVoDMAELzhU",
-                "duration": 960,
-                "title": "Race Highlights: Race 33 | 2026 Penrite Oil Sandown 500",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=sGsZDQgH2i4",
-                "duration": 904,
-                "title": "Extended Highlights: Race 23 - Bosch Power Tools Perth Super 440 | 2026 Repco Supercars Championship",
+                "title": "Race Highlights: Race 32 | 2026 Boost Mobile Gold Coast 500",
                 "skip": [],
                 "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Ey8j_BlLvFM",
-                "duration": 482,
-                "title": "Race Highlights | 2026 Barcelona-Catalunya Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WsIlcxfpzAM",
-                "duration": 1591,
-                "title": "NASCAR Cup Series Highlights | 2026 Championship at Homestead-Miami",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=I9oahfzac0I",
-                "duration": 487,
-                "title": "Race Highlights | 2026 Azerbaijan Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8PEy8Voff7c",
-                "duration": 889,
-                "title": "Race Highlights | Rolex 6 Hours of São Paulo 2026 | FIA WEC",
-                "skip": [],
-                "skip_checked": 1795825161
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=44Q7TycUZcU",
-                "duration": 412,
-                "title": "Feature Race Highlights | Austin, 2026 | F1 ACADEMY",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=lL_d84cN1UY",
-                "duration": 491,
-                "title": "Race Highlights | 2026 Australian Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=rnjmSOUYVp8",
-                "duration": 494,
-                "title": "Race Highlights | 2026 British Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=uptj3to1l7o",
-                "duration": 501,
-                "title": "Race Highlights | 2026 Italian Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WIzz8Th8DGA",
-                "duration": 351,
-                "title": "What We Learned on Friday | 2026 Portuguese GP 🎢",
-                "skip": [
-                    [
-                        343.6,
-                        351.0
-                    ]
-                ],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=zlvAyGezSYU",
-                "duration": 1082,
-                "title": "Las Vegas GP Results in CHAOS After FIA Footage REVEALS What Happened!",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9MEoApabWwY",
-                "duration": 316,
-                "title": "360 Sprints/Chase Johnson Classic at Merced Speedway 11/21/26 | Highlights",
-                "skip": [],
-                "skip_checked": 1795654105
             },
             {
                 "url": "https://www.youtube.com/watch?v=NK7AfP_wi8M",
                 "duration": 485,
                 "title": "Race Highlights | 2026 Spanish Grand Prix",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=oAPOPaDUUAU",
+                "duration": 1219,
+                "title": "Extended Highlights: Race 29 - AirTouch 500 at The Bend | 2026 Repco Supercars Championship",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=_LxhNkPpR8o",
+                "duration": 937,
+                "title": "Race Highlights: Race 31 | 2026 Boost Mobile Gold Coast 500",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -292,9 +273,30 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=usP9O0zFVaA",
-                "duration": 488,
-                "title": "Race Highlights | 2026 Austrian Grand Prix",
+                "url": "https://www.youtube.com/watch?v=rM9r_N3SP-4",
+                "duration": 278,
+                "title": "Thursday Night Late Models | Eibach Gateway Dirt Nationals 12/3/26 | Highlights",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YTaXWh9o9Eg",
+                "duration": 951,
+                "title": "Race Highlights: Race 34 | 2026 Penrite Oil Sandown 500",
+                "skip": [],
+                "skip_checked": 1794608374
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ohgEehLtucc",
+                "duration": 482,
+                "title": "Race Highlights | 2026 Singapore Grand Prix",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=rnjmSOUYVp8",
+                "duration": 494,
+                "title": "Race Highlights | 2026 British Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -311,137 +313,18 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=Hnu7jsa2xBY",
-                "duration": 1611,
-                "title": "NASCAR O'Reilly Auto Parts Series Highlights | 2026 Championship at Homestead-Miami",
+                "url": "https://www.youtube.com/watch?v=usP9O0zFVaA",
+                "duration": 488,
+                "title": "Race Highlights | 2026 Austrian Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=36rydErKFGA",
-                "duration": 473,
-                "title": "Feature Race Highlights | Las Vegas, 2026 | F1 ACADEMY",
+                "url": "https://www.youtube.com/watch?v=glMYTt_8awo",
+                "duration": 477,
+                "title": "Reverse Grid Race Highlights | Las Vegas, 2026 | F1 ACADEMY",
                 "skip": [],
                 "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ZyYw2yNlZuo",
-                "duration": 587,
-                "title": "Race Highlights | 2026 INDYCAR at Road America",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WLs_o7ClyM8",
-                "duration": 268,
-                "title": "FP1 Highlights | 2026 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=U-V7IfBwN1I",
-                "duration": 487,
-                "title": "Race Highlights | 2026 Bahrain Grand Prix in Malaysia",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=smDICUeLZKc",
-                "duration": 355,
-                "title": "Race Highlights | 2026 INDYCAR at Mid-Ohio",
-                "skip": [],
-                "skip_checked": 1795569206
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qgc6FMDjwo0",
-                "duration": 735,
-                "title": "FULL HIGHLIGHTS: Race 1 at Magny-Cours 💪 | 2026 #FrenchWorldSBK 🇫🇷",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=sRCxPpiC4-c",
-                "duration": 328,
-                "title": "THRILLING FINISH 🔥 | 2026 Men's X2O Badkamers Trofee Beringen Race Highlights | TNT Sports Cycling",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=FBkkxn4xq_4",
-                "duration": 508,
-                "title": "Reverse Grid Race Highlights | Austin, 2026 | F1 ACADEMY",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tlr72TUMQxc",
-                "duration": 287,
-                "title": "FP3 Highlights | 2026 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GtG7peESnyc",
-                "duration": 472,
-                "title": "Reverse Grid Race Highlights | Zandvoort 2026 | F1 ACADEMY",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=5cC87atAd54",
-                "duration": 1533,
-                "title": "Extended Race Highlights | 2026 INDYCAR at Alabama",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=eFf-MlHak6E",
-                "duration": 624,
-                "title": "Race Highlights | 2026 INDYCAR at Laguna Seca",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3OMLs3yI-KE",
-                "duration": 489,
-                "title": "Race Highlights | 2026 Dutch Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=fZ2CoYlnw2Q",
-                "duration": 2192,
-                "title": "2026 IMSA TireRack.com Battle On The Bricks at Indy | Race Highlights | WeatherTech Championship",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LCZ3JS_q20I",
-                "duration": 1793,
-                "title": "Extended Race Highlights | 2026 INDYCAR at Laguna Seca",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=kKQsoAKNmv0",
-                "duration": 1577,
-                "title": "Craftsman Truck Series 2026: Playoff Race at Charlotte Speedway | HIGHLIGHTS | Motorsports on NBC",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Byq_1VlBBmQ",
-                "duration": 2482,
-                "title": "2026 IMSA Motul SportsCar Endurance GP at Road America | Highlights | WeatherTech Championship",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=bf0ziY8tKNc",
-                "duration": 1949,
-                "title": "Extended Race Highlights | 2026 INDYCAR at Phoenix",
-                "skip": [],
-                "skip_checked": 1794608374
             },
             {
                 "url": "https://www.youtube.com/watch?v=t8HpVlineX4",
@@ -451,30 +334,30 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=dDxiziDgy3k",
-                "duration": 598,
-                "title": "Race Highlights | 2026 INDYCAR at Markham",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Pf7A4XJiqB0",
-                "duration": 819,
-                "title": "Extended Highlights: Race 17 - betr Darwin Triple Crown | 2026 Repco Supercars Championship",
+                "url": "https://www.youtube.com/watch?v=44Q7TycUZcU",
+                "duration": 412,
+                "title": "Feature Race Highlights | Austin, 2026 | F1 ACADEMY",
                 "skip": [],
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=WHlQTEcEddM",
-                "duration": 276,
-                "title": "DTM 2026 Nürburgring: Race 1 Highlights | Drama, Crashes & Battle for the Podium!",
+                "url": "https://www.youtube.com/watch?v=36rydErKFGA",
+                "duration": 473,
+                "title": "Feature Race Highlights | Las Vegas, 2026 | F1 ACADEMY",
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=sKe57Zn66FU",
-                "duration": 313,
-                "title": "FP2 Highlights | 2026 Las Vegas Grand Prix",
+                "url": "https://www.youtube.com/watch?v=YpKrXFzi0IM",
+                "duration": 897,
+                "title": "Extended Highlights: Race 25 - Bosch Power Tools Perth Super 440 | 2026 Repco Supercars Championship",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=3OMLs3yI-KE",
+                "duration": 489,
+                "title": "Race Highlights | 2026 Dutch Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
@@ -486,46 +369,32 @@
                 "skip_checked": 1796427459
             },
             {
-                "url": "https://www.youtube.com/watch?v=J9uMvpipc8s",
-                "duration": 472,
-                "title": "Race 1 Highlights | 2026 INDY NXT at Laguna Seca",
+                "url": "https://www.youtube.com/watch?v=uptj3to1l7o",
+                "duration": 501,
+                "title": "Race Highlights | 2026 Italian Grand Prix",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LCZ3JS_q20I",
+                "duration": 1793,
+                "title": "Extended Race Highlights | 2026 INDYCAR at Laguna Seca",
                 "skip": [],
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=38oiZnT748E",
-                "duration": 837,
-                "title": "Race 1 Highlights | 2026 INDYCAR at Milwaukee",
-                "skip": [],
-                "skip_checked": 1794608374
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=93seXYX5b7s",
-                "duration": 506,
-                "title": "HIGHLIGHTS: Milwaukee Senior TT | 2026 Isle of Man TT Races",
+                "url": "https://www.youtube.com/watch?v=I9oahfzac0I",
+                "duration": 487,
+                "title": "Race Highlights | 2026 Azerbaijan Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=Q8H7nNaj_UE",
-                "duration": 406,
-                "title": "CASASOLA V BRAND 🔥 | 2026 Women's X2O Badkamers Trofee Beringen Race Highlights | TNT Sports Cycling",
+                "url": "https://www.youtube.com/watch?v=vGNxp-Rnse8",
+                "duration": 381,
+                "title": "Friday Night Late Models | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
                 "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9Bw8W_LuGYc",
-                "duration": 1482,
-                "title": "Final Day Highlights | WRC Rally Italia Sardegna 2026",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=oAtYfF0_4-I",
-                "duration": 489,
-                "title": "Race Highlights | 2026 Japanese Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796707841
             },
             {
                 "url": "https://www.youtube.com/watch?v=xaNKXVh5dM4",
@@ -535,144 +404,53 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=JY4qP2QFh6s",
-                "duration": 956,
-                "title": "Extended Highlights: Race 27 - Ipswich Super 440 | 2026 Repco Supercars Championship",
+                "url": "https://www.youtube.com/watch?v=6flxyQVcaiY",
+                "duration": 507,
+                "title": "F3 Feature Race 1 Highlights | 2026 Spanish Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=mb1RWU3tOvU",
+                "duration": 270,
+                "title": "FP3 Highlights | 2026 Qatar Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=cd-neGZe-Ws",
+                "duration": 1035,
+                "title": "Full Race Highlights | 2026 Meguiar's Bathurst 12 Hour",
                 "skip": [],
                 "skip_checked": 1794608374
             },
             {
-                "url": "https://www.youtube.com/watch?v=uQc-pW3QLuI",
-                "duration": 484,
-                "title": "Race Highlights | 2025 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Q5jFoRT3fCM",
-                "duration": 2244,
-                "title": "Weekend Warm-Up | 2026 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=cO5Y5jaqoTc",
-                "duration": 845,
-                "title": "Sprintcars | NuTrend Homes Australian Championship (N2) - Toowoomba - 21st Nov 2026 | Clay-Per-View",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wVw811BBFqs",
-                "duration": 554,
-                "title": "F2 Feature Race Highlights | 2026 Canadian Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=tX8k1vkTG9Y",
-                "duration": 1240,
-                "title": "Pro Motocross 2026 - Thunder Valley, Round 3 | EXTENDED HIGHLIGHTS | Motorsports on NBC",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3ubygLDRgCw",
-                "duration": 745,
-                "title": "Race 2 Highlights | 2026 INDYCAR at Milwaukee",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=t7HnDon9ICA",
-                "duration": 1002,
-                "title": "Extended Highlights | 2025 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=RI8BSv-9XCY",
-                "duration": 327,
-                "title": "BTCC Round 30 Race Highlights | Brands Hatch GP 2026",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GwwlbV_hG7c",
-                "duration": 742,
-                "title": "Drivers React After The Race | 2026 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Mpyb-bC1FKU",
-                "duration": 549,
-                "title": "Opening Race Highlights | Austin 2026 | F1 ACADEMY",
+                "url": "https://www.youtube.com/watch?v=Pf7A4XJiqB0",
+                "duration": 819,
+                "title": "Extended Highlights: Race 17 - betr Darwin Triple Crown | 2026 Repco Supercars Championship",
                 "skip": [],
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=MWyFt8UAWPc",
-                "duration": 1378,
-                "title": "NASCAR Cup Series 2026: Chase race at Martinsville Speedway | EXTENDED HIGHLIGHTS",
+                "url": "https://www.youtube.com/watch?v=jVMtFjrA3mc",
+                "duration": 563,
+                "title": "F2 Feature Race Highlights | 2026 Qatar Grand Prix",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796707841
             },
             {
-                "url": "https://www.youtube.com/watch?v=W5K13kSWYko",
-                "duration": 1803,
-                "title": "Extended Race Highlights | 2026 INDYCAR at Markham",
+                "url": "https://www.youtube.com/watch?v=dfIVtt1165A",
+                "duration": 894,
+                "title": "Extended Highlights: Race 8 - 2026 ITM Taupō Super 440 | Repco Supercars Championship",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796707841
             },
             {
-                "url": "https://www.youtube.com/watch?v=4-u_dT57I5o",
-                "duration": 1505,
-                "title": "NASCAR Cup Series Highlights | 2026 Phoenix Raceway",
+                "url": "https://www.youtube.com/watch?v=e1k7YdNUisw",
+                "duration": 1551,
+                "title": "24 Heures du Mans 2026 - RACE HIGHLIGHTS",
                 "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=HSZ695EllLM",
-                "duration": 520,
-                "title": "F2 Feature Race Highlights | 2026 Barcelona-Catalunya Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Zv7vEO64WVQ",
-                "duration": 394,
-                "title": "Race Highlights | 2026 INDYCAR at Portland",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Y5P0ElAIWHU",
-                "duration": 2425,
-                "title": "MotoGP Grand Prix Build Up | 2026 Portuguese GP",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3QgJip5ljEk",
-                "duration": 532,
-                "title": "Drivers React To Qualifying | 2026 Las Vegas Grand Prix",
-                "skip": [],
-                "skip_checked": 1795654105
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UaqoynqLkVE",
-                "duration": 524,
-                "title": "Race Highlights | 2026 INDYCAR at St. Pete",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KZhfXHg_3bs",
-                "duration": 512,
-                "title": "HIGHLIGHTS: RST Superbike TT | 2026 Isle of Man TT Races",
-                "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796707841
             },
             {
                 "url": "https://www.youtube.com/watch?v=Xe58K2WiKWU",
@@ -682,42 +460,259 @@
                 "skip_checked": 1794608374
             },
             {
-                "url": "https://www.youtube.com/watch?v=gwB-GDcb2AM",
-                "duration": 311,
-                "title": "F3 Feature Race Highlights | 2026 Monaco Grand Prix",
+                "url": "https://www.youtube.com/watch?v=TsLs7O3s1II",
+                "duration": 540,
+                "title": "Race Highlights | 2026 INDYCAR at Detroit",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6-R2YdZHg7Q",
+                "duration": 903,
+                "title": "Race Highlights | TotalEnergies 6 Hours of Spa | FIA WEC",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=DKdixNrWU4Q",
+                "duration": 699,
+                "title": "Drivers React After The Race | 2026 Qatar Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=eFf-MlHak6E",
+                "duration": 624,
+                "title": "Race Highlights | 2026 INDYCAR at Laguna Seca",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=XfrF1ORbKLQ",
+                "duration": 1806,
+                "title": "Extended Race 1 Highlights | 2026 INDYCAR at Milwaukee",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qgc6FMDjwo0",
+                "duration": 735,
+                "title": "FULL HIGHLIGHTS: Race 1 at Magny-Cours 💪 | 2026 #FrenchWorldSBK 🇫🇷",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=w3qkWlqDsOI",
+                "duration": 578,
+                "title": "Race Highlights | 4 Hours of Silverstone 2026 | ELMS",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=prE6nbu2AUQ",
+                "duration": 349,
+                "title": "The Dome ERUPTS After Wild Clash At Gateway Dirt Nationals",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=JY4qP2QFh6s",
+                "duration": 956,
+                "title": "Extended Highlights: Race 27 - Ipswich Super 440 | 2026 Repco Supercars Championship",
                 "skip": [],
                 "skip_checked": 1794608374
             },
             {
-                "url": "https://www.youtube.com/watch?v=Xq5Z9rxcLJc",
-                "duration": 3831,
-                "title": "LIVE | Greater Bay Area GT Cup, Macau | Race | SRO GT Cup 2026",
+                "url": "https://www.youtube.com/watch?v=HGC92mpC2lU",
+                "duration": 2444,
+                "title": "Extended Highlights | Race | Portimão | GT World Challenge Europe pwd by AWS",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=oAtYfF0_4-I",
+                "duration": 489,
+                "title": "Race Highlights | 2026 Japanese Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=eRZpErDPLa4",
-                "duration": 1047,
-                "title": "Radio Rewind | 2026 Las Vegas Grand Prix | Lenovo",
+                "url": "https://www.youtube.com/watch?v=QQ1NjBi_qDQ",
+                "duration": 1800,
+                "title": "Extended Race Highlights | 2026 INDYCAR at Road America",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Hzzu8CiqqLU",
+                "duration": 376,
+                "title": "Race Highlights | 2026 Monaco E-Prix Round 10 | Formula E",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=7NSsG_FuZ8w",
+                "duration": 497,
+                "title": "Feature Race Highlights | Montreal 2026 | F1 ACADEMY",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=HSZ695EllLM",
+                "duration": 520,
+                "title": "F2 Feature Race Highlights | 2026 Barcelona-Catalunya Grand Prix",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=gT2J2ywurso",
-                "duration": 1655,
-                "title": "Pro Motocross 2026 - Washougal, Round 8 | EXTENDED HIGHLIGHTS | Motorsports on NBC",
+                "url": "https://www.youtube.com/watch?v=e5BXXOAA900",
+                "duration": 401,
+                "title": "GREAT BATTLE! 🤩 | 2026 BSB Race 3 Donington Park | British Superbikes Highlights",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LAtRtiDoAaU",
+                "duration": 746,
+                "title": "Supersport Race 1 at Mid-Ohio 2026 - HIGHLIGHTS | MotoAmerica",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=XttrxlxTANg",
+                "duration": 629,
+                "title": "F2 Feature Race Highlights | 2026 Spanish Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=l8a3YmuTL1I",
+                "duration": 909,
+                "title": "Race Highlights | 4 Hours of Imola 2026 | ELMS",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=0CqIUEOTILM",
+                "duration": 1783,
+                "title": "Extended Race Highlights | 2026 INDYCAR at Long Beach",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=t1iYJeVhZQc",
+                "duration": 514,
+                "title": "HIGHLIGHTS: Monster Energy Supersport TT Race 1 | 2026 Isle of Man TT Races",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=YEUc4mDNrNs",
+                "duration": 449,
+                "title": "Race Highlights | 2026 Shanghai E-Prix | Round 12 | Formula E",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=38oiZnT748E",
+                "duration": 837,
+                "title": "Race 1 Highlights | 2026 INDYCAR at Milwaukee",
+                "skip": [],
+                "skip_checked": 1794608374
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=OlADBQSWNlY",
+                "duration": 246,
+                "title": "Friday Modified Feature | Eibach Gateway Dirt Nationals 12/4/26 | Highlights",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bf0ziY8tKNc",
+                "duration": 1949,
+                "title": "Extended Race Highlights | 2026 INDYCAR at Phoenix",
+                "skip": [],
+                "skip_checked": 1794608374
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=J9uMvpipc8s",
+                "duration": 472,
+                "title": "Race 1 Highlights | 2026 INDY NXT at Laguna Seca",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WHlQTEcEddM",
+                "duration": 276,
+                "title": "DTM 2026 Nürburgring: Race 1 Highlights | Drama, Crashes & Battle for the Podium!",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gFsI4V-PHHE",
+                "duration": 1694,
+                "title": "Extended Highlights | Circuit Paul Ricard 2026 | Race | GT World Challenge Europe powered by AWS",
+                "skip": [],
+                "skip_checked": 1794270673
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LlZZMfdrJVM",
+                "duration": 819,
+                "title": "Race Highlights | 2026 INDYCAR at St. Louis",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=SQfit3vH4LM",
+                "duration": 343,
+                "title": "Reverse Grid Race Highlights | Silverstone 2026 | F1 ACADEMY",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jk8mOPQXG1E",
+                "duration": 545,
+                "title": "Race Highlights | 2026 INDYCAR at Alabama",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=FBkkxn4xq_4",
+                "duration": 508,
+                "title": "Reverse Grid Race Highlights | Austin, 2026 | F1 ACADEMY",
                 "skip": [],
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=7k0siWw0rNM",
-                "duration": 432,
-                "title": "F3 Sprint Race Highlights | 2026 Hungarian Grand Prix",
+                "url": "https://www.youtube.com/watch?v=uN1OGqc79NA",
+                "duration": 496,
+                "title": "Race 1 Highlights | Shanghai 2026 | F1 ACADEMY",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=lEX409Yz9Ds",
+                "duration": 373,
+                "title": "DTM Lausitzring: HIGHLIGHTS Race 1 | DTM 2026",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=epTu3jWy3kw",
+                "duration": 554,
+                "title": "F2 Sprint Race Highlights | 2026 British Grand Prix",
+                "skip": [],
+                "skip_checked": 1796707841
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=ZyYw2yNlZuo",
+                "duration": 587,
+                "title": "Race Highlights | 2026 INDYCAR at Road America",
+                "skip": [],
+                "skip_checked": 1796322874
             }
         ],
         "search_query": "motorsport race highlights",
-        "last_refreshed": 1795654066
+        "last_refreshed": 1796707814
     }
 }
