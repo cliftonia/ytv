@@ -7,11 +7,70 @@
         "stream_rotation": "clock",
         "streams": [
             {
+                "url": "https://www.youtube.com/watch?v=5R4_06O466Y",
+                "duration": 1812,
+                "title": "MORE DARTING DRAMA! 🎭 | 2026/27 Paddy Power World Darts Championship | Day Six Afternoon Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=bWBRHHX_BKk",
+                "duration": 1593,
+                "title": "VINTAGE DISPLAYS 🔥 | 2026/27 Paddy Power World Darts Championship | Day Four Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iD4i0yR7MhY",
+                "duration": 1688,
+                "title": "TOTAL DOMINATION ✅ Day Three Evening Highlights - 2026/27 Paddy Power World Darts Championship",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=z1sNvC4cJzc",
+                "duration": 1805,
+                "title": "ICONS RETURN 🤩 | 2026/27 Paddy Power World Darts Championship | Day Six Evening Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2kAATDK5Ukg",
+                "duration": 2391,
+                "title": "ALLY PALLY CLASSIC! 🤯🤩 | 2026/27 Paddy Power World Darts Championship | Day Five Aft Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=olakRnb5L6E",
                 "duration": 1547,
                 "title": "RETURNING TO GLORY 👑 | 2026 Czech Darts Open | Finals Night Highlights",
                 "skip": [],
                 "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CbEGn88wB3M",
+                "duration": 2174,
+                "title": "MAKING HISTORY! 🤯 | 2026/27 Paddy Power World Darts Championship | Day Two Eve Highlights",
+                "skip": [
+                    [
+                        0.0,
+                        4.0
+                    ]
+                ],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6gTHvCcbyzE",
+                "duration": 1700,
+                "title": "SUBLIME FINISHING! 🤩 | 2026/27 Paddy Power World Darts Championship | Day Two Aft Highlights",
+                "skip": [
+                    [
+                        0.0,
+                        4.1
+                    ]
+                ],
+                "skip_checked": 1797540805
             },
             {
                 "url": "https://www.youtube.com/watch?v=knFkqfk8D2k",
@@ -21,18 +80,32 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=5qSTntsHJnc",
-                "duration": 1591,
-                "title": "DUTCH DELIGHT 🇳🇱🏆 | 2026 World Series of Darts Finals | Finals Night Highlights",
+                "url": "https://www.youtube.com/watch?v=zk0zYDpbdOw",
+                "duration": 1697,
+                "title": "SHOCK RESULT! 😮 | 2026/27 Paddy Power World Darts Championship | Day Three Afternoon Highlights",
                 "skip": [],
-                "skip_checked": 1796511285
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=iESy0c40FOA",
-                "duration": 1945,
-                "title": "MORE HISTORY MADE! ⭐️ | 2026 Hungarian Darts Trophy | Day One Evening Highlights",
+                "url": "https://www.youtube.com/watch?v=aVM4ijmkreo",
+                "duration": 2472,
+                "title": "TIE-BREAK DRAMA! 😳 | 2026/27 Paddy Power World Darts Championship | Day Five Evening Highlights",
                 "skip": [],
-                "skip_checked": 1795905647
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=0tvdzshMxLQ",
+                "duration": 1682,
+                "title": "UNDERWAY AT THE GREAT HALL! 🤩 | 2026/27 Paddy Power World Darts Championship | Day One Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=6hXbZ2_ci4I",
+                "duration": 2822,
+                "title": "SEISMIC SHOCKS 😱 | 2026 BOYLE Sports World Grand Prix | Day One Highlights",
+                "skip": [],
+                "skip_checked": 1796511285
             },
             {
                 "url": "https://www.youtube.com/watch?v=oFXUS_t-YAw",
@@ -42,11 +115,11 @@
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=6hXbZ2_ci4I",
-                "duration": 2822,
-                "title": "SEISMIC SHOCKS 😱 | 2026 BOYLE Sports World Grand Prix | Day One Highlights",
+                "url": "https://www.youtube.com/watch?v=iESy0c40FOA",
+                "duration": 1945,
+                "title": "MORE HISTORY MADE! ⭐️ | 2026 Hungarian Darts Trophy | Day One Evening Highlights",
                 "skip": [],
-                "skip_checked": 1796511285
+                "skip_checked": 1795905647
             },
             {
                 "url": "https://www.youtube.com/watch?v=PwIJoajobn8",
@@ -60,12 +133,33 @@
                 "duration": 1784,
                 "title": "A NEW WINNER IN BASEL 👑 | 2026 Swiss Darts Trophy | Finals Night Highlights",
                 "skip": [],
-                "skip_checked": 1794875754
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=HlnNqyDwbz8",
-                "duration": 1682,
-                "title": "DUTCH DELIGHT! 🇳🇱 | 2026 Dutch Darts Championship | Day Two Afternoon Highlights",
+                "url": "https://www.youtube.com/watch?v=hCm8k-6lj3I",
+                "duration": 2455,
+                "title": "HISTORY AT THE MATCHPLAY! 🤯👏 | Day Four Highlights | 2026 Betfred World Matchplay",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2j3UL8LUk6w",
+                "duration": 2729,
+                "title": "Luke Littler vs Luke Humphries 2026 Winmau World Masters FINAL",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8l4LX7Kf5Wg",
+                "duration": 2315,
+                "title": "CHAMPION CROWNED 🏆 | Finals Night Highlights | 2026 Winmau World Masters",
+                "skip": [],
+                "skip_checked": 1795654105
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Hmv6HiXIz3Q",
+                "duration": 1713,
+                "title": "UPSETS IN BUDAPEST! 🇭🇺 | 2026 Hungarian Darts Trophy | Day One Afternoon Highlights",
                 "skip": [],
                 "skip_checked": 1795905647
             },
@@ -77,32 +171,53 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=WpUhsa4w4s0",
-                "duration": 2298,
-                "title": "THE KING IN COPENHAGEN! 👑 | 2026 Mr Vegas Nordic Darts Masters | Finals Day Highlights",
+                "url": "https://www.youtube.com/watch?v=HlnNqyDwbz8",
+                "duration": 1682,
+                "title": "DUTCH DELIGHT! 🇳🇱 | 2026 Dutch Darts Championship | Day Two Afternoon Highlights",
                 "skip": [],
-                "skip_checked": 1795569206
+                "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=1dYbh5s6haA",
-                "duration": 345,
-                "title": "Zhao Xintong vs Luca Brecel Full Match Highlights | Cazoo UK Snooker Championship 🏆",
+                "url": "https://www.youtube.com/watch?v=5H6RsHHFto0",
+                "duration": 2029,
+                "title": "INSANE PERFORMANCES! 🤯 | 2026 Players Championship 32 | Stream Two Highlights",
                 "skip": [],
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=Hmv6HiXIz3Q",
-                "duration": 1713,
-                "title": "UPSETS IN BUDAPEST! 🇭🇺 | 2026 Hungarian Darts Trophy | Day One Afternoon Highlights",
+                "url": "https://www.youtube.com/watch?v=PD1HOu5K6tA",
+                "duration": 1514,
+                "title": "Luke Littler vs Michael van Gerwen FINAL Saudi Arabia Darts Masters 2026",
                 "skip": [],
-                "skip_checked": 1795905647
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=5jWNq9R2tIk",
+                "duration": 1754,
+                "title": "TON-PLUS AVERAGES GALORE 😮‍💨 | 2026 World Series of Darts Finals | Day Three Afternoon Highlights",
+                "skip": [],
+                "skip_checked": 1797144098
             },
             {
                 "url": "https://www.youtube.com/watch?v=1Uh2CQLvu0I",
                 "duration": 1816,
                 "title": "UPSETS GALORE! | 2026 Swiss Darts Trophy | Day Two Afternoon Highlights",
                 "skip": [],
-                "skip_checked": 1794875754
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RRTVBh-A8ho",
+                "duration": 1139,
+                "title": "The Ugliest Tactics in Darts | Darts Cheating",
+                "skip": [],
+                "skip_checked": 1796511285
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=27Qpg-hGq3I",
+                "duration": 784,
+                "title": "HE IS SO GOOD! 👏 | Wu Yize BRILLIANT Break vs Yuan Sijun | BetVictor Scottish Open 2026",
+                "skip": [],
+                "skip_checked": 1797540805
             },
             {
                 "url": "https://www.youtube.com/watch?v=rwHASxyNP3w",
@@ -112,37 +227,16 @@
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=8l4LX7Kf5Wg",
-                "duration": 2315,
-                "title": "CHAMPION CROWNED 🏆 | Finals Night Highlights | 2026 Winmau World Masters",
+                "url": "https://www.youtube.com/watch?v=c66SFs1n55Q",
+                "duration": 1819,
+                "title": "THE RACE FOR DORTMUND! ⏰ | 2026 Dutch Darts Championship | Day One Evening Highlights",
                 "skip": [],
-                "skip_checked": 1795654105
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=2j3UL8LUk6w",
-                "duration": 2729,
-                "title": "Luke Littler vs Luke Humphries 2026 Winmau World Masters FINAL",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=6gj9xlfNKqI",
-                "duration": 2174,
-                "title": "BIG SEEDS TOPPLED ❌ Day One Eve Main Stage Highlights | 2026 Ladbrokes Players Championship Finals",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=sfvoLRj4ROc",
-                "duration": 1094,
-                "title": "WHO CAN HOLD THEIR NERVE? Ali Carter vs Ding Junhui | 2026 Leasing Options UK Championship",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Gse1_UAKHLg",
-                "duration": 1642,
-                "title": "ASTOUNDING AVERAGE 😱 | 2026 Machineseeker European Championship | Day Three Evening Highlights",
+                "url": "https://www.youtube.com/watch?v=B8tTHdqoF-Q",
+                "duration": 1340,
+                "title": "WHITEWASH WINS 😮‍💨 | 2026 Hungarian Darts Trophy | Day Two Evening Highlights",
                 "skip": [],
                 "skip_checked": 1795905647
             },
@@ -154,6 +248,13 @@
                 "skip_checked": 1796322874
             },
             {
+                "url": "https://www.youtube.com/watch?v=VsUj-Y6DmH8",
+                "duration": 695,
+                "title": "GENERATIONS CLASH! ⭐️ Mark Williams vs Bai Yulu | Taom Shoot Out 2026",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=6ZrSZpsQu3g",
                 "duration": 2700,
                 "title": "COMEBACK COMPLETE! 💪 | 2026 BOYLE Sports World Grand Prix | Day Two Highlights",
@@ -161,9 +262,30 @@
                 "skip_checked": 1796511285
             },
             {
+                "url": "https://www.youtube.com/watch?v=Gse1_UAKHLg",
+                "duration": 1642,
+                "title": "ASTOUNDING AVERAGE 😱 | 2026 Machineseeker European Championship | Day Three Evening Highlights",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=cnYwnZ_MEjo",
+                "duration": 2222,
+                "title": "SERIOUS UPSETS! 💥 | 2026 German Darts Grand Prix | Day One Evening Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
                 "url": "https://www.youtube.com/watch?v=NaRcUwlQfZs",
                 "duration": 2455,
                 "title": "THE CLEAN SWEEP... ✅ Day Two Highlights - 2026 World Series of Darts Finals",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=GgsrzlB3TbI",
+                "duration": 1810,
+                "title": "EUROPEAN TOUR HERITAGE! 🔥 | 2026 Dutch Darts Championship | Day One Afternoon Highlights",
                 "skip": [],
                 "skip_checked": 1796322874
             },
@@ -175,60 +297,11 @@
                 "skip_checked": 1795654105
             },
             {
-                "url": "https://www.youtube.com/watch?v=B8tTHdqoF-Q",
-                "duration": 1340,
-                "title": "WHITEWASH WINS 😮‍💨 | 2026 Hungarian Darts Trophy | Day Two Evening Highlights",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=Jcyk0lysy-8",
                 "duration": 2332,
                 "title": "HUGE UPSET? 🤯 | 2026 Mr Vegas Grand Slam of Darts | Day Five Highlights",
                 "skip": [],
                 "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=gQwkOIbUe88",
-                "duration": 1201,
-                "title": "TIE-BREAK DRAMA 😮‍💨 | Day Five Highlights | 2026 Betfred World Matchplay",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=GgsrzlB3TbI",
-                "duration": 1810,
-                "title": "EUROPEAN TOUR HERITAGE! 🔥 | 2026 Dutch Darts Championship | Day One Afternoon Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=zWz739qvMB8",
-                "duration": 2028,
-                "title": "RIDICULOUS PERFORMANCES! 🤯 | 2026 Mr Vegas Grand Slam of Darts | Day One Evening Highlights",
-                "skip": [],
-                "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=wBviY2tiDrY",
-                "duration": 1859,
-                "title": "HISTORY MADE! 👏 | 2026 BOYLE Sports World Grand Prix | Semi-Final Highlights",
-                "skip": [],
-                "skip_checked": 1794875754
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=OSeOLeuf9D8",
-                "duration": 2026,
-                "title": "SEED DOMINATION! 💪 | 2026 Slovak Darts Open | Day Two Afternoon Highlights",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=KwO5B24N3YA",
-                "duration": 1979,
-                "title": "30 minutes of the most brilliant snooker from Ronnie O'Sullivan | Shanghai Masters 2026",
-                "skip": [],
-                "skip_checked": 1794875754
             },
             {
                 "url": "https://www.youtube.com/watch?v=LwAOYmE_CJg",
@@ -238,11 +311,39 @@
                 "skip_checked": 1796511285
             },
             {
-                "url": "https://www.youtube.com/watch?v=YiAmpYUUaOg",
-                "duration": 2129,
-                "title": "Judd Trump vs Mark Selby Full Match Highlights | Superstar Exhibition Snooker Championship 🏆",
+                "url": "https://www.youtube.com/watch?v=NOvD_D8Qz2I",
+                "duration": 2162,
+                "title": "RIDICULOUS DARTS! 👏 | 2026 Players Championship 34 | Stream Two Highlights",
                 "skip": [],
                 "skip_checked": 1797144098
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=gQwkOIbUe88",
+                "duration": 1201,
+                "title": "TIE-BREAK DRAMA 😮‍💨 | Day Five Highlights | 2026 Betfred World Matchplay",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=wBviY2tiDrY",
+                "duration": 1859,
+                "title": "HISTORY MADE! 👏 | 2026 BOYLE Sports World Grand Prix | Semi-Final Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=zWz739qvMB8",
+                "duration": 2028,
+                "title": "RIDICULOUS PERFORMANCES! 🤯 | 2026 Mr Vegas Grand Slam of Darts | Day One Evening Highlights",
+                "skip": [],
+                "skip_checked": 1795215234
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CL8gI3qc2bw",
+                "duration": 696,
+                "title": "The Funniest Darts Moments of 2026",
+                "skip": [],
+                "skip_checked": 1797540805
             },
             {
                 "url": "https://www.youtube.com/watch?v=EKSUikXlECE",
@@ -252,25 +353,32 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=hCm8k-6lj3I",
-                "duration": 2455,
-                "title": "HISTORY AT THE MATCHPLAY! 🤯👏 | Day Four Highlights | 2026 Betfred World Matchplay",
+                "url": "https://www.youtube.com/watch?v=rA8F55mnArI",
+                "duration": 3601,
+                "title": "Luke Littler Went 2–0 Down. Then He Won 15 STRAIGHT LEGS!",
                 "skip": [],
-                "skip_checked": 1795905647
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=fqOCITAM2Xw",
-                "duration": 1802,
-                "title": "LAST FOUR IS SET 🔒 | 2026 Ladbrokes Players Championship Finals | Day Three Afternoon Highlights",
+                "url": "https://www.youtube.com/watch?v=Osu3fmhpSFk",
+                "duration": 867,
+                "title": "UK CHAMPION CROWNED! 🏆 Wu Yize vs Judd Trump | Leasing Options UK Championship Final 2026",
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=NOvD_D8Qz2I",
-                "duration": 2162,
-                "title": "RIDICULOUS DARTS! 👏 | 2026 Players Championship 34 | Stream Two Highlights",
+                "url": "https://www.youtube.com/watch?v=OzEh9nmfe-g",
+                "duration": 2387,
+                "title": "BELGIAN DELIGHT 🇧🇪 | 2026 Lecot Belgian Darts Open | Day Two Evening Highlights",
                 "skip": [],
-                "skip_checked": 1797144098
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=_Uy-G5MSQH4",
+                "duration": 1952,
+                "title": "CRACKING CONTESTS! 🔥 | 2026 Machineseeker European Championship | Day Two Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
             },
             {
                 "url": "https://www.youtube.com/watch?v=pbODrxTXpzI",
@@ -280,27 +388,6 @@
                 "skip_checked": 1795385758
             },
             {
-                "url": "https://www.youtube.com/watch?v=bk5xKGixYSM",
-                "duration": 1868,
-                "title": "RACE FOR MINEHEAD 👀 | 2026 Players Championship 33 | Stream Two Highlights",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=BcACN9nnt9g",
-                "duration": 2093,
-                "title": "Luke Littler vs Nathan Aspinall | 2026 World Matchplay (FULL MATCH)",
-                "skip": [],
-                "skip_checked": 1795385758
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=b3W-cmxYBK8",
-                "duration": 654,
-                "title": "CRUEL DECIDER! 🤯 | Mark Williams vs Fan Zhengyi takes CRAZY Twist! | Shenzhen Open 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
                 "url": "https://www.youtube.com/watch?v=bPNczObj_-k",
                 "duration": 1322,
                 "title": "CHAMPION CROWNED! 🏆 | 2026 Dabble Darts ANZ Premier League | Finals Night Highlights",
@@ -308,177 +395,30 @@
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=MSl2VedTG5o",
-                "duration": 5289,
-                "title": "Ronnie O'Sullivan vs Billy Castle | Snooker 900 Global Championship 2026 (Full Match)",
+                "url": "https://www.youtube.com/watch?v=vyvYT3Vs-nU",
+                "duration": 1490,
+                "title": "LIVE DRAW! 2026/27 Paddy Power World Darts Championship",
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=s6B0e6Er1D0",
-                "duration": 1695,
-                "title": "THE FINAL IS SET! 🔒 | 2026 Mr Vegas Grand Slam of Darts | Semi-Finals Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=YlIJ2O-fhY4",
-                "duration": 1779,
-                "title": "QUARTER-FINALS CONFIRMED ✅ Day Two Eve Highlights | Main Stage   2026 Players Championship Finals",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=5H6RsHHFto0",
-                "duration": 2029,
-                "title": "INSANE PERFORMANCES! 🤯 | 2026 Players Championship 32 | Stream Two Highlights",
+                "url": "https://www.youtube.com/watch?v=bk5xKGixYSM",
+                "duration": 1868,
+                "title": "RACE FOR MINEHEAD 👀 | 2026 Players Championship 33 | Stream Two Highlights",
                 "skip": [],
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=5jWNq9R2tIk",
-                "duration": 1754,
-                "title": "TON-PLUS AVERAGES GALORE 😮‍💨 | 2026 World Series of Darts Finals | Day Three Afternoon Highlights",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Zky0qEdC3Ok",
-                "duration": 1840,
-                "title": "HISTORY IN DORTMUND! 🏆 | 2026 Machineseeker European Championship | Final Session Highlights",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Cqoxkc9-3mw",
-                "duration": 1399,
-                "title": "Luke Littler vs Luke Humphries European Tour 12 - Final",
+                "url": "https://www.youtube.com/watch?v=jO-2iOsw93Q",
+                "duration": 1331,
+                "title": "THE NEXT LUKE LITTLER? 👀 - Johnson v Hutton - 2025 JDC National Volts Final",
                 "skip": [],
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=IxhPvJdPZes",
-                "duration": 2982,
-                "title": "Ronnie O'Sullivan vs Mink Nutcharut Full Match Highlights | International Snooker Championship 🏆",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=xGwanwoM5EE",
-                "duration": 4083,
-                "title": "Ronnie O'Sullivan vs Stephen Hendry | John Virgo Trophy 2026 (Full Match)",
-                "skip": [],
-                "skip_checked": 1795905647
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=CpuP-C-0aCg",
-                "duration": 1267,
-                "title": "RECORD-BREAKING DISPLAY! 🇦🇺 | 2026 Dabble Darts ANZ Premier League | Night One Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jC1vgD08mnw",
-                "duration": 1595,
-                "title": "PURE DOMINANCE 😤 | 2026 BOYLE Sports World Grand Prix | Day Three Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jDdjOYaKQw8",
-                "duration": 2092,
-                "title": "DOWN TO THE WIRE! 👀 | 2026 Elten Safety Shoes International Darts Open | Day Two Evening Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=WW-tNySp4wE",
-                "duration": 2389,
-                "title": "Epic Battle! Zhao Xintong vs Long Zehuang World Open 2026 Full Match",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9VeNAk4rapw",
-                "duration": 807,
-                "title": "BACK TO BACK CENTURIES! 😍🚀 | Ronnie O'Sullivan Magic At Shanghai Masters 2026!",
-                "skip": [],
-                "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=CZHhJBY0bWg",
-                "duration": 3492,
-                "title": "Ronnie O'Sullivan vs John Higgins | John Virgo Trophy Final 2026 (Full Match)",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=0f0v3DLgaLk",
-                "duration": 2441,
-                "title": "WHAT A WAY TO WIN IT 🤩🏆 | 2026 Players Championship 24 | Stream One Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-1vARGQojcQ",
-                "duration": 1309,
-                "title": "THRILLING ENDING TO A CLASSIC! 🤯 Judd Trump vs Shaun Murphy | 2026 BetVictor English Open",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=IJBCSqPD3Bc",
-                "duration": 2101,
-                "title": "INCREDIBLE DARTS! 🤩 | 2026 Lecot Belgian Darts Open | Day Three Afternoon Highlights",
-                "skip": [],
-                "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UBzL5sHqwX0",
-                "duration": 1132,
-                "title": "ONE OF THE ALL-TIME GREAT FINALS! 👑 | John Higgins vs Kyren Wilson | International Championship 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=nxHTBdc8bhQ",
-                "duration": 1970,
-                "title": "EARLY EXITS! 😯 | 2026 Ladbrokes Players Championship Finals | Day One Aft Main Stage Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=95QGNc3c3DQ",
-                "duration": 1058,
-                "title": "Ronnie O'Sullivan vs Vafaei- The Ultimate World Open Final",
-                "skip": [],
-                "skip_checked": 1796511285
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=DUnoLGWA6vM",
-                "duration": 1194,
-                "title": "SNOOKER FROM ANOTHER PLANET! 🪐 | Chang Bingyu vs Zhao Xintong | International Championship 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-w5dtryJQFE",
-                "duration": 591,
-                "title": "LEGEND vs LEGEND! | Mark Selby takes on Jimmy White! | International Championship 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=LBnGe9GvYCw",
-                "duration": 4033,
-                "title": "RECORD-BREAKING CAMPAIGN! 🏆 | 2026 PDC Women's Series | Events 21-24 Full Finals",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=cDJdK2Yb68Y",
-                "duration": 690,
-                "title": "WHIRLWIND KEEPS BLOWING🌪️ | Jimmy White vs Brian Ochoiski | UK Championship Qualifiers 2026",
+                "url": "https://www.youtube.com/watch?v=6gj9xlfNKqI",
+                "duration": 2174,
+                "title": "BIG SEEDS TOPPLED ❌ Day One Eve Main Stage Highlights | 2026 Ladbrokes Players Championship Finals",
                 "skip": [],
                 "skip_checked": 1796322874
             },
@@ -490,179 +430,37 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=9wid6GgEW28",
-                "duration": 1990,
-                "title": "RIDICULOUS PERFORMANCE! 🤯 | Day Two Afternoon Highlights | 2026 Betfred World Matchplay",
+                "url": "https://www.youtube.com/watch?v=wmFeBC9Ha-M",
+                "duration": 1527,
+                "title": "STATEMENT DISPLAYS 🔥 | Day Six Highlights | 2026 Betfred World Matchplay",
                 "skip": [],
-                "skip_checked": 1796322874
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=pTIi3RxojaA",
-                "duration": 1571,
-                "title": "SOME START! 💥 | 2026 Ladbrokes Players Championship Finals | Day One Afternoon Stage Two Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=RRTVBh-A8ho",
-                "duration": 1139,
-                "title": "The Ugliest Tactics in Darts | Darts Cheating",
-                "skip": [],
-                "skip_checked": 1796511285
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Keb40TzvhAg",
-                "duration": 1192,
-                "title": "WORLD NO. 1 TESTED? 🤝 Zhao Xintong vs Aaron Hill | International Championship 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=xFf4_WGiXVY",
-                "duration": 3107,
-                "title": "Xiao Guodong vs Ben Mertens World Open Snooker 2026 Full Match",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=qEp_SLjjRbM",
-                "duration": 1223,
-                "title": "50 INSANE Shots - World Championship 2026!!",
+                "url": "https://www.youtube.com/watch?v=OSeOLeuf9D8",
+                "duration": 2026,
+                "title": "SEED DOMINATION! 💪 | 2026 Slovak Darts Open | Day Two Afternoon Highlights",
                 "skip": [],
                 "skip_checked": 1797144098
             },
             {
-                "url": "https://www.youtube.com/watch?v=tIkGcU2QJS0",
-                "duration": 563,
-                "title": "MESMERISING! 🤩 Ronnie O'Sullivan Century vs John Higgins | Halo World Championship 2026",
-                "skip": [],
-                "skip_checked": 1796322874
+                "url": "https://www.youtube.com/watch?v=zKoTSGjM8Ew",
+                "duration": 1032,
+                "title": "Luke Littler Was Too GOOD at The 2026 World Championship",
+                "skip": [
+                    [
+                        471.2,
+                        476.4
+                    ]
+                ],
+                "skip_checked": 1797540805
             },
             {
-                "url": "https://www.youtube.com/watch?v=6EA0CTb-M_E",
-                "duration": 1105,
-                "title": "Ronnie O’Sullivan's Incredible Snooker Skills vs Neil Robertson | Shayan Snooker World",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=38ZRkYofiZI",
-                "duration": 734,
-                "title": "5–5  Semi-Final DECIDER! Ronnie O'Sullivan vs Wu Yize 🤯",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=jO-2iOsw93Q",
-                "duration": 1331,
-                "title": "THE NEXT LUKE LITTLER? 👀 - Johnson v Hutton - 2025 JDC National Volts Final",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Qexfaz35_Eo",
-                "duration": 2159,
-                "title": "EIGHT REMAIN! 👀 | 2026 Elten Safety Shoes Austrian Darts Open | Day Three Afternoon Highlights",
-                "skip": [],
-                "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=xywKmpVJPCM",
-                "duration": 3589,
-                "title": "Jack Lisowski vs Huang Jiahao | Northern Ireland Open Snooker 2026",
+                "url": "https://www.youtube.com/watch?v=Zky0qEdC3Ok",
+                "duration": 1840,
+                "title": "HISTORY IN DORTMUND! 🏆 | 2026 Machineseeker European Championship | Final Session Highlights",
                 "skip": [],
                 "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=5JsSt5_YrZ4",
-                "duration": 1683,
-                "title": "Most impressive Final in snooker History from Judd Trump! Highlights Match!!",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=3g8gN36-4XY",
-                "duration": 930,
-                "title": "Luke Littler vs Michael van Gerwen European Tour 12 - Semi-finals",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=8Ic56NZMQ1g",
-                "duration": 2278,
-                "title": "Zhao Xintong vs John Higgins Players Championship Snooker 2026 Session 1",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=UBwkM3nakco",
-                "duration": 3203,
-                "title": "Neil Robertson vs Chris Wakelin Masters Snooker 2026 Full Match",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Ako72gJKlsw",
-                "duration": 2206,
-                "title": "TITLES GALORE! 🏆 | 2026 Players Championship 32 | Stream One Highlights",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Tuc8eh5cWm8",
-                "duration": 3790,
-                "title": "Epic Battle! Shaun Murphy vs David Lilley World Open Snooker 2026 Full Match",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=x0iRT8jHT3M",
-                "duration": 548,
-                "title": "12-TIME WORLD CHAMP vs TEEN PROSPECT | Reanne Evans vs Daniel Boyes | UK Championship 2026 Quals",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=0-XwpazgtmI",
-                "duration": 748,
-                "title": "TITLE NUMBER 45 FOR TRUMP!! Judd Trump masters Kyren Wilson in final | Shanghai Masters 2026",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=ypuVCLn0H5Q",
-                "duration": 1077,
-                "title": "BOTH 147s! Ronnie O'Sullivan's TWO MAXIMUMS In Same Match vs Wakelin | Saudi Arabia Snooker Masters",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=6TYnkp6BTcg",
-                "duration": 766,
-                "title": "THE TITLE WAIT IS OVER! 🏆 | 2026 Mr Vegas Grand Slam of Darts | Final Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=-erkf_uPwRc",
-                "duration": 2069,
-                "title": "SEEDED SUCCESS! 👏 | 2026 Elten Safety Shoes European Darts Grand Prix | Day Two Evening Highlights",
-                "skip": [],
-                "skip_checked": 1795215234
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Oqr0mYTyrr4",
-                "duration": 1926,
-                "title": "BLOCKBUSTER SHOWDOWN! 🍿 | 2026 Mr Vegas Grand Slam of Darts | Day Four Highlights",
-                "skip": [],
-                "skip_checked": 1796322874
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=Jo9IUNZTHg0",
-                "duration": 886,
-                "title": "32 Incredible Shots that Created History!!",
-                "skip": [],
-                "skip_checked": 1796322874
             },
             {
                 "url": "https://www.youtube.com/watch?v=KeankAlKuMQ",
@@ -672,9 +470,44 @@
                 "skip_checked": 1796322874
             },
             {
-                "url": "https://www.youtube.com/watch?v=HqUNIVOZsu4",
-                "duration": 428,
-                "title": "ABSOLUTELY INSANE SET! Gian van Veen v Gary Anderson - 2025/26 Paddy Power World Darts Championship",
+                "url": "https://www.youtube.com/watch?v=CpuP-C-0aCg",
+                "duration": 1267,
+                "title": "RECORD-BREAKING DISPLAY! 🇦🇺 | 2026 Dabble Darts ANZ Premier League | Night One Highlights",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IJBCSqPD3Bc",
+                "duration": 2101,
+                "title": "INCREDIBLE DARTS! 🤩 | 2026 Lecot Belgian Darts Open | Day Three Afternoon Highlights",
+                "skip": [],
+                "skip_checked": 1795215234
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=jC1vgD08mnw",
+                "duration": 1595,
+                "title": "PURE DOMINANCE 😤 | 2026 BOYLE Sports World Grand Prix | Day Three Highlights",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=qlTVL5-C6sU",
+                "duration": 673,
+                "title": "Wu Yize Vs Yuan Sijun|Match Winning Break Scottish Open 2026 Last 16 Frame 5 Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=b3W-cmxYBK8",
+                "duration": 654,
+                "title": "CRUEL DECIDER! 🤯 | Mark Williams vs Fan Zhengyi takes CRAZY Twist! | Shenzhen Open 2026",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=LBnGe9GvYCw",
+                "duration": 4033,
+                "title": "RECORD-BREAKING CAMPAIGN! 🏆 | 2026 PDC Women's Series | Events 21-24 Full Finals",
                 "skip": [],
                 "skip_checked": 1796322874
             },
@@ -686,28 +519,210 @@
                 "skip_checked": 1795905647
             },
             {
-                "url": "https://www.youtube.com/watch?v=Q37gw9yx6JE",
-                "duration": 1088,
-                "title": "Judd Trump Shotmaking Art Vs Baipat Siripaporn | Snooker Highlights Before Shenzhen Open 2026",
-                "skip": [],
-                "skip_checked": 1796511285
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=9SqIKtx1A6w",
-                "duration": 541,
-                "title": "9–9 Decider… Ronnie O’Sullivan vs Mark Williams 😱",
-                "skip": [],
-                "skip_checked": 1797144098
-            },
-            {
-                "url": "https://www.youtube.com/watch?v=vG0YVZu2tzY",
-                "duration": 926,
-                "title": "MIC'D UP FINAL🎤😂 | 2026 Hyde Park Darts Championship | Humphries v Bunting",
+                "url": "https://www.youtube.com/watch?v=Cqoxkc9-3mw",
+                "duration": 1399,
+                "title": "Luke Littler vs Luke Humphries European Tour 12 - Final",
                 "skip": [],
                 "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=vsLD0VG_jNs",
+                "duration": 627,
+                "title": "A RECORD BREAKING AVERAGE! 📈 | 2026 Dutch Darts Championship | Gian van Veen v Sebastian Bialecki",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=1VaveMNVBpg",
+                "duration": 992,
+                "title": "What The HELL Happened at Last Night's Grand Slam of Darts???",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=K5dOK2pMes4",
+                "duration": 3336,
+                "title": "SEMI-FINALS SET! | Day 14 Evening Highlights | 2024/25 Paddy Power World Darts Championship",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=0f0v3DLgaLk",
+                "duration": 2441,
+                "title": "WHAT A WAY TO WIN IT 🤩🏆 | 2026 Players Championship 24 | Stream One Highlights",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Jc2s_Wtusgs",
+                "duration": 1928,
+                "title": "DRAMATIC COMEBACK! 🤯 | 2026 Ladbrokes Players Championship Finals | Day Two Eve Stage Two Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CZHhJBY0bWg",
+                "duration": 3492,
+                "title": "Ronnie O'Sullivan vs John Higgins | John Virgo Trophy Final 2026 (Full Match)",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=iW_BvymuEto",
+                "duration": 2930,
+                "title": "Zhao Xintong vs John Higgins Players Championship Snooker 2026 Session 2",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=SocpgdT1k9s",
+                "duration": 1972,
+                "title": "RECORD-BREAKING PERFORMANCE 🔥 | 2026 BOYLE Sports World Grand Prix | Day Five Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=WW-tNySp4wE",
+                "duration": 2389,
+                "title": "Epic Battle! Zhao Xintong vs Long Zehuang World Open 2026 Full Match",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=TKQzA_u-CJs",
+                "duration": 2089,
+                "title": "SURGING TO THE O2 🔥 | 2026 BetMGM Premier League | Night 15 Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=CH1TYPhZcuo",
+                "duration": 1937,
+                "title": "BREAKS GALORE 😱 | 2026 Elten Safety Shoes European Darts Grand Prix | Day Two Afternoon Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=xGwanwoM5EE",
+                "duration": 4083,
+                "title": "Ronnie O'Sullivan vs Stephen Hendry | John Virgo Trophy 2026 (Full Match)",
+                "skip": [],
+                "skip_checked": 1795905647
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=RXFxPJTS7lE",
+                "duration": 1534,
+                "title": "1 in a Million Darts Moments | 25 Minute Version",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=8Ic56NZMQ1g",
+                "duration": 2278,
+                "title": "Zhao Xintong vs John Higgins Players Championship Snooker 2026 Session 1",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=BcACN9nnt9g",
+                "duration": 2093,
+                "title": "Luke Littler vs Nathan Aspinall | 2026 World Matchplay (FULL MATCH)",
+                "skip": [],
+                "skip_checked": 1795385758
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Keb40TzvhAg",
+                "duration": 1192,
+                "title": "WORLD NO. 1 TESTED? 🤝 Zhao Xintong vs Aaron Hill | International Championship 2026",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=IgNV42S3DtE",
+                "duration": 815,
+                "title": "BIG EARLY FRAME? Ronnie O'Sullivan vs Neil Robertson | 2026 Leasing Options UK Championship",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=9wid6GgEW28",
+                "duration": 1990,
+                "title": "RIDICULOUS PERFORMANCE! 🤯 | Day Two Afternoon Highlights | 2026 Betfred World Matchplay",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=MSl2VedTG5o",
+                "duration": 5289,
+                "title": "Ronnie O'Sullivan vs Billy Castle | Snooker 900 Global Championship 2026 (Full Match)",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-w5dtryJQFE",
+                "duration": 591,
+                "title": "LEGEND vs LEGEND! | Mark Selby takes on Jimmy White! | International Championship 2026",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=t_A_HJHSK3w",
+                "duration": 3726,
+                "title": "Zhao Xintong vs Elliot Slessor Players Championship Snooker 2026 Full Match",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=38ZRkYofiZI",
+                "duration": 734,
+                "title": "5–5  Semi-Final DECIDER! Ronnie O'Sullivan vs Wu Yize 🤯",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=UBzL5sHqwX0",
+                "duration": 1132,
+                "title": "ONE OF THE ALL-TIME GREAT FINALS! 👑 | John Higgins vs Kyren Wilson | International Championship 2026",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=2eXPIk8_4Zc",
+                "duration": 3980,
+                "title": "Kyren Wilson vs Wu Yize Maters Snooker 2026 Full Match",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=-1vARGQojcQ",
+                "duration": 1309,
+                "title": "THRILLING ENDING TO A CLASSIC! 🤯 Judd Trump vs Shaun Murphy | 2026 BetVictor English Open",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=xFf4_WGiXVY",
+                "duration": 3107,
+                "title": "Xiao Guodong vs Ben Mertens World Open Snooker 2026 Full Match",
+                "skip": [],
+                "skip_checked": 1796322874
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=k6N-Lfach6k",
+                "duration": 808,
+                "title": "20 Times Luke Littler Shocked the Darts World",
+                "skip": [],
+                "skip_checked": 1797540805
+            },
+            {
+                "url": "https://www.youtube.com/watch?v=Kfv3ToSIs1I",
+                "duration": 2301,
+                "title": "HISTORY IN DEN BOSCH 👑 | 2026 Players Championship 30 | Stream One Highlights",
+                "skip": [],
+                "skip_checked": 1797540805
             }
         ],
         "search_query": "darts snooker match highlights",
-        "last_refreshed": 1796322856
+        "last_refreshed": 1797540782
     }
 }
