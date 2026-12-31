@@ -63,6 +63,14 @@ jobs:
         # $RUNNER_TEMP while it does. A failing suite then also never gets as far as the key.
         run: ./gradlew :app:testDebugUnitTest
 
+      - name: Test the server's copy of the schedule
+        # The home server carries a Python port of the app's schedule, held to the same answer
+        # file the Kotlin test above guards. Without this step a schedule change here could pass
+        # with a regenerated file while the server went on warming clips nobody is watching.
+        run: |
+          python3 -m pip install --quiet fastapi
+          cd tools/accelerator && python3 -m unittest test_timetable test_ytv_resolve
+
       - name: Restore the signing keystore
         # Absent on a fork, or before the secrets have been set. The build still runs and still
         # produces an apk; it simply is not one the televisions can install as an update, and
