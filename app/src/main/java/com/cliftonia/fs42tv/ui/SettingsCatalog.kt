@@ -206,6 +206,7 @@ class SettingsCatalog(private val context: Context, private val deps: Deps) {
             SettingRow("DECODERS", PlaybackDiagnostics.decoders),
             SettingRow("CAPTION STATE", PlaybackDiagnostics.captions),
             SettingRow("RESOLVED BY", PlaybackDiagnostics.lastSource),
+            SettingRow("LAST FAILURE", PlaybackDiagnostics.lastFailure),
             SettingRow("MPV SAID", MpvLog.lastReason() ?: "nothing"),
             SettingRow("LAST TUNE", PlaybackDiagnostics.lastTiming),
             SettingRow("AV SYNC", PlaybackDiagnostics.lastSync),

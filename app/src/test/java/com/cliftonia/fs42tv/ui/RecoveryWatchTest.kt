@@ -41,6 +41,7 @@ class RecoveryWatchTest {
         var tuning = true
         var overlay = false
         var card = ""
+        var cardRetry = RecoveryWatch.CARD_RETRY_MILLIS
         val retunes = mutableListOf<String>()
         val errorRetunes = mutableListOf<String>()
         val watch = RecoveryWatch(
@@ -56,6 +57,7 @@ class RecoveryWatchTest {
             rebuildAndRetune = { rebuilds.add(it) },
             nowMillis = { clock.now },
             watchdogMillis = { patience },
+            cardRetryMillis = { cardRetry },
         )
     }
 
@@ -119,6 +121,48 @@ class RecoveryWatchTest {
         f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS)
         assertEquals("retried once, not forever", 1, f.retunes.size)
         assertEquals(RecoveryWatch.NO_PICTURE, f.card)
+    }
+
+    @Test
+    fun `a channel stuck on the card is tried again every minute until a picture arrives`() {
+        // An always-on television: the hotspot dropped, or YouTube stopped refusing overnight.
+        val f = Fixture()
+        f.watch.tuneStarted()
+        f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS * 2)
+        assertEquals(RecoveryWatch.NO_PICTURE, f.card)
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS * 3)
+        assertEquals("the first retry, then one a minute", 4, f.retunes.size)
+        assertEquals("the card stays up while it tries", RecoveryWatch.NO_PICTURE, f.card)
+        f.tuning = false
+        f.watch.firstFrame()
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS * 3)
+        assertEquals("a picture ends it", 4, f.retunes.size)
+    }
+
+    @Test
+    fun `while YouTube is refusing the set, the card retries far more slowly`() {
+        // Each try is more anonymous lookups from an address YouTube has already flagged.
+        val f = Fixture()
+        f.cardRetry = RecoveryWatch.REFUSED_RETRY_MILLIS
+        f.watch.tuneStarted()
+        f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS * 2)
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS * 10)
+        assertEquals("ten minutes on, still only the watchdog's own retry", 1, f.retunes.size)
+        f.clock.advance(RecoveryWatch.REFUSED_RETRY_MILLIS)
+        assertEquals(2, f.retunes.size)
+    }
+
+    @Test
+    fun `the card's slow retry waits for an open overlay too`() {
+        val f = Fixture()
+        f.watch.tuneStarted()
+        f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS * 2)
+        f.overlay = true
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS * 2)
+        assertEquals(1, f.retunes.size)
+        f.overlay = false
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS)
+        assertEquals(2, f.retunes.size)
     }
 
     @Test
@@ -222,6 +266,36 @@ class RecoveryWatchTest {
         f.watch.error("MPV_ERROR")
         f.clock.advance(60_000)
         assertTrue(f.errorRetunes.isEmpty())
+    }
+
+    @Test
+    fun `a refusal that turns ordinary goes back to a try a minute`() {
+        val f = Fixture()
+        f.cardRetry = RecoveryWatch.REFUSED_RETRY_MILLIS
+        f.watch.tuneStarted()
+        f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS * 2 + RecoveryWatch.REFUSED_RETRY_MILLIS)
+        val before = f.retunes.size
+        f.cardRetry = RecoveryWatch.CARD_RETRY_MILLIS
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS * 3)
+        assertEquals(before + 3, f.retunes.size)
+    }
+
+    @Test
+    fun `behind the card only the card's own retry runs`() {
+        // An error from each retry used to schedule a second retune a second or so later, which
+        // cut off the load the first had just started.
+        val f = Fixture()
+        f.watch.tuneStarted()
+        f.clock.advance(RecoveryWatch.WATCHDOG_MILLIS * 2)
+        assertEquals(RecoveryWatch.NO_PICTURE, f.card)
+        val before = f.errorRetunes.size
+        repeat(3) {
+            f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS)
+            f.watch.error("MPV_ERROR")
+        }
+        f.clock.advance(RecoveryWatch.CARD_RETRY_MILLIS)
+        assertEquals(before, f.errorRetunes.size)
+        assertEquals("the first retry, then one a minute", 5, f.retunes.size)
     }
 
     @Test

@@ -82,6 +82,9 @@ class ServerTiersTest {
     fun `health is usable only when the server says ok`() {
         assertTrue(Health.isUsable("""{"ok":true,"cached":180}"""))
         assertFalse(Health.isUsable("""{"ok":false,"extractor":{"ok":false}}"""))
+        // Refused since its last hourly check: the extractor's own ok must not be read as the server's.
+        assertFalse(Health.isUsable("""{"ok":false,"blocked":true,"extractor":{"ok":true}}"""))
+        assertTrue(Health.isUsable("""{"ok": true, "extractor": {"ok": true}}"""))
         assertFalse(Health.isUsable(""))
         assertFalse(Health.isUsable("<html>502 Bad Gateway</html>"))
     }

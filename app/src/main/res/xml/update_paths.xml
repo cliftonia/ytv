@@ -7,5 +7,5 @@
   apk. There is no reason for it to expose anything else the app has cached.
 -->
 <paths>
-    <cache-path name="updates" path="." />
+    <cache-path name="updates" path="updates/" />
 </paths>

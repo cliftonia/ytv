@@ -55,6 +55,9 @@ class TuneControllerTest {
     private class Fixture(val timetable: Timetable = Timetable.PLAIN) {
         var now = 50L
         var halted = false
+        /** Stands in for the diagnostics: the failed resolve was YouTube refusing the set. */
+        var refusing = false
+        var offline = false
         val cards = mutableListOf<Int>()
         val work = Crank()
         val ui = Crank()
@@ -63,6 +66,8 @@ class TuneControllerTest {
         val blanked = mutableListOf<Int>()
         val painted = mutableListOf<Pair<Int, Playable>>()
         val unavailable = mutableListOf<Int>()
+        /** Whether each of those was reported as YouTube refusing the set. */
+        val refusedCards = mutableListOf<Boolean>()
         val remembered = mutableListOf<Int>()
         var navigator: DialNavigator? = null
         /** Stands in for the Pluto route; null keeps the published playable, as LEGACY does. */
@@ -77,7 +82,6 @@ class TuneControllerTest {
             prefetchExecutor = prefetch,
             resolver = resolver,
             ledger = ledger,
-            urls = null,
             ladder = { listOf("hd", "sd") },
             navigator = { navigator },
             nowSeconds = { now },
@@ -88,7 +92,10 @@ class TuneControllerTest {
             screen = TuneController.Screen(
                 startBlank = { blanked.add(it.number) },
                 paint = { tuned, playable, _, _, _ -> painted.add(tuned.channel.number to playable) },
-                channelUnavailable = { unavailable.add(it.number) },
+                channelUnavailable = { channel, refused ->
+                    unavailable.add(channel.number)
+                    refusedCards.add(refused)
+                },
                 card = { cards.add(it.channel.number) },
             ),
             timetable = timetable,
@@ -97,6 +104,8 @@ class TuneControllerTest {
                 val routed = live?.invoke(tuned) ?: tuned.playable
                 if (!stillWanted()) null else routed.also { masterRead.add(tuned.channel.number) }
             },
+            youtubeRefusing = { refusing },
+            offline = { offline },
         ))
 
         /** Run everything that is queued, in the order the device would: work, then UI. */
@@ -166,6 +175,72 @@ class TuneControllerTest {
         assertEquals(listOf(7), f.unavailable)
         assertNull("a channel that never painted must not claim to be on air", f.tune.onAir)
         assertTrue(f.remembered.isEmpty())
+    }
+
+    @Test
+    fun `a YouTube refusal condemns nothing and asks YouTube nothing more`() {
+        // December 2026: every tune during the refusal marked three good clips dead, and they
+        // stayed dead - skipped, or a card - after YouTube relented, until the app restarted.
+        val f = Fixture()
+        f.resolver.answer = { null }
+        f.refusing = true
+        val ids = arrayOf("aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc", "ddddddddddd")
+        f.tune.surfTo(channel(4, *ids))
+        f.settle()
+        assertEquals(listOf(4), f.unavailable)
+        assertEquals("the scheduled clip only: the next would be refused too", 1, f.resolver.asked.size)
+        assertTrue("a refusal is about the asker, not the clip", ids.none { f.ledger.isDead(it) })
+        assertEquals("the card is told why", listOf(true), f.refusedCards)
+    }
+
+    @Test
+    fun `during a refusal a clip the set still holds a url for plays`() {
+        val f = Fixture()
+        f.ledger.rememberPlayed("ccccccccccc", ClipResolver.Resolved(
+            Progressive("https://v/held", "https://a/held"), expiresAtSeconds = 900_000, "hd"))
+        f.resolver.answer = { null }
+        f.refusing = true
+        f.tune.surfTo(channel(4, "aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"))
+        f.settle()
+        assertTrue(f.unavailable.isEmpty())
+        assertEquals("https://v/held", (f.painted.single().second as Progressive).videoUrl)
+        f.prefetch.turn()
+        assertEquals("and the neighbours are left alone", 1, f.resolver.asked.size)
+    }
+
+    @Test
+    fun `a dropped connection condemns nothing`() {
+        val f = Fixture()
+        f.resolver.answer = { null }
+        f.offline = true
+        val ids = arrayOf("aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc")
+        f.tune.surfTo(channel(4, *ids))
+        f.settle()
+        assertEquals(listOf(false), f.refusedCards)
+        assertEquals(1, f.resolver.asked.size)
+        assertTrue(ids.none { f.ledger.isDead(it) })
+    }
+
+    @Test
+    fun `an ordinary failure after a refusal is not reported as one`() {
+        val f = Fixture()
+        f.resolver.answer = { null }
+        f.refusing = true
+        f.tune.surfTo(channel(4, "aaaaaaaaaaa"))
+        f.settle()
+        f.refusing = false
+        f.tune.surfTo(channel(5, "bbbbbbbbbbb"))
+        f.settle()
+        assertEquals(listOf(true, false), f.refusedCards)
+    }
+
+    @Test
+    fun `clips that fail for their own reasons are still condemned`() {
+        val f = Fixture()
+        f.resolver.answer = { null }
+        f.tune.surfTo(channel(4, "aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc", "ddddddddddd"))
+        f.settle()
+        assertTrue(f.ledger.isDead("bbbbbbbbbbb"))
     }
 
     @Test

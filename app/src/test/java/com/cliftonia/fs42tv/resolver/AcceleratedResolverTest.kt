@@ -133,6 +133,29 @@ class AcceleratedResolverTest {
     }
 
     @Test
+    fun `a clip the server has nothing for does not retire the server`() {
+        // overHttp turns a 404 into a blank body. One removed clip used to switch the
+        // accelerator off for the whole dial until the next probe.
+        val device = FakeDevice(resolved)
+        val (s, _) = server(healthy, resolve = "")
+        val got = AcceleratedResolver(listOf(s), device).resolveDetailed("abc12345678", 100, listOf("hd"))
+        assertEquals("https://v/from-device", (got?.playable)?.videoUrl)
+        assertTrue("the server answered; it is still worth asking", s.isAvailable())
+    }
+
+    @Test
+    fun `a server whose extractor is broken is still there for the relay and the ad mirror`() {
+        // December 2026: YouTube refused the server's extractor, health said ok:false, and 162
+        // relayed LIVE TV channels were reported as having no home server.
+        val device = FakeDevice(resolved)
+        val (s, asked) = server(health = """{"ok":false,"blocked":true}""", resolve = tiers)
+        val resolver = AcceleratedResolver(listOf(s), device)
+        assertEquals("http://server", resolver.availableServer())
+        resolver.resolveDetailed("abc12345678", 100, listOf("hd"))
+        assertTrue("but it is not asked to resolve", asked.none { it.contains("/resolve") })
+    }
+
+    @Test
     fun `no usable server nudges a background probe`() {
         val (s, _) = server(health = null, resolve = null)
         val scheduled = mutableListOf<() -> Unit>()

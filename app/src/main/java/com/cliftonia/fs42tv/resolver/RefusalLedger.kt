@@ -21,7 +21,8 @@ class RefusalLedger(
 
     private val refusedTiers =
         java.util.Collections.synchronizedMap(mutableMapOf<String, Long>())
-    private val deadIds = java.util.Collections.synchronizedSet(mutableSetOf<String>())
+    /** Condemned clips, and when - they expire like [refusedTiers], see [isDead]. */
+    private val deadIds = java.util.Collections.synchronizedMap(mutableMapOf<String, Long>())
 
     /**
      * The clip and tier most recently handed to the video player, so [condemn] can refuse the
@@ -68,7 +69,7 @@ class RefusalLedger(
         if (tier != null) {
             refusedTiers[StreamResolver.refusedKey(id, tier)] = nowElapsedSeconds()
         } else {
-            deadIds.add(id)
+            deadIds[id] = nowElapsedSeconds()
         }
         cache.forget(id)
         return tier
@@ -82,12 +83,23 @@ class RefusalLedger(
     fun allRungsRefused(id: String, ladder: List<String>): Boolean =
         StreamResolver.allRefused(id, ladder, refusedSnapshot())
 
-    /** Whether [id] has been condemned outright, so a tune should not even try it. */
-    fun isDead(id: String): Boolean = id in deadIds
+    /**
+     * Whether [id] has been condemned outright, so a tune should not even try it.
+     *
+     * For [REFUSAL_TTL_SECONDS], not for the life of the process: a failed resolve is also what
+     * a dropped hotspot looks like, and these entries used to outlive it until the app was
+     * restarted - good clips skipped, or a card, long after the network came back.
+     */
+    fun isDead(id: String): Boolean {
+        val since = deadIds[id] ?: return false
+        if (nowElapsedSeconds() - since < REFUSAL_TTL_SECONDS) return true
+        deadIds.remove(id)
+        return false
+    }
 
     /** Condemn [id] after a resolve failed, so the next tune does not pay for it again. */
     fun markDead(id: String) {
-        deadIds.add(id)
+        deadIds[id] = nowElapsedSeconds()
     }
 
     /** A cached resolve for something OTHER than the main picture - prefetch, guide music. */

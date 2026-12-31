@@ -14,14 +14,14 @@ import org.junit.Test
  */
 class AcceleratorProbeTest {
 
-    private class Fixture(var reachable: Boolean = false) {
+    private class Fixture(var reachable: Boolean = false, var body: String = """{"ok":true}""") {
         var now = 0L
         var probes = 0
         private val pending = mutableListOf<Pair<Long, () -> Unit>>()
 
         val server = ServerResolver("http://server", { url, _ ->
             if (url.contains("/health")) probes++
-            if (reachable) """{"ok":true}""" else error("unreachable")
+            if (reachable) body else error("unreachable")
         }, nowMillis = { now })
 
         val probe = AcceleratorProbe(
@@ -51,6 +51,19 @@ class AcceleratorProbeTest {
         f.advance(0)
         assertEquals(1, f.probes)
         assertTrue(f.server.isAvailable())
+    }
+
+    @Test
+    fun `a server that answers but cannot extract never goes stale`() {
+        // Refused by YouTube, still carrying the relay and the ad mirror: backing off from it
+        // let the reading lapse, and a working relay was reported missing between looks.
+        val f = Fixture(reachable = true, body = """{"ok":false,"blocked":true}""")
+        f.probe.start()
+        repeat(20) {
+            f.advance(30_000)
+            assertTrue("reachable at ${f.now}", f.server.isReachable())
+            assertFalse(f.server.isAvailable())
+        }
     }
 
     @Test

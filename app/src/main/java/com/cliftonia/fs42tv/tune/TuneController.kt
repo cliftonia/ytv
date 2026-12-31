@@ -11,7 +11,6 @@ import com.cliftonia.fs42tv.resolver.RefusalLedger
 import com.cliftonia.fs42tv.resolver.Unplayable
 import com.cliftonia.fs42tv.schedule.Timetable
 import com.cliftonia.fs42tv.sync.Channel
-import com.cliftonia.fs42tv.sync.UrlCache
 import java.util.concurrent.Executor
 import java.util.concurrent.atomic.AtomicInteger
 
@@ -45,13 +44,6 @@ class TuneController(private val deps: Deps) {
         val prefetchExecutor: Executor,
         val resolver: ClipResolver,
         val ledger: RefusalLedger,
-        /**
-         * Signed urls published alongside the lineup - always null now, and deliberately still
-         * threaded through. The server used to publish a `urls.json` covering about half the
-         * dial; nothing publishes it any more, but this is the seam a future pre-resolved cache
-         * would fill, and the tier machinery reads null as simply "nothing cached".
-         */
-        val urls: UrlCache?,
         /** Live, not captured: the quality ceiling can change in settings mid-session. */
         val ladder: () -> List<String>,
         val navigator: () -> DialNavigator?,
@@ -75,6 +67,13 @@ class TuneController(private val deps: Deps) {
          * its blocking steps; null back means it found the tune superseded and stopped.
          */
         val livePlayable: (Tuned, stillWanted: () -> Boolean) -> Playable? = { it, _ -> it.playable },
+        /**
+         * Whether the resolve that just failed was YouTube refusing this television as a bot,
+         * rather than anything wrong with the clip - see [ClipFinder.resolveNextPlayable].
+         */
+        val youtubeRefusing: () -> Boolean = { PlaybackDiagnostics.refusedOnThisThread },
+        /** Whether that resolve failed for want of a network - again nothing wrong with the clip. */
+        val offline: () -> Boolean = { PlaybackDiagnostics.offlineOnThisThread },
     )
 
     /**
@@ -92,8 +91,11 @@ class TuneController(private val deps: Deps) {
          * anything downstream - the caption fetch - that must discard itself if superseded.
          */
         val paint: (Tuned, Playable, Long, Boolean, Int) -> Unit,
-        /** A definitive failure: nothing on this channel can play right now, and the card says so. */
-        val channelUnavailable: (Channel) -> Unit,
+        /**
+         * A definitive failure: nothing on this channel can play right now, and the card says
+         * so. The flag is whether YouTube refusing this television is why.
+         */
+        val channelUnavailable: (Channel, Boolean) -> Unit,
         /**
          * The half-hour schedule has an "up next" card on this channel, not a clip: put it up in
          * place of a picture. [Tuned.card] says until when, and what it announces.
@@ -139,7 +141,6 @@ class TuneController(private val deps: Deps) {
         executor = deps.prefetchExecutor,
         resolver = deps.resolver,
         ledger = deps.ledger,
-        urls = deps.urls,
         ladder = deps.ladder,
         nowSeconds = deps.nowSeconds,
         halted = deps.halted,
@@ -244,9 +245,7 @@ class TuneController(private val deps: Deps) {
      */
     fun resolveForAudio(channel: Channel): Tuned? {
         val now = deps.nowSeconds()
-        val tuned = Tuner.tune(channel, deps.urls, now, deps.ladder(), deps.ledger.refusedSnapshot(),
-            deps.timetable)
-            ?: return null
+        val tuned = Tuner.tune(channel, now, deps.timetable) ?: return null
         val playable = tuned.playable as? NeedsResolving ?: return tuned
         val resolved = deps.ledger.recall(playable.videoId, now)
             ?: deps.resolver.resolveDetailed(
@@ -272,8 +271,7 @@ class TuneController(private val deps: Deps) {
 
         val now = deps.nowSeconds()
         lastTuneRequestedAt = requestedAtMillis
-        var tuned = Tuner.tune(channel, deps.urls, now, deps.ladder(), deps.ledger.refusedSnapshot(),
-            deps.timetable)
+        var tuned = Tuner.tune(channel, now, deps.timetable)
 
         // If the timetable hands back the clip that just finished, take what follows it instead
         // - see Tuner.following. Read and cleared unconditionally, honoured only when the
@@ -283,13 +281,12 @@ class TuneController(private val deps: Deps) {
         if (ended != null && tuned != null && tuned.card == null &&
             tuned.streamIndex == ended.index && tuned.endsAt == ended.endsAt) {
             Log.i("fs42", "timetable still on the finished clip ${ended.index}; taking what follows")
-            tuned = Tuner.following(tuned, deps.urls, deps.ladder(), deps.ledger.refusedSnapshot(),
-                deps.timetable)
+            tuned = Tuner.following(tuned, deps.timetable)
         }
 
         if (tuned == null) {
             Log.w("fs42", "channel ${channel.number} ${channel.name}: nothing on air")
-            postChannelUnavailable(channel, requestGeneration)
+            postChannelUnavailable(channel, requestGeneration, youtubeRefused = false)
             return
         }
 
@@ -311,19 +308,14 @@ class TuneController(private val deps: Deps) {
             tuned = tuned.copy(playable = live)
         }
         var playable: Playable = tuned.playable
-
-        // A cached URL that the CDN already refused is worse than no cached URL at all: it will
-        // be refused again. Treat it as a miss so the server is asked for a fresh one.
-        val tunedId = tuned.stream.id
-        if (tunedId != null && deps.ledger.isDead(tunedId) && playable is Progressive) {
-            playable = NeedsResolving(tunedId)
-        }
+        var youtubeRefused = false
 
         if (playable is NeedsResolving) {
             // Resolved, or - when the clip is dead - a substitute further on. See [ClipFinder].
             val found = finder.resolveOrSubstitute(channel, tuned, playable, now, avoid = ended?.index)
             tuned = found.first
             playable = found.second
+            youtubeRefused = finder.youtubeRefused
         }
 
         Log.i(
@@ -351,7 +343,7 @@ class TuneController(private val deps: Deps) {
         // frame ever clears it, so without the card this is a permanently black, muted channel
         // indistinguishable from a dead remote. The card draws above the blank; this is a
         // definitive failure, not a grace-period case.
-        if (!playedSuccessfully) postChannelUnavailable(channel, requestGeneration)
+        if (!playedSuccessfully) postChannelUnavailable(channel, requestGeneration, youtubeRefused)
 
         // NeedsResolving here means the resolve above also failed: play nothing and leave
         // whatever was already on screen rather than blanking it. The halted check guards
@@ -383,7 +375,9 @@ class TuneController(private val deps: Deps) {
                     // With the picture up, get the neighbours ready. Surfing is overwhelmingly
                     // up and down one at a time, and the next press is usually a second or two
                     // away - exactly long enough to have resolved where it is going.
-                    prefetchNeighbours(channel, requestGeneration)
+                    // Not while YouTube is refusing the set: what is playing came from a url it
+                    // already held, and asking about the neighbours only adds to the refusals.
+                    if (!youtubeRefused) prefetchNeighbours(channel, requestGeneration)
                 }
                 deps.screen.paint(
                     finalTuned, finalPlayable, requestedAtMillis, playedSuccessfully,
@@ -401,11 +395,11 @@ class TuneController(private val deps: Deps) {
      * move the dial before the runnable executes - after which a stale card names a channel the
      * viewer already left, painted over the new tune.
      */
-    private fun postChannelUnavailable(channel: Channel, requestGeneration: Int) {
+    private fun postChannelUnavailable(channel: Channel, requestGeneration: Int, youtubeRefused: Boolean) {
         if (deps.halted()) return
         deps.runOnUi {
             if (!deps.halted() && requestGeneration == generation.get()) {
-                deps.screen.channelUnavailable(channel)
+                deps.screen.channelUnavailable(channel, youtubeRefused)
             }
         }
     }

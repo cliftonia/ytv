@@ -274,8 +274,14 @@ class TestCommittedLineup(unittest.TestCase):
                 self.assertTrue(c.get("guide_id"), c["name"])
 
     def test_blocks_start_on_hundreds(self):
+        # Asked of the numbering, not of live.json: the dead-link pass leaves a gap on purpose, so
+        # when the first channel of a block dies the published block starts one later. Checking
+        # the published file here once stopped thirteen nightly refreshes over one dead channel.
+        with open(publish_live.DRAFT) as f:
+            draft = json.load(f)
+        numbered, _ = publish_live.build(draft, *publish_live.load_picks(publish_live.PICKS))
         firsts = {}
-        for c in self.channels:
+        for c in numbered:
             firsts.setdefault(c["block"], c["number"])
         self.assertTrue(all(n % 100 == 0 for n in firsts.values()), firsts)
 

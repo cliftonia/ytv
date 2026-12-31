@@ -52,7 +52,9 @@ jobs:
           if [ "$tagged" != "$REF" ] && [ -n "$tagged" ]; then
             echo "code=$tagged" >> "$GITHUB_OUTPUT"
           else
-            echo "code=$(date -u '+%y%j%H%M')" >> "$GITHUB_OUTPUT"
+            # Brisbane time, as tools/deploy.sh and a hand-pushed tag stamp it. In UTC a manual
+            # run within ten hours of a tagged one got a LOWER number, and no television took it.
+            echo "code=$(TZ=Australia/Brisbane date '+%y%j%H%M')" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Test

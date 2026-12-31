@@ -22,6 +22,16 @@ internal class ClipFinder(private val deps: TuneController.Deps) {
     @Volatile var lastResolveWasCached: Boolean = false
         private set
 
+    /**
+     * Whether the last [resolveOrSubstitute] met YouTube refusing this television. Its caller
+     * reads it on the same executor, to word the card and pace the retries.
+     */
+    var youtubeRefused: Boolean = false
+        private set
+
+    /** The same search found no network. Nothing is condemned for that, and nothing more asked. */
+    private var offline = false
+
     /** The scheduled clip's url - from the cache when it holds one, extracted otherwise. */
     fun resolveToPlay(videoId: String, now: Long): Progressive? {
         val resolveStarted = deps.elapsedMillis()
@@ -65,6 +75,9 @@ internal class ClipFinder(private val deps: TuneController.Deps) {
                 Log.i("fs42", "skipped to clip $idx (cached)")
                 return idx to it
             }
+            // Refused already: the next clip would be refused too, so nothing more is asked of
+            // YouTube - but a clip this television still holds a url for plays regardless.
+            if (youtubeRefused || offline) continue
             val resolved = deps.resolver.resolveDetailed(
                 id, now, deps.ladder(), deps.ledger.refusedSnapshot())
             if (resolved != null) {
@@ -72,10 +85,27 @@ internal class ClipFinder(private val deps: TuneController.Deps) {
                 Log.i("fs42", "skipped to clip $idx after $step dead clip(s)")
                 return idx to resolved.playable
             }
+            // YouTube refusing this television is not a dead clip: nothing is condemned. In
+            // December 2026 a refusal marked three good clips dead on every tune, and they
+            // stayed dead after it lifted.
+            if (deps.youtubeRefusing()) {
+                youtubeRefused = true
+                continue
+            }
+            // Nor is a dropped hotspot: three good clips marked dead for six hours kept the
+            // card up long after the connection came back.
+            if (deps.offline()) {
+                offline = true
+                continue
+            }
             // Remember it so the next tune of this channel does not pay for it again.
             deps.ledger.markDead(id)
         }
-        Log.w("fs42", "channel ${channel.number}: $SKIP_DEAD_CLIPS consecutive clips unplayable")
+        Log.w(
+            "fs42",
+            if (youtubeRefused) "channel ${channel.number}: YouTube is refusing this television"
+            else "channel ${channel.number}: $SKIP_DEAD_CLIPS consecutive clips unplayable",
+        )
         return null
     }
 
@@ -101,11 +131,18 @@ internal class ClipFinder(private val deps: TuneController.Deps) {
         // Every rung refused means every resolver answers null - so do not ask. A full
         // extraction just to learn that cost 2.4s of black on every retune of a condemned
         // clip before the skip below ran anyway.
+        youtubeRefused = false
+        offline = false
         val resolved = if (deps.ledger.allRungsRefused(videoId, deps.ladder())) {
             Log.i("fs42", "every rung of $videoId is refused; skipping it unresolved")
             null
         } else {
-            resolveToPlay(videoId, now)
+            resolveToPlay(videoId, now).also {
+                if (it == null) {
+                    youtubeRefused = deps.youtubeRefusing()
+                    offline = deps.offline()
+                }
+            }
         }
         if (resolved != null) {
             playable = resolved

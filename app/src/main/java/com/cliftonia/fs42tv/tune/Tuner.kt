@@ -1,16 +1,13 @@
 package com.cliftonia.fs42tv.tune
 
-import com.cliftonia.fs42tv.resolver.ClipResolver
 import com.cliftonia.fs42tv.resolver.Hls
 import com.cliftonia.fs42tv.resolver.NeedsResolving
 import com.cliftonia.fs42tv.resolver.Playable
 import com.cliftonia.fs42tv.resolver.Progressive
-import com.cliftonia.fs42tv.resolver.StreamResolver
 import com.cliftonia.fs42tv.resolver.Unplayable
 import com.cliftonia.fs42tv.schedule.Timetable
 import com.cliftonia.fs42tv.sync.Channel
 import com.cliftonia.fs42tv.sync.Stream
-import com.cliftonia.fs42tv.sync.UrlCache
 
 /** Everything needed to start a channel: which clip, how far in, and what to hand the player. */
 data class Tuned(
@@ -43,15 +40,7 @@ object Tuner {
 
     fun tune(
         channel: Channel,
-        cache: UrlCache?,
         nowSeconds: Long,
-        ladder: List<String> = ClipResolver.DEFAULT_LADDER,
-        /**
-         * Tiers the CDN has already refused this session, as `<id>/<tier>` - see
-         * [StreamResolver.refusedKey]. Passed through so a 403 on hd falls to the sd already
-         * published beside it, instead of a `/resolve` round trip that runs yt-dlp for seconds.
-         */
-        refused: Set<String> = emptySet(),
         /** The Settings rows that change what is on - see [Timetable]. Plain for callers without. */
         timetable: Timetable = Timetable.PLAIN,
     ): Tuned? {
@@ -73,9 +62,7 @@ object Tuner {
 
         // For a card, what it announces - resolvable ahead of time, which is how the programme
         // after a card starts as fast as a cache hit.
-        val playable = playableFor(channel, stream) { _ ->
-            StreamResolver.resolve(stream, cache, ladder, nowSeconds, refused)
-        }
+        val playable = playableFor(channel, stream)
         return Tuned(
             channel, index, stream, playable,
             offsetSeconds = clip?.offsetSeconds ?: 0.0,
@@ -95,15 +82,9 @@ object Tuner {
      * rotation it is the next clip in the list, from zero, as it always was; a channel of one
      * clip has nothing else, and replays it.
      */
-    fun following(
-        ended: Tuned,
-        cache: UrlCache?,
-        ladder: List<String> = ClipResolver.DEFAULT_LADDER,
-        refused: Set<String> = emptySet(),
-        timetable: Timetable = Timetable.PLAIN,
-    ): Tuned? {
+    fun following(ended: Tuned, timetable: Timetable = Timetable.PLAIN): Tuned? {
         val channel = ended.channel
-        ended.endsAt?.let { return tune(channel, cache, it, ladder, refused, timetable) }
+        ended.endsAt?.let { return tune(channel, it, timetable) }
         if (channel.streams.size < 2) return ended
         return tuneToIndex(channel, (ended.streamIndex + 1) % channel.streams.size, timetable)
     }
@@ -119,36 +100,29 @@ object Tuner {
      */
     fun tuneToIndex(channel: Channel, index: Int, timetable: Timetable = Timetable.PLAIN): Tuned? {
         val stream = channel.streams.getOrNull(index) ?: return null
-        return Tuned(channel, index, stream, playableFor(channel, stream, ::NeedsResolving),
+        return Tuned(channel, index, stream, playableFor(channel, stream),
             timetable.startOffset(stream))
     }
 
     /**
-     * What to hand the player for [stream], given the channel's kind; [clip] decides only the
-     * youtube case, which is the one place [tune] and [tuneToIndex] differ.
+     * What to hand the player for [stream], given the channel's kind. A youtube clip always
+     * needs resolving: nothing publishes signed urls any more, so the tune resolves every one.
      *
      * The server publishes an explicit discriminator; trust it rather than inferring from a null
-     * id, so a youtube clip with a missing id never reaches an HLS parser. StreamResolver has its
-     * own null-id fallback to Hls, meant for genuinely live streams; delegating to it for a
-     * non-live stream with a missing id would let that fallback override the discriminator
-     * above, so that malformed case is short-circuited here. It is reported as Unplayable rather
-     * than NeedsResolving: there is no id to send the server, and its resolve endpoint rejects
-     * anything that isn't an 11-character id, so asking it would be a network round trip that
-     * exists only to fail.
+     * id, so a youtube clip with a missing id never reaches an HLS parser. That malformed case
+     * is reported as Unplayable rather than NeedsResolving: there is no id to resolve, and the
+     * accelerator's endpoint rejects anything that isn't an 11-character id, so asking it would
+     * be a network round trip that exists only to fail.
      *
      * A file stream IS its url: a media file on the homelab's static server, already muxed, so
      * audioUrl stays null and there is nothing to resolve. It must sit ahead of the null-id
      * check, because file streams carry no id by design.
      */
-    private inline fun playableFor(
-        channel: Channel,
-        stream: Stream,
-        clip: (id: String) -> Playable,
-    ): Playable = when {
+    private fun playableFor(channel: Channel, stream: Stream): Playable = when {
         channel.kind == "live" -> Hls(stream.url)
         channel.kind == "file" -> Progressive(stream.url, audioUrl = null)
         stream.id == null ->
             Unplayable("${channel.name}: a ${channel.kind} stream has no video id to resolve")
-        else -> clip(stream.id)
+        else -> NeedsResolving(stream.id)
     }
 }

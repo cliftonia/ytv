@@ -37,6 +37,11 @@ class RecoveryWatch(
     /** Tears the engine down, builds a fresh one and re-tunes the channel the viewer is on. */
     private val rebuildAndRetune: (String) -> Unit = {},
     private val nowMillis: () -> Long = { 0L },
+    /**
+     * How long a channel stuck on the card waits between tries - [CARD_RETRY_MILLIS], or
+     * [REFUSED_RETRY_MILLIS] while YouTube is refusing the television. Asked each time it arms.
+     */
+    private val cardRetryMillis: () -> Long = { CARD_RETRY_MILLIS },
 ) {
 
     /** When the engine was last rebuilt by the watchdog; see [REBUILD_SPACING_MILLIS]. */
@@ -46,6 +51,10 @@ class RecoveryWatch(
     private var cancelWatchdog: (() -> Unit)? = null
     private var cancelRetry: (() -> Unit)? = null
     private var watchdogRetuned = false
+
+    /** The card is up and [armCardRetry] owns every further try, until a picture or a new channel. */
+    private var cardRetrying = false
+    private var lastCardRetryMillis = 0L
 
     /** Errors since the last picture or channel change; decides how soon the next retry runs. */
     private var errorsInStreak = 0
@@ -77,7 +86,9 @@ class RecoveryWatch(
         // Never under an overlay: the guide superseded the dial on purpose, and a retune there
         // changes the channel under the open list. Closing it re-tunes an unfinished tune anyway
         // - see ScreenDirector.recoverIfAbandoned.
-        if (deferred()) return
+        // Nor behind the card: its own retry is already coming, and a second one a second later
+        // cut off a load that the first had just started.
+        if (deferred() || cardRetrying) return
         val reason = "playback error $code"
         val delay = retryDelayMillis(errorsInStreak)
         if (delay == 0L) {
@@ -101,6 +112,7 @@ class RecoveryWatch(
         cancelRetry?.invoke()
         cancelRetry = null
         watchdogRetuned = false
+        cardRetrying = false
         errorsInStreak = 0
     }
 
@@ -136,10 +148,40 @@ class RecoveryWatch(
                     armWatchdog()
                 }
                 // The card is the honest answer now. It stays until a picture arrives or the
-                // viewer changes channel, like every other card.
-                !cardUp() -> showCard(NO_PICTURE)
-                else -> Unit
+                // viewer changes channel, like every other card - and the channel keeps being
+                // tried behind it.
+                else -> {
+                    if (!cardUp()) showCard(NO_PICTURE)
+                    armCardRetry()
+                }
             }
+        }
+    }
+
+    /**
+     * Behind a card, try the channel again every [cardRetryMillis] for as long as it is up.
+     *
+     * The watchdog used to stop for good once the card was showing. On a television that is
+     * never switched off, a hotspot that dropped for a minute or a YouTube refusal that lifted
+     * overnight left the card up until someone pressed a button. A retune does not touch the
+     * card: it stays until a first frame clears it.
+     */
+    private fun armCardRetry() {
+        if (!cardRetrying) lastCardRetryMillis = nowMillis()
+        cardRetrying = true
+        cancelRetry?.invoke()
+        cancelRetry = null
+        // A look every minute, and a try whenever the card's own wait has passed. The wait is
+        // asked at each look, not fixed when the timer is set: a refusal that turned into an
+        // ordinary failure used to sit out the rest of its quarter of an hour.
+        cancelWatchdog = schedule(CARD_RETRY_MILLIS) {
+            cancelWatchdog = null
+            if (halted() || !stillTuning()) return@schedule
+            if (!deferred() && nowMillis() - lastCardRetryMillis >= cardRetryMillis()) {
+                lastCardRetryMillis = nowMillis()
+                retune("still no picture; trying again")
+            }
+            armCardRetry()
         }
     }
 
@@ -205,6 +247,20 @@ class RecoveryWatch(
          * the watchdog waits.
          */
         const val SLOW_WATCHDOG_MILLIS = 25_000L
+
+        /**
+         * How often a channel stuck on the card is tried again. Slow on purpose: each try is a
+         * resolve against YouTube or a dead feed, and this runs for as long as the set is on.
+         */
+        const val CARD_RETRY_MILLIS = 60_000L
+
+        /**
+         * The same, while YouTube is refusing this television as a bot. Every try is two more
+         * anonymous lookups from an address YouTube has already flagged, and asking again and
+         * again is what keeps a flag standing - the home server learned that in October 2026. A
+         * set left on a refused channel overnight asks about two hundred times, not three thousand.
+         */
+        const val REFUSED_RETRY_MILLIS = 900_000L
 
         const val NO_PICTURE = "NO PICTURE"
     }

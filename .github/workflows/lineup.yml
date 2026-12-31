@@ -173,4 +173,10 @@ jobs:
           git_ commit -m "chore: refresh the dial
 
           - Update \`channels.json\`, \`pluto.json\`, \`live.json\` and the confs behind it"
-          git_ push
+          # The home server pushes guide files every three hours and this job runs for ten
+          # minutes, so main has often moved. Those pushes never touch these files; without the
+          # rebase the push is rejected and the night's refresh is thrown away.
+          # --autostash because this job leaves other tracked files touched (caches it does
+          # not publish), and a rebase refuses to start over unstaged changes.
+          git_ pull --rebase --autostash -q origin "${GITHUB_REF_NAME}"
+          git_ push origin "HEAD:${GITHUB_REF_NAME}"

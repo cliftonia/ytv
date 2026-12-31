@@ -59,6 +59,10 @@ class AcceleratedResolver(
         ladder: List<String>,
         refused: Set<String>,
     ): ClipResolver.Resolved? {
+        // Cleared BEFORE anything is asked, so what the caller reads afterwards is this call's
+        // outcome and never an older one's: a device failure arrives with its exception through
+        // DeviceResolver's callback, wired in [forDial], and anything else leaves it clear.
+        PlaybackDiagnostics.recordExtraction(null)
         // Both halves skip refused rungs, so with every rung refused both must return null -
         // after a server round trip or seconds of extraction. Known before asking either.
         if (StreamResolver.allRefused(videoId, ladder, refused)) {
@@ -92,10 +96,12 @@ class AcceleratedResolver(
     }
 
     /**
-     * The first server whose last health reading was good, or null - never a network call. The
-     * break commercials ask it where the home server's copy of a reel is (ads/AdMirror).
+     * The first server that answered its last health check, or null - never a network call. The
+     * break commercials ask it where the home server's copy of a reel is (ads/AdMirror), and the
+     * US relay where to relay through. Reachable, not usable: neither needs the server's YouTube
+     * extractor, so a YouTube block must not take them down with it.
      */
-    fun availableServer(): String? = servers.firstOrNull { it.isAvailable() }?.baseUrl
+    fun availableServer(): String? = servers.firstOrNull { it.isReachable() }?.baseUrl
 
     /** Stops the background probing; the activity calls it on destroy. */
     fun close() {
@@ -129,7 +135,13 @@ class AcceleratedResolver(
         fun forDial(): AcceleratedResolver {
             val servers = RESOLVE_SERVERS.map(ServerResolver::overHttp)
             val probe = AcceleratorProbe.onOwnThread(servers).also { it.start() }
-            return AcceleratedResolver(servers = servers, device = DeviceResolver(), probe = probe)
+            val device = DeviceResolver(onExtractionFailure = { _, error ->
+                PlaybackDiagnostics.recordExtraction(
+                    ResolveFailure.classify(error),
+                    offline = generateSequence(error) { it.cause }.take(8).any { it is java.io.IOException },
+                )
+            })
+            return AcceleratedResolver(servers = servers, device = device, probe = probe)
         }
     }
 }

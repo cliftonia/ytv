@@ -1,0 +1,7 @@
+[Unit]
+Description=Update yt-dlp for the YTV resolve accelerator
+
+[Service]
+Type=oneshot
+ExecStart=/home/hermanb/.ytv-resolve-venv/bin/pip install --quiet --upgrade yt-dlp
+ExecStartPost=/usr/bin/systemctl --user restart ytv-resolve.service

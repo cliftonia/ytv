@@ -1,0 +1,19 @@
+[Unit]
+Description=YTV resolve accelerator (LAN and tailnet)
+After=network-online.target
+
+[Service]
+Type=simple
+# Listens on every interface; ufw is what keeps it private (4243/tcp from the house LAN, and the
+# tailnet). There is no auth on this service because there is nothing to authenticate against.
+Environment=PATH=/home/hermanb/.ytv-resolve-venv/bin:/usr/bin:/bin
+# Run with one argument, the message, when YouTube starts or stops refusing this machine. The
+# Telegram credentials are root's, hence sudo; -n so a missing rule fails instead of hanging.
+Environment="YTV_ALERT_COMMAND=sudo -n /usr/local/bin/ha-alert.py --telegram-only"
+ExecStart=/home/hermanb/.ytv-resolve-venv/bin/python -m uvicorn ytv_resolve:app --host 0.0.0.0 --port 4243 --log-level warning
+WorkingDirectory=%h
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

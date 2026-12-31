@@ -185,6 +185,12 @@ class TestChannelFrom(unittest.TestCase):
         self.assertNotIn("skip", stream)
         self.assertEqual(300, stream["duration"])
 
+    def test_skips_carried_from_a_longer_cut_are_clamped_to_the_clip(self):
+        # 10-12 Dec 2026: "191.8 not less than or equal to 183" stopped the nightly three times.
+        self.assertEqual([[10.0, 20.0], [170.0, 183.0]],
+                         build_lineup.published_skip([[10.0, 20.0], [170.0, 191.8]], 183))
+        self.assertIsNone(build_lineup.published_skip([[185.0, 191.8]], 183))
+
     def test_a_live_or_file_stream_never_carries_skips(self):
         # SponsorBlock timings belong to a YouTube video; on anything else they are nonsense.
         path = self.write("file_x.json", {

@@ -75,10 +75,14 @@ class AcceleratorProbe(
         }
         // Every address, not just until one answers: the tune path walks them in order, and a
         // LAN address that dies later must find the tailnet one's reading already fresh.
-        val anyHealthy = servers.map { it.probe() }.any { it }
+        servers.forEach { it.probe() }
+        // Answering, not usable: a server that is up but refused by YouTube still carries the
+        // relay and the ad mirror, and backing off from it let its reading go stale between
+        // looks - so a working relay was reported missing for part of every two minutes.
+        val anyAnswering = servers.any { it.isReachable() }
         val delay = synchronized(lock) {
             if (token != chain) return
-            if (anyHealthy) {
+            if (anyAnswering) {
                 backoffMillis = FIRST_BACKOFF_MILLIS
                 HEALTHY_EVERY_MILLIS
             } else {

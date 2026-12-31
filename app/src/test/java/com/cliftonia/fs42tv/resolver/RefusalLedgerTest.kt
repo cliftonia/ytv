@@ -71,6 +71,18 @@ class RefusalLedgerTest {
     }
 
     @Test
+    fun `a condemned clip is tried again after the same six hours`() {
+        // A failed resolve is also what a dropped hotspot looks like. These used to last for the
+        // life of the process, so good clips stayed skipped until the app was restarted.
+        val ledger = ledger()
+        ledger.markDead("abcdefghijk")
+        clock += 21_599
+        assertTrue(ledger.isDead("abcdefghijk"))
+        clock += 2
+        assertFalse(ledger.isDead("abcdefghijk"))
+    }
+
+    @Test
     fun `a refusal one second inside the ttl still stands`() {
         // The boundary pair: the test above fails if the TTL is deleted, this one fails if it
         // is applied too eagerly.

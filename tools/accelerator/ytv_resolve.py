@@ -16,7 +16,9 @@ of on-device prefetching can help because the app cannot know where you are abou
   GET /health          instant, so the app can decide in milliseconds whether to bother
   GET /resolve?v=<id>  the tiers for one clip, warm if it was pre-resolved
 
-Tailnet only. The televisions reach it over Tailscale and nothing else can.
+Not public. It listens on every interface and the host firewall decides who reaches it: the
+house LAN at home, the tailnet from the car. There is no auth because there is nothing to
+authenticate against. The units that run it are in systemd/ beside this file.
 """
 import io
 import tempfile
@@ -24,11 +26,11 @@ import glob
 import json
 import os
 import re
+import shlex
 import subprocess
 import threading
 import time
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.responses import JSONResponse
@@ -43,13 +45,27 @@ ID_PATTERN = r"^[A-Za-z0-9_-]{11}$"
 # something that dies while it is being played.
 SAFETY_MARGIN_SECONDS = 300
 
+# One background lookup per this many seconds. Measured 2026-11-01: 107 clips
+# in 90 seconds put the home address back on Google's /sorry page, and YouTube Music stops playing
+# while it stands. Music matters more than a warm dial, so the dial gets what this rate allows.
+# 31 Dec 2026: 30s around the clock (warm + survey) got the home address bot-flagged three times
+# in December, 3-4 clean days then 2-7 blocked, and the televisions share that address.
+MIN_GAP_SECONDS = 120
+
 # Heights, matching TierLadder on the device. Keep the two in step: a rung named there and not
 # published here is simply skipped, which is a silent loss of quality.
 TIERS = (("uhd", 1081, 2160), ("hd", 721, 1080), ("sd", 0, 720))
 
-# Four at a time. yt-dlp is network-bound so concurrency helps, and more than a handful is what
-# gets an address throttled - which would make this slower than the televisions doing it alone.
-WORKERS = 4
+# What YouTube says once it has stopped trusting this address. Retrying only prolongs it, and the
+# block lands on everything else in the house too: 214,276 failures from here put the home address
+# on Google's /sorry page in October and took Music Assistant's YouTube Music down with it.
+BLOCKED = ("not a bot", "HTTP Error 429")
+
+# A removed, private or age-gated clip stays that way, and asking again every sweep is how the
+# flood above began. Six hours, because a lineup can carry a clip that comes back.
+RETRY_FAILED_SECONDS = 6 * 3600
+GONE = ("Private video", "Video unavailable", "has been removed", "confirm your age", "not available")
+RETRY_OTHER_SECONDS = 600
 
 app = FastAPI(title="ytv-resolve")
 
@@ -57,6 +73,10 @@ _cache = {}          # video id -> {"tiers": {...}, "resolved_at": epoch}
 _cache_lock = threading.Lock()
 _dial = {"channels": [], "fetched_at": 0}
 _stats = {"hits": 0, "misses": 0, "resolved": 0, "failed": 0}
+_blocked = False     # set by any blocked reply, cleared only by the hourly canary
+_failed = {}         # video id -> epoch before which it is not worth asking again
+_announced = None    # what the owner was last told /health says; None until the first look
+_announce_lock = threading.Lock()
 
 # Whether extraction actually works right now, re-checked periodically.
 #
@@ -84,10 +104,12 @@ CANARY_ID = "aqz-KE-bpKQ"
 # still handle everything that stays silent.
 _languages = {}
 _languages_lock = threading.Lock()
+_languages_dirty = False   # learned something since the last save
+_languages_loaded = True   # False when the saved file exists but could not be read
 
-# On disk, because a full survey of nine thousand clips takes hours and this service restarts
-# whenever it is updated. Held only in memory, every restart threw the work away and the count
-# began again from nothing - which is why the sweep never accumulated enough to be useful.
+# On disk, because this service restarts whenever it is updated - weekly, by its own timer. Held
+# only in memory, every restart threw away what had been learned, and the nightly publish then
+# withdrew the foreign verdicts that rested on it.
 LANGUAGES_FILE = os.path.expanduser("~/.ytv-languages.json")
 
 # What counts as English. YouTube writes regional tags, so the prefix is what matters.
@@ -114,10 +136,21 @@ def _play_point(durations, now):
 
 
 def _load_languages():
+    """Restore what was learned. No file yet is a first start; an unreadable one is not.
+
+    After a failed read nothing is saved and /languages refuses to answer: saving would replace
+    the whole history with the handful learned since, and the nightly publish would then take
+    that near-empty answer as the truth and withdraw every foreign verdict.
+    """
+    global _languages_loaded
     try:
         with io.open(LANGUAGES_FILE, encoding="utf-8") as handle:
             loaded = json.load(handle)
-    except Exception:
+    except FileNotFoundError:
+        return
+    except Exception as exc:
+        _languages_loaded = False
+        print("[ALERT] could not read %s: %s" % (LANGUAGES_FILE, exc), flush=True)
         return
     with _languages_lock:
         _languages.update(loaded)
@@ -127,29 +160,50 @@ def _load_languages():
 def _save_languages():
     """Write the whole map out, atomically.
 
-    A temporary file and a rename, because this is written from a worker thread while the survey
-    keeps going: a reader arriving mid-write would otherwise find a truncated file and lose
-    everything, which is the failure this persistence exists to prevent.
+    A temporary file and a rename, because this is written from the warming thread while
+    requests keep arriving: a reader arriving mid-write would otherwise find a truncated file and
+    lose everything, which is the failure this persistence exists to prevent.
     """
+    global _languages_dirty
+    if not _languages_loaded:
+        return
     with _languages_lock:
         snapshot = dict(_languages)
+        _languages_dirty = False
     try:
         partial = LANGUAGES_FILE + ".part"
         with io.open(partial, "w", encoding="utf-8") as handle:
             json.dump(snapshot, handle)
         os.replace(partial, LANGUAGES_FILE)
     except Exception as exc:
+        with _languages_lock:
+            _languages_dirty = True  # still unsaved: the warming loop tries again
         print("[warn] could not save languages: %s" % exc, flush=True)
 
 
 def _remember_language(video_id, language):
-    if language:
-        with _languages_lock:
-            _languages[video_id] = language
+    """Record what a clip declares - including that it declares nothing, as an empty string.
+
+    About four clips in ten declare no language. A known language is never overwritten by a
+    later silence.
+    """
+    global _languages_dirty
+    with _languages_lock:
+        if (language or video_id not in _languages) and _languages.get(video_id) != (language or ""):
+            _languages[video_id] = language or ""
+            _languages_dirty = True
 
 
-def _resolve(video_id):
+def _resolve(video_id, canary=False):
     """Ask yt-dlp for every progressive rendition, and sort them into tiers."""
+    global _blocked
+    if not canary:
+        if _blocked:
+            return None, "blocked by YouTube, waiting for the canary"
+        # A television asking directly is held to this as well as the warming loop: one retrying
+        # a channel whose scheduled clip is private would otherwise launch yt-dlp on every try.
+        if _failed.get(video_id, 0) > time.time():
+            return None, "failed recently; not asking YouTube again yet"
     # --write-pages keeps YouTube's raw player reply beside the json, in a scratch directory that
     # is gone again before this returns. It is the only place YouTube's loudness figure appears -
     # yt-dlp reads the reply but does not carry the figure into its json - and the televisions
@@ -164,6 +218,14 @@ def _resolve(video_id):
             return None, "yt-dlp failed: %s" % exc
         loudness = _loudness(pages)
     if out.returncode != 0:
+        if any(sign in (out.stderr or "") for sign in BLOCKED):
+            _blocked = True
+            _announce()
+        else:
+            # The long wait only for a clip YouTube says is gone. Anything else - a 503, a
+            # timeout - may be over in a minute, and six hours of refusing a good clip is not.
+            gone = any(sign in (out.stderr or "") for sign in GONE)
+            _failed[video_id] = time.time() + (RETRY_FAILED_SECONDS if gone else RETRY_OTHER_SECONDS)
         return None, (out.stderr or "").strip()[:200]
     try:
         info = json.loads(out.stdout)
@@ -320,9 +382,62 @@ def _lookup(video_id, now):
     return entry
 
 
+def _notify(message):
+    """Tell the owner, through whatever command the unit names in YTV_ALERT_COMMAND.
+
+    Without one this is a no-op. The [ALERT] line below sat in the journal for most of December
+    while the dial was dark, because the journal is somewhere nobody looks from the sofa.
+    False when the command was there and failed, so the caller can try again later.
+    """
+    command = os.environ.get("YTV_ALERT_COMMAND")
+    if not command:
+        return True
+    try:
+        subprocess.run(shlex.split(command) + [message], timeout=30, check=True)
+        return True
+    except Exception as exc:
+        print("[warn] could not send the alert: %s" % exc, flush=True)
+        return False
+
+
+def _usable():
+    """Whether this is worth asking - what /health reports as `ok`."""
+    return _extractor["ok"] is not False and not _blocked
+
+
+def _changed(before, now_ok):
+    """What to tell the owner when that answer moves, or None when it has not.
+
+    A healthy first look after a restart is not news; a broken one is.
+    """
+    if now_ok == before or (before is None and now_ok):
+        return None
+    return ("YTV: YouTube is answering the resolver again." if now_ok
+            else "YTV: the resolver cannot get clips from YouTube; the YouTube dial is likely dark.")
+
+
+def _announce():
+    """Tell the owner, once, each time what /health reports changes.
+
+    Called wherever that can change - a refused request as well as the hourly check. Comparing
+    only the hourly checks missed a refusal that began and lifted between two of them.
+    """
+    global _announced
+    with _announce_lock:
+        now_ok = _usable()
+        message = _changed(_announced, now_ok)
+        # Remembered as told only once it was: an alert that failed to send is sent at the next
+        # look, rather than leaving a recovery message for an outage nobody heard about.
+        if not message or _notify(message) is not False:
+            _announced = now_ok
+
+
 def _check_extractor():
     """Prove extraction still works, on a clip that cannot itself be the problem."""
-    tiers, error = _resolve(CANARY_ID)
+    global _blocked
+    tiers, error = _resolve(CANARY_ID, canary=True)
+    if tiers:
+        _blocked = False
     try:
         version = subprocess.run(["yt-dlp", "--version"], capture_output=True,
                                  text=True, timeout=30).stdout.strip()
@@ -335,6 +450,7 @@ def _check_extractor():
         print("[ALERT] extraction is broken: %s (yt-dlp %s)" % (error, version), flush=True)
     else:
         print("[canary] extraction ok, yt-dlp %s" % version, flush=True)
+    _announce()
 
 
 def _refresh_dial():
@@ -370,42 +486,57 @@ def _wanted_now(now):
     return wanted
 
 
-def _warm_forever():
-    """Keep the dial resolved, sweeping continuously and cheaply.
+def _next_to_warm(now, start):
+    """The next on-air id with no fresh url, looking round the dial from position [start].
 
-    Only ids that are missing or near expiry are resolved, so the steady state is nearly free:
-    a clip stays on air for minutes and its url lasts hours, so most sweeps find nothing to do.
+    Returns the id and the position after it, or None when everything on air is warm. One at a
+    time and from where the last one left off: batches of twenty from the top of the dial took
+    forty minutes each at this rate, so most were stale when fetched and only the first fourteen
+    channels were ever reached.
     """
+    wanted = list(dict.fromkeys(_wanted_now(now)))
+    for step in range(len(wanted)):
+        at = (start + step) % len(wanted)
+        if not _lookup(wanted[at], now) and _failed.get(wanted[at], 0) <= now:
+            return wanted[at], at + 1
+    return None
+
+
+def _warm_forever():
+    """Keep the dial resolved: one lookup every MIN_GAP_SECONDS, round the dial."""
     _refresh_dial()
     _check_extractor()
     last_dial_fetch = time.time()
     last_canary = time.time()
-    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        while True:
-            try:
-                if time.time() - last_dial_fetch > 3600:
-                    _refresh_dial()
-                    last_dial_fetch = time.time()
-                if time.time() - last_canary > 3600:
-                    _check_extractor()
-                    last_canary = time.time()
-                now = int(time.time())
-                todo = [i for i in dict.fromkeys(_wanted_now(now)) if not _lookup(i, now)]
-                if todo:
-                    print("[warm] %d to resolve, %d cached" % (len(todo), len(_cache)), flush=True)
-                    for video_id, (tiers, error) in zip(todo, pool.map(_resolve, todo)):
-                        if tiers:
-                            _remember(video_id, tiers)
-                            _stats["resolved"] += 1
-                        else:
-                            _stats["failed"] += 1
-                            print("[warn] %s: %s" % (video_id, error), flush=True)
-                # Sweeping constantly would be a way to get throttled for no gain; a clip is on
-                # air for minutes.
+    cursor = 0
+    while True:
+        try:
+            if time.time() - last_dial_fetch > 3600:
+                _refresh_dial()
+                last_dial_fetch = time.time()
+            if time.time() - last_canary > 3600:
+                _check_extractor()
+                last_canary = time.time()
+            # Here rather than on a timer of its own: the service can be restarted at any moment,
+            # and a television's direct request learns languages too.
+            if _languages_dirty:
+                _save_languages()
+            pick = _next_to_warm(int(time.time()), cursor) if _usable() else None
+            if not pick:
                 time.sleep(30)
-            except Exception as exc:
-                print("[warn] sweep failed: %s" % exc, flush=True)
-                time.sleep(60)
+                continue
+            video_id, cursor = pick
+            tiers, error = _resolve(video_id)
+            if tiers:
+                _remember(video_id, tiers)
+                _stats["resolved"] += 1
+            else:
+                _stats["failed"] += 1
+                print("[warn] %s: %s" % (video_id, error), flush=True)
+            time.sleep(MIN_GAP_SECONDS)
+        except Exception as exc:
+            print("[warn] sweep failed: %s" % exc, flush=True)
+            time.sleep(60)
 
 
 @app.get("/health")
@@ -419,7 +550,8 @@ def health():
     # process is running. A service whose extractor is broken should be skipped by the
     # televisions in favour of resolving on their own, and saying so here is how they know.
     return {
-        "ok": _extractor["ok"] is not False,
+        "ok": _usable(),
+        "blocked": _blocked,
         "cached": len(_cache),
         "channels": len(_dial["channels"]),
         "extractor": {k: _extractor[k] for k in ("ok", "version", "detail", "checked_at")},
@@ -435,9 +567,12 @@ def languages():
     dial depends on, so it reports what it has learned and the nightly curation decides what to
     do about it.
     """
+    if not _languages_loaded:
+        raise HTTPException(status_code=503, detail="the saved languages could not be read")
     with _languages_lock:
         seen = dict(_languages)
-    foreign = {k: v for k, v in seen.items() if not v.lower().startswith(ENGLISH_PREFIX)}
+    foreign = {k: v for k, v in seen.items()
+               if v and not v.lower().startswith(ENGLISH_PREFIX)}
     return {"seen": len(seen), "foreign": foreign}
 
 
@@ -459,42 +594,14 @@ def resolve(v: str = Query(..., pattern=ID_PATTERN)):
     return JSONResponse({"id": v, "warm": False, **tiers})
 
 
-def _survey_forever():
-    """Walk every clip on the dial, slowly, recording what language each declares.
+@app.on_event("startup")
+def _start():
+    """Begun with the server rather than on import, so a test can load this file in peace.
 
-    The warming loop only ever sees what is on air, which would take the whole rotation to cover
-    the dial. This walks all of it - about nine thousand clips - at a rate that finishes in an
-    hour or so and then rests. It exists purely to answer the language question; the resolved
-    urls it produces are a side effect and are cached like any other.
+    The saved languages first: /languages feeds the nightly foreign verdicts, and an empty answer
+    there withdraws every one of them. The survey that used to fill it - a walk of all nine
+    thousand clips - is gone since 31 Dec 2026: it was most of the request volume behind the bot
+    flag. Ordinary lookups still add to it.
     """
-    # Let the warm loop take the dial first: what is on air matters more than what is being
-    # surveyed, and both share the same yt-dlp concurrency budget.
     _load_languages()
-    time.sleep(300)
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        while True:
-            try:
-                ids = [s["id"] for c in _dial["channels"] for s in (c.get("streams") or [])
-                       if s.get("id")]
-                with _languages_lock:
-                    todo = [i for i in ids if i not in _languages]
-                if not todo:
-                    # Nothing new until the lineup changes, which is nightly.
-                    time.sleep(3600)
-                    continue
-                print("[survey] %d clips with no language yet" % len(todo), flush=True)
-                for _ in pool.map(_resolve, todo[:400]):
-                    pass
-                # After each batch rather than at the end: a batch is minutes of work and the
-                # service can be restarted at any moment.
-                _save_languages()
-                # A pause between batches, because being throttled would stop the warming loop
-                # too - and that one the televisions actually wait on.
-                time.sleep(120)
-            except Exception as exc:
-                print("[warn] survey failed: %s" % exc, flush=True)
-                time.sleep(300)
-
-
-threading.Thread(target=_warm_forever, daemon=True).start()
-threading.Thread(target=_survey_forever, daemon=True).start()
+    threading.Thread(target=_warm_forever, daemon=True).start()

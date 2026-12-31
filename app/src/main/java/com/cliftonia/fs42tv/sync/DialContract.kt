@@ -117,15 +117,6 @@ data class PlutoRef(val id: String, val region: String? = null)
 @Serializable
 data class Dial(val generated: Long = 0, val channels: List<Channel> = emptyList())
 
-@Serializable
-data class Tier(val video: String, val audio: String? = null, val expires: Long = 0)
-
-@Serializable
-data class UrlCache(
-    val generated: Long = 0,
-    val urls: Map<String, Map<String, Tier>> = emptyMap(),
-)
-
 /**
  * The wire format published by the server.
  *

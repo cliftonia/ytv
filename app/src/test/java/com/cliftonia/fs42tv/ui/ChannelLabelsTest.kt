@@ -23,6 +23,16 @@ class ChannelLabelsTest {
             }
 
     @Test
+    fun `the card names a YouTube refusal on a YouTube channel only`() {
+        val youtube = Channel(number = 7, name = "Docs", kind = "youtube", rotation = "clock")
+        val live = Channel(number = 101, name = "News", kind = "live", rotation = null)
+        assertEquals(ChannelLabels.YOUTUBE_REFUSING, ChannelLabels.unavailableReason(youtube, true))
+        assertEquals("CHANNEL 7 UNAVAILABLE", ChannelLabels.unavailableReason(youtube, false))
+        assertEquals("a dead live feed is not YouTube's doing",
+            "CHANNEL 101 UNAVAILABLE", ChannelLabels.unavailableReason(live, true))
+    }
+
+    @Test
     fun `banner leads with the channel number and name`() {
         val (first, _) = ChannelLabels.bannerLines(tunedWith("Some Programme"))
         // An exact value, not two contains() checks. Those were blind to order and to padding:

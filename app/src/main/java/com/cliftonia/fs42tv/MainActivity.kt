@@ -256,7 +256,6 @@ class MainActivity : ComponentActivity() {
         prefetchExecutor = threads.prefetch,
         resolver = resolver,
         ledger = ledger,
-        urls = null,
         ladder = { settings.ladder },
         navigator = { navigator },
         nowSeconds = settings::nowSeconds,

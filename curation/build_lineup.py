@@ -56,6 +56,13 @@ def published_skip(skip, duration):
     """
     if not skip:
         return None
+    # A refresh that finds a clip again carries its old ranges across (sponsor.carry), cut to the
+    # length the clip had then. YouTube sometimes reports a shorter one later, which left a range
+    # past the end and failed three nightly runs. Imported here because sponsor imports this file.
+    import sponsor
+    skip = sponsor.clean(skip, duration)
+    if not skip:
+        return None
     if duration - sum(end - start for start, end in skip) < MIN_WATCH_SECONDS:
         return None
     return skip

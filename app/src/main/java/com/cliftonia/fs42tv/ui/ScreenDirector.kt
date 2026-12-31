@@ -176,10 +176,14 @@ class ScreenDirector(internal val deps: Deps) {
     fun screen() = TuneController.Screen(
         startBlank = ::startBlank,
         paint = ::paint,
-        channelUnavailable = { channel ->
+        channelUnavailable = { channel, youtubeRefused ->
             leaveCard()
+            // A clip that ended on its own and whose successor will not resolve arrives here with
+            // no channel change before it - so no blank, and no watchdog to try again. Without
+            // this a television left playing overnight sat on the card until a button was pressed.
+            if (!tuning.value) raiseBlank()
             plutoBreak.leave()
-            standByReason.value = "CHANNEL ${channel.number} UNAVAILABLE"
+            standByReason.value = ChannelLabels.unavailableReason(channel, youtubeRefused)
         },
         card = ::showCard,
     )

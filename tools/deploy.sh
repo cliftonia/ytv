@@ -5,11 +5,11 @@
 # attached to, so there is nothing per-device to build - only the tedium of running the same four
 # commands twice and forgetting which device already has which build. That is what this is for.
 #
-# Builds a SIGNED RELEASE apk, not a debug one, and that is not a detail. Android refuses to
-# install an update signed by a different key than the installed app, so a build from this Mac and
-# a build from the release workflow have to come from the same keystore or the two paths diverge
-# permanently: whichever got there first would be the only one that could ever update the device
-# again. The keystore lives in ~/.ytv and is deliberately not in this repository, which is public.
+# Builds a release apk signed with the ANDROID DEBUG keystore, and that is not a detail. Android
+# refuses to install an update signed by a different key than the installed app, and both
+# televisions and the release workflow carry the debug key - so a build from this Mac has to use
+# it too, or the install fails with INSTALL_FAILED_UPDATE_INCOMPATIBLE. This script once pointed
+# at ~/.ytv/ytv-release.jks, which no device was ever signed with, and could install nowhere.
 #
 # For devices that are switched off, or in the car and away from the house network, the update
 # arrives instead through the release workflow - the app checks GitHub releases on launch. This
@@ -23,11 +23,12 @@ set -uo pipefail
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 APK="$REPO/app/build/outputs/apk/release/app-release.apk"
 PKG="com.cliftonia.fs42tv"
-KEYSTORE_DIR="$HOME/.ytv"
+KEYSTORE="$HOME/.android/debug.keystore"
 
 # Devices that are not always awake. A television that is off is not an error - it will pick the
 # update up from GitHub next time it starts.
-KNOWN_TCP=("192.168.4.174:5555")
+# The TCL's address is a DHCP lease that has moved between these two; a miss costs a second.
+KNOWN_TCP=("192.168.4.156:5555" "192.168.4.174:5555")
 
 BUILD=1
 LAUNCH=1
@@ -43,15 +44,16 @@ done
 export YTV_VERSION="$(date '+%y%j%H%M')"
 
 if [ "$BUILD" = 1 ]; then
-  if [ ! -f "$KEYSTORE_DIR/ytv-release.jks" ]; then
-    echo "no keystore at $KEYSTORE_DIR/ytv-release.jks" >&2
+  if [ ! -f "$KEYSTORE" ]; then
+    echo "no keystore at $KEYSTORE" >&2
     echo "an unsigned build cannot be installed, and one signed with a different key cannot" >&2
     echo "update the televisions - so this stops rather than producing either." >&2
     exit 1
   fi
-  export YTV_KEYSTORE="$KEYSTORE_DIR/ytv-release.jks"
-  export YTV_KEYSTORE_PASSWORD="$(cat "$KEYSTORE_DIR/keystore-password.txt")"
-  export YTV_KEY_ALIAS="ytv"
+  # The debug keystore's password and alias are the same on every Android SDK; not a secret.
+  export YTV_KEYSTORE="$KEYSTORE"
+  export YTV_KEYSTORE_PASSWORD="android"
+  export YTV_KEY_ALIAS="androiddebugkey"
 
   echo "==> building version $YTV_VERSION"
   # Deleted first because "BUILD SUCCESSFUL" is not evidence a change reached the apk: gradle

@@ -163,7 +163,7 @@ class TimetableToggleEdgeTest {
         repeat(40) { c ->
             val ch = randomChannel(rnd, c)
             val tt = timetable(Flags(skips = rnd.nextBoolean(), halfHour = true, zone = ZoneId.of("America/New_York")))
-            var tuned = Tuner.tune(ch, null, day, timetable = tt) ?: return@repeat
+            var tuned = Tuner.tune(ch, day, timetable = tt) ?: return@repeat
             var now = day
             var steps = 0
             while (now < day + 86_400) {
@@ -171,13 +171,13 @@ class TimetableToggleEdgeTest {
                 val next = if (card != null) {
                     assertTrue("card until ${card.until} after $now", card.until > now)
                     now = card.until
-                    Tuner.tune(ch, null, card.until, timetable = tt)
+                    Tuner.tune(ch, card.until, timetable = tt)
                 } else {
                     val ends = tuned.endsAt
                     assertNotNull("a scheduled clip has an end", ends)
                     assertTrue("channel $c: endsAt $ends after $now", ends!! > now)
                     now = ends
-                    Tuner.following(tuned, null, timetable = tt)
+                    Tuner.following(tuned, timetable = tt)
                 }
                 assertNotNull(next)
                 assertEquals("channel $c: following is what the timetable has at $now",
@@ -203,7 +203,7 @@ class TimetableToggleEdgeTest {
         ))
         val tt = timetable(Flags(halfHour = true, zone = ZoneId.of("America/New_York")))
         val oneForty = 1_772_952_000L // 2026-03-08 01:40 EST
-        val tuned = Tuner.tune(ch, null, oneForty, timetable = tt)!!
+        val tuned = Tuner.tune(ch, oneForty, timetable = tt)!!
         assertEquals("A is on at 01:40", 0, tuned.streamIndex)
         val ends = tuned.endsAt!!
         val lastSecond = tt.at(ch, ends - 1) as OnAir.Clip

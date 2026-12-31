@@ -44,7 +44,7 @@ class ServerResolver(
      * object. They used to be two separate volatile fields written by whichever executor probed,
      * so a reader could pair one probe's verdict with another's timestamp.
      */
-    private class Reading(val healthy: Boolean, val atMillis: Long)
+    private class Reading(val reachable: Boolean, val usable: Boolean, val atMillis: Long)
 
     @Volatile private var reading: Reading? = null
 
@@ -57,10 +57,19 @@ class ServerResolver(
      * happens in the background ([AcceleratorProbe]); an answer that is missing or older than
      * [FRESH_FOR_MILLIS] counts as "no", because a guess of "yes" costs a resolve timeout.
      */
-    fun isAvailable(): Boolean {
-        val last = reading ?: return false
-        return last.healthy && nowMillis() - last.atMillis < FRESH_FOR_MILLIS
-    }
+    fun isAvailable(): Boolean = fresh()?.usable == true
+
+    /**
+     * Whether the MACHINE answered its last health check, whatever it said about its extractor.
+     *
+     * The relay and the ad mirror live on the same box and have nothing to do with YouTube. They
+     * used to ask [isAvailable], so when YouTube refused the server's extractor in December 2026
+     * a quarter of the LIVE TV dial went dark with it, though the relay was fine.
+     */
+    fun isReachable(): Boolean = fresh()?.reachable == true
+
+    private fun fresh(): Reading? =
+        reading?.takeIf { nowMillis() - it.atMillis < FRESH_FOR_MILLIS }
 
     /**
      * Ask the server's health endpoint and remember the answer. Blocking, up to
@@ -74,8 +83,8 @@ class ServerResolver(
         // extraction is broken. A server that cannot extract is worse than none, because the
         // television would wait for it and then resolve anyway.
         val healthy = body != null && Health.isUsable(body)
-        val was = reading?.healthy
-        reading = Reading(healthy, nowMillis())
+        val was = reading?.usable
+        reading = Reading(reachable = body != null, usable = healthy, atMillis = nowMillis())
         if (was != healthy) {
             Log.i("fs42", "resolve server $baseUrl ${if (healthy) "available" else "unavailable"}")
         }
@@ -95,9 +104,13 @@ class ServerResolver(
             // One failure retires the server until the next health probe rather than for this
             // clip alone. A server that has stopped answering will not answer the next clip
             // either, and paying the timeout ninety more times is the worst possible outcome.
-            reading = Reading(false, nowMillis())
+            reading = Reading(reachable = false, usable = false, atMillis = nowMillis())
             return null
         }
+        // Blank is [overHttp]'s 404: the server is there and has nothing for THIS clip - removed,
+        // private, not in its cache. That used to count as a failure above, so one dead clip
+        // switched the accelerator off for every channel until the next probe.
+        if (body.isBlank()) return null
         return ServerTiers.parse(body, ladder, refused, videoId, nowSeconds)
     }
 
@@ -112,6 +125,9 @@ class ServerResolver(
                 connectTimeout = timeout
                 readTimeout = timeout
                 try {
+                    // An answer, not a failure - see resolveDetailed. Every other error status
+                    // still throws from inputStream below.
+                    if (responseCode == java.net.HttpURLConnection.HTTP_NOT_FOUND) return@run ""
                     inputStream.bufferedReader().use { it.readText() }
                 } finally {
                     disconnect()

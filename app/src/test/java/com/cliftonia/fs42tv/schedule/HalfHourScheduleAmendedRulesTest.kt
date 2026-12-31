@@ -250,7 +250,7 @@ class HalfHourScheduleAmendedRulesTest {
         val base = 1_790_121_600L + 18 * 3600 // 2026-09-23 18:00Z
         for (d in 0L until 4) {
             val t = base + d * 86_400 + 60
-            val tuned = Tuner.tune(ch, null, t, timetable = tt)!!
+            val tuned = Tuner.tune(ch, t, timetable = tt)!!
             val on = tt.at(ch, t) as Timetable.OnAir.Clip
             if (on.index == 0 && on.endsAt == base + d * 86_400 + 5 * 3600) {
                 assertEquals("day $d: cut at 23:00", on.endsAt, tuned.cutAt)

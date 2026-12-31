@@ -51,6 +51,12 @@ internal fun ScreenDirector.Deps.recoveryWatch(
             retuneWanted(reason)
         },
         nowMillis = android.os.SystemClock::elapsedRealtime,
+        // By the card that is up, not by what YouTube last said to anyone: a live feed tuned
+        // after a refused YouTube channel must not inherit the long wait.
+        cardRetryMillis = {
+            if (standByReason.value == ChannelLabels.YOUTUBE_REFUSING) RecoveryWatch.REFUSED_RETRY_MILLIS
+            else RecoveryWatch.CARD_RETRY_MILLIS
+        },
         // The channel wanted, as the retune picks it: a FAST feed on the LIVE TV dial gets longer.
         watchdogMillis = {
             val wanted = fallbackChannel() ?: tune().onAir?.channel

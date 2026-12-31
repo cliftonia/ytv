@@ -20,8 +20,14 @@ import java.net.URL
  */
 class Updater(private val context: Context, private val repo: String) {
 
+    /**
+     * The one folder the installer may read - `update_paths.xml` shares exactly this and nothing
+     * else in the cache. It holds the apk, its part-file and its version marker, each overwritten.
+     */
+    private val updatesDir get() = File(context.cacheDir, "updates").apply { mkdirs() }
+
     /** Where a downloaded build waits. One file, overwritten - never a directory that grows. */
-    private val apkFile get() = File(context.cacheDir, "ytv-update.apk")
+    private val apkFile get() = File(updatesDir, "ytv-update.apk")
 
     /**
      * Ask the publisher what is available, and download it if it is newer.
@@ -48,7 +54,7 @@ class Updater(private val context: Context, private val repo: String) {
         // normal case - so glancing at the home screen and coming back re-downloaded the whole
         // apk, over a car hotspot, competing with the video that is playing. The marker records
         // which version is sitting in the cache.
-        val marker = File(context.cacheDir, "ytv-update.version")
+        val marker = File(updatesDir, "ytv-update.version")
         if (apkFile.exists() && runCatching { marker.readText().trim().toInt() }.getOrNull()
             == published.version) {
             Log.i("fs42", "update ${published.version} is already downloaded")
@@ -59,7 +65,10 @@ class Updater(private val context: Context, private val repo: String) {
             // Written to a temporary name and moved into place, so a download interrupted by the
             // television being switched off cannot leave a half-apk that the installer would
             // reject and the viewer would have to be told about.
-            val partial = File(context.cacheDir, "ytv-update.part")
+            val partial = File(updatesDir, "ytv-update.part")
+            // Builds up to December 2026 kept these in the cache's root; 66MB not to leave there.
+            listOf("ytv-update.apk", "ytv-update.part", "ytv-update.version")
+                .forEach { File(context.cacheDir, it).delete() }
             val connection = URL(published.apkUrl).openConnection() as java.net.HttpURLConnection
             connection.connectTimeout = CONNECT_TIMEOUT_MILLIS
             connection.readTimeout = READ_TIMEOUT_MILLIS

@@ -52,7 +52,7 @@ class ResolverCanary {
                 null
             } else {
                 val error = errors[id]
-                val kind = CanaryVerdict.classify(error)
+                val kind = ResolveFailure.classify(error)
                 println("canary $id -> FAILED [${kind.label}] ${CanaryVerdict.describe(error)}")
                 kind
             }
@@ -61,7 +61,7 @@ class ResolverCanary {
         val resolved = ids.size - failures.size
         val verdict = CanaryVerdict.verdict(resolved, ids.size, failures)
         println("canary: $resolved of ${ids.size} resolved (" +
-            CanaryVerdict.Failure.entries.joinToString(", ") { kind ->
+            ResolveFailure.entries.joinToString(", ") { kind ->
                 "${failures.count { it == kind }} ${kind.label}"
             } + ")")
         println("canary-verdict: ${verdict.label}")
@@ -81,18 +81,6 @@ object CanaryVerdict {
     private val FALLBACK = listOf("aqz-KE-bpKQ", "jNQXAC9IVRw")
     private val ID = Regex("^[A-Za-z0-9_-]{11}$")
 
-    /** Why one clip did not resolve. */
-    enum class Failure(val label: String) {
-        /** YouTube refused the asker: a bot check, a captcha, a 429. Says nothing about the code. */
-        BLOCKED("blocked"),
-
-        /** The clip itself is gone or fenced off: private, removed, age or region restricted. */
-        UNAVAILABLE("unavailable"),
-
-        /** Anything else - a parse error, a signature that will not decipher, no usable stream. */
-        BROKEN("broken"),
-    }
-
     enum class Verdict(val label: String) { OK("ok"), BLOCKED("blocked"), BROKEN("broken") }
 
     /** The ids to try, keeping only well-formed ones - the variable is data, never trusted. */
@@ -103,35 +91,15 @@ object CanaryVerdict {
     fun passes(resolved: Int, total: Int): Boolean = total > 0 && resolved * 2 > total
 
     /**
-     * Which kind of failure [error] is, looking down the cause chain. No exception at all means
-     * the extraction "succeeded" with nothing usable in it (no audio, no stream in any tier),
-     * which is the extractor misreading YouTube - broken.
-     *
-     * The bot check is matched by its message as well as its class, because the extractor does
-     * not always get to throw the dedicated exception: YouTube's wording sometimes arrives inside
-     * an ordinary unavailable or parsing error.
-     */
-    fun classify(error: Throwable?): Failure {
-        val chain = generateSequence(error) { it.cause }.take(8).toList()
-        if (chain.isEmpty()) return Failure.BROKEN
-        if (chain.any { it is SignInConfirmNotBotException || it is ReCaptchaException }) {
-            return Failure.BLOCKED
-        }
-        if (chain.any { BOT_CHECK.containsMatchIn(it.message.orEmpty()) }) return Failure.BLOCKED
-        if (chain.any { it is ContentNotAvailableException }) return Failure.UNAVAILABLE
-        return Failure.BROKEN
-    }
-
-    /**
      * The day's verdict. Enough resolving is ok whatever else happened. Otherwise it is blocked
      * only when nothing failed for a reason that points at the code - a single broken clip among
      * the refusals means the extractor cannot be cleared, and an unclear morning is reported as
      * the outage rather than excused as the IP. That is the safe direction: one false alarm is a
      * nuisance, a quiet dial nobody hears about is the thing this exists to prevent.
      */
-    fun verdict(resolved: Int, total: Int, failures: List<Failure>): Verdict = when {
+    fun verdict(resolved: Int, total: Int, failures: List<ResolveFailure>): Verdict = when {
         passes(resolved, total) -> Verdict.OK
-        Failure.BLOCKED in failures && Failure.BROKEN !in failures -> Verdict.BLOCKED
+        ResolveFailure.BLOCKED in failures && ResolveFailure.BROKEN !in failures -> Verdict.BLOCKED
         else -> Verdict.BROKEN
     }
 
@@ -156,7 +124,6 @@ object CanaryVerdict {
             .take(MAX_DESCRIPTION)
     }
 
-    private val BOT_CHECK = Regex("not a bot|sign in to confirm|recaptcha", RegexOption.IGNORE_CASE)
     private val URL_QUERY = Regex("(https?://[^\\s?#]+)[?#]\\S*")
     private const val MAX_DESCRIPTION = 240
 }
@@ -186,31 +153,31 @@ class CanaryVerdictTest {
 
     @Test
     fun `a bot check or captcha is the asker being refused`() {
-        val blocked = CanaryVerdict.Failure.BLOCKED
-        assertEquals(blocked, CanaryVerdict.classify(SignInConfirmNotBotException("no")))
-        assertEquals(blocked, CanaryVerdict.classify(ReCaptchaException("429", "https://x")))
+        val blocked = ResolveFailure.BLOCKED
+        assertEquals(blocked, ResolveFailure.classify(SignInConfirmNotBotException("no")))
+        assertEquals(blocked, ResolveFailure.classify(ReCaptchaException("429", "https://x")))
         assertEquals("found down the cause chain",
-            blocked, CanaryVerdict.classify(IOException("wrapped", ReCaptchaException("c", "u"))))
+            blocked, ResolveFailure.classify(IOException("wrapped", ReCaptchaException("c", "u"))))
         assertEquals("found by YouTube's wording inside an ordinary error", blocked,
-            CanaryVerdict.classify(ContentNotAvailableException(
+            ResolveFailure.classify(ContentNotAvailableException(
                 "Sign in to confirm you're not a bot")))
     }
 
     @Test
     fun `a fenced-off clip is churn and anything else is the extractor`() {
-        assertEquals(CanaryVerdict.Failure.UNAVAILABLE,
-            CanaryVerdict.classify(AgeRestrictedContentException("age")))
-        assertEquals(CanaryVerdict.Failure.BROKEN,
-            CanaryVerdict.classify(ParsingException("Could not find deobfuscation function")))
+        assertEquals(ResolveFailure.UNAVAILABLE,
+            ResolveFailure.classify(AgeRestrictedContentException("age")))
+        assertEquals(ResolveFailure.BROKEN,
+            ResolveFailure.classify(ParsingException("Could not find deobfuscation function")))
         assertEquals("nothing thrown but nothing playable is the extractor misreading",
-            CanaryVerdict.Failure.BROKEN, CanaryVerdict.classify(null))
+            ResolveFailure.BROKEN, ResolveFailure.classify(null))
     }
 
     @Test
     fun `a failing morning is excused as the IP only when nothing points at the code`() {
-        val b = CanaryVerdict.Failure.BLOCKED
-        val u = CanaryVerdict.Failure.UNAVAILABLE
-        val x = CanaryVerdict.Failure.BROKEN
+        val b = ResolveFailure.BLOCKED
+        val u = ResolveFailure.UNAVAILABLE
+        val x = ResolveFailure.BROKEN
         assertEquals(CanaryVerdict.Verdict.OK, CanaryVerdict.verdict(5, 6, listOf(x)))
         assertEquals(CanaryVerdict.Verdict.BLOCKED, CanaryVerdict.verdict(0, 6, List(6) { b }))
         assertEquals(CanaryVerdict.Verdict.BLOCKED,

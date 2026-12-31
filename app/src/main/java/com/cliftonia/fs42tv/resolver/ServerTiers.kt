@@ -1,5 +1,10 @@
 package com.cliftonia.fs42tv.resolver
 
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.booleanOrNull
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+
 /** Whether a health response means the server is worth asking. */
 object Health {
 
@@ -10,9 +15,14 @@ object Health {
      * without anything noticing, returning storyboards and no streams. A server in that state
      * answers every request with a 404, so a television that trusted mere liveness would wait for
      * it, fail, and resolve on its own anyway - strictly slower than never asking.
+     *
+     * The TOP-LEVEL `ok`, parsed rather than searched for: the reply also carries the extractor's
+     * own `"ok":true` from its last hourly check, and a server refused since then says
+     * `{"ok":false,"blocked":true,"extractor":{"ok":true}}` - which a search read as usable.
      */
-    fun isUsable(body: String): Boolean =
-        Regex("\"ok\"\\s*:\\s*true").containsMatchIn(body)
+    fun isUsable(body: String): Boolean = runCatching {
+        Json.parseToJsonElement(body).jsonObject["ok"]?.jsonPrimitive?.booleanOrNull == true
+    }.getOrDefault(false)
 }
 
 /**

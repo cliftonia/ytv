@@ -2,8 +2,6 @@ package com.cliftonia.fs42tv
 
 import com.cliftonia.fs42tv.sync.Channel
 import com.cliftonia.fs42tv.sync.Stream
-import com.cliftonia.fs42tv.sync.Tier
-import com.cliftonia.fs42tv.sync.UrlCache
 
 /**
  * The channels every test builds its dial out of.
@@ -70,7 +68,4 @@ object TestDial {
                        duration = d, title = "film $i")
             },
         )
-
-    fun cacheOf(id: String, vararg tiers: Pair<String, Tier>) =
-        UrlCache(urls = mapOf(id to tiers.toMap()))
 }

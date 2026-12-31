@@ -6,7 +6,6 @@ import com.cliftonia.fs42tv.resolver.NeedsResolving
 import com.cliftonia.fs42tv.resolver.RefusalLedger
 import com.cliftonia.fs42tv.schedule.Timetable
 import com.cliftonia.fs42tv.sync.Channel
-import com.cliftonia.fs42tv.sync.UrlCache
 import java.util.concurrent.Executor
 
 /**
@@ -30,7 +29,6 @@ class NeighbourPrefetch(
     private val executor: Executor,
     private val resolver: ClipResolver,
     private val ledger: RefusalLedger,
-    private val urls: UrlCache?,
     private val ladder: () -> List<String>,
     private val nowSeconds: () -> Long,
     private val halted: () -> Boolean,
@@ -58,7 +56,7 @@ class NeighbourPrefetch(
                     return@execute
                 }
                 val now = nowSeconds()
-                val tuned = Tuner.tune(channel, urls, now, ladder(), ledger.refusedSnapshot(), timetable)
+                val tuned = Tuner.tune(channel, now, timetable)
                     ?: return@execute
                 val id = (tuned.playable as? NeedsResolving)?.videoId ?: return@execute
                 if (ledger.isDead(id) || ledger.recall(id, now) != null) return@execute

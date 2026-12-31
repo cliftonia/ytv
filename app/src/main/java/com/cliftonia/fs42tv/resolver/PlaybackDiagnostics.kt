@@ -86,6 +86,40 @@ object PlaybackDiagnostics {
     var captions: String = "NOT TRIED"
         private set
 
+    /**
+     * Whether the last extraction ON THE CALLING THREAD was refused by YouTube as a bot. Read by
+     * the tune straight after its own resolve, so a refusal is not mistaken for a dead clip.
+     *
+     * Per thread because the neighbour prefetch and the guide music resolve through the same
+     * resolver on threads of their own: with one shared flag, a background lookup starting at
+     * the wrong moment cleared the tune's refusal and a good clip was condemned for six hours.
+     */
+    val refusedOnThisThread: Boolean get() = refusedHere.get() == true
+
+    private val refusedHere = ThreadLocal<Boolean>()
+
+    /** Whether the last extraction on the calling thread never reached YouTube - no network. */
+    val offlineOnThisThread: Boolean get() = offlineHere.get() == true
+
+    private val offlineHere = ThreadLocal<Boolean>()
+
+    /** Why the last extraction on this device threw, or NONE when it did not. */
+    @Volatile
+    var lastFailure: String = "NONE"
+        private set
+
+    /** An extraction on this device: null as it starts, its failure if it then throws. */
+    fun recordExtraction(failure: ResolveFailure?, offline: Boolean = false) {
+        refusedHere.set(failure == ResolveFailure.BLOCKED)
+        offlineHere.set(offline && failure != ResolveFailure.BLOCKED)
+        lastFailure = when (failure) {
+            null -> "NONE"
+            ResolveFailure.BLOCKED -> "YOUTUBE REFUSED THIS TV"
+            ResolveFailure.UNAVAILABLE -> "CLIP UNAVAILABLE"
+            ResolveFailure.BROKEN -> "EXTRACTOR BROKEN"
+        }
+    }
+
     fun recordCaptions(state: String) {
         captions = state
     }

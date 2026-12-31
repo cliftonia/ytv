@@ -13,6 +13,18 @@ import com.cliftonia.fs42tv.tune.Tuned
  */
 object ChannelLabels {
 
+    const val YOUTUBE_REFUSING = "YOUTUBE IS REFUSING THIS TV"
+
+    /**
+     * The stand-by card's small line when nothing on [channel] can play. A YouTube channel says
+     * so when the cause is YouTube refusing the television, because that is the whole dial at
+     * once and no amount of surfing fixes it - "CHANNEL 7 UNAVAILABLE" on all ninety channels
+     * sent the owner to ssh and adb to learn what the app already knew.
+     */
+    fun unavailableReason(channel: Channel, youtubeRefusing: Boolean): String =
+        if (youtubeRefusing && channel.kind == "youtube") YOUTUBE_REFUSING
+        else "CHANNEL ${channel.number} UNAVAILABLE"
+
     /**
      * Zero-padded so the heading does not change width as you surf.
      *
