@@ -302,23 +302,6 @@
    "guide_id": "GBBD500007TG"
   },
   {
-   "number": 144,
-   "name": "Western Bound",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://ime-cw-stirr.otteravision.com/ime/cw/cw.m3u8",
-     "duration": 600,
-     "title": "Western Bound"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Westerns",
-   "breaks": "cue",
-   "guide": "stirr",
-   "guide_id": "6595"
-  },
-  {
    "number": 150,
    "name": "Dove Channel",
    "kind": "live",
@@ -799,23 +782,6 @@
    "guide_id": "GBBC900007Q5"
   },
   {
-   "number": 231,
-   "name": "Her Sphere",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/804f9e76-e98c-41fa-8d75-5986879e2168/playlist.m3u8",
-     "duration": 600,
-     "title": "Her Sphere"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Movies – Mixed",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000104"
-  },
-  {
    "number": 232,
    "name": "Miramax Channel",
    "kind": "live",
@@ -1065,23 +1031,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "GBBA3300050RG"
-  },
-  {
-   "number": 250,
-   "name": "Horror by ALTER",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/acac036c-181a-413a-a102-cd294c83320d/playlist.m3u8",
-     "duration": 600,
-     "title": "Horror by ALTER"
-    }
-   ],
-   "block": "Movies",
-   "sub": "Horror",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "692051"
   },
   {
    "number": 251,
@@ -1705,23 +1654,6 @@
    "guide_id": "99951356"
   },
   {
-   "number": 350,
-   "name": "Doctor Who Classic",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8",
-     "duration": 600,
-     "title": "Doctor Who Classic"
-    }
-   ],
-   "block": "Series",
-   "sub": "Sci-Fi & Fantasy",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000059"
-  },
-  {
    "number": 352,
    "name": "Pluto TV Adventure",
    "kind": "live",
@@ -1932,23 +1864,6 @@
    "breaks": "cue",
    "guide": "xumo",
    "guide_id": "99951346"
-  },
-  {
-   "number": 365,
-   "name": "Ebony TV by Lionsgate",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
-     "duration": 600,
-     "title": "Ebony TV by Lionsgate"
-    }
-   ],
-   "block": "Series",
-   "sub": "Drama",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000056"
   },
   {
    "number": 366,
@@ -2378,23 +2293,6 @@
    "guide_id": "USBD12000061R"
   },
   {
-   "number": 412,
-   "name": "Bad Girls Club",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://xumo-xumoent-vc-118-jed5p.fast.nbcuni.com/live/master.m3u8",
-     "duration": 600,
-     "title": "Bad Girls Club"
-    }
-   ],
-   "block": "Series",
-   "sub": "Reality",
-   "breaks": "cue",
-   "guide": "xumo",
-   "guide_id": "99951467"
-  },
-  {
    "number": 413,
    "name": "Bravo Vault",
    "kind": "live",
@@ -2447,23 +2345,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "GB4600003RY"
-  },
-  {
-   "number": 417,
-   "name": "E! Keeping Up",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8",
-     "duration": 600,
-     "title": "E! Keeping Up"
-    }
-   ],
-   "block": "Series",
-   "sub": "Reality",
-   "breaks": "cue",
-   "guide": "xumo",
-   "guide_id": "99951465"
   },
   {
    "number": 418,
@@ -2781,23 +2662,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "USBD2700014QW"
-  },
-  {
-   "number": 440,
-   "name": "Mr. Beast",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/cf8b86e9-932a-4454-99c5-32169b6a330f/playlist.m3u8",
-     "duration": 600,
-     "title": "Mr. Beast"
-    }
-   ],
-   "block": "Series",
-   "sub": "Competition Reality",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000048"
   },
   {
    "number": 441,
@@ -3403,23 +3267,6 @@
    "guide_id": "USAJ22000130U"
   },
   {
-   "number": 500,
-   "name": "Midsomer Murders",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/d76934f9-bea8-4cc2-a812-c2e8a9c5d40a/playlist.m3u8",
-     "duration": 600,
-     "title": "Midsomer Murders"
-    }
-   ],
-   "block": "Series",
-   "sub": "Crime",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "700415"
-  },
-  {
    "number": 501,
    "name": "Murder She Wrote",
    "kind": "live",
@@ -3453,23 +3300,6 @@
    },
    "block": "Series",
    "sub": "Crime"
-  },
-  {
-   "number": 504,
-   "name": "Silent Witness and New Tricks",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8",
-     "duration": 600,
-     "title": "Silent Witness and New Tricks"
-    }
-   ],
-   "block": "Series",
-   "sub": "Crime",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000064"
   },
   {
    "number": 505,
@@ -3649,23 +3479,6 @@
    },
    "block": "Sitcoms (USA)",
    "sub": "Sitcoms"
-  },
-  {
-   "number": 608,
-   "name": "The Conners",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8",
-     "duration": 600,
-     "title": "The Conners"
-    }
-   ],
-   "block": "Sitcoms (USA)",
-   "sub": "Sitcoms",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000103"
   },
   {
    "number": 609,
@@ -3950,23 +3763,6 @@
    "breaks": "cue",
    "guide": "xumo",
    "guide_id": "99951125"
-  },
-  {
-   "number": 708,
-   "name": "Supermarket Sweep",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/4541ec70-497a-4a92-87cf-50258fbab999/playlist.m3u8",
-     "duration": 600,
-     "title": "Supermarket Sweep"
-    }
-   ],
-   "block": "Game Shows",
-   "sub": "Game Shows",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "658748"
   },
   {
    "number": 709,
@@ -4948,23 +4744,6 @@
    "guide_id": "US1000003G8"
   },
   {
-   "number": 1000,
-   "name": "Americas Test Kitchen",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8",
-     "duration": 600,
-     "title": "Americas Test Kitchen"
-    }
-   ],
-   "block": "Food, Home & Travel",
-   "sub": "Food",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "691129"
-  },
-  {
    "number": 1001,
    "name": "bon appétit",
    "kind": "live",
@@ -5685,23 +5464,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "US2000017HT"
-  },
-  {
-   "number": 1064,
-   "name": "Gardening With Monty Don",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/b82a751c-18e0-417c-92c1-d476319da423/playlist.m3u8",
-     "duration": 600,
-     "title": "Gardening With Monty Don"
-    }
-   ],
-   "block": "Food, Home & Travel",
-   "sub": "Crafts & Garden",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "700407"
   },
   {
    "number": 1065,
@@ -7507,23 +7269,6 @@
    "guide_id": "cosmic-frontiers-uk"
   },
   {
-   "number": 1361,
-   "name": "Curiosity Now",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://amg00170-curiositystream-amg00170c3-rakuten-us-2289.playouts.now.amagi.tv/playlist/amg00170-curiositystreamllcfast-curiositynowrow-rakutenus/playlist.m3u8",
-     "duration": 600,
-     "title": "Curiosity Now"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "Science & Space",
-   "breaks": "cue",
-   "guide": "rakuten",
-   "guide_id": "curiosity-now-en"
-  },
-  {
    "number": 1362,
    "name": "Mark Rober TV",
    "kind": "live",
@@ -7915,23 +7660,6 @@
    "guide_id": "US4800001W5"
   },
   {
-   "number": 1391,
-   "name": "American Crimes",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://xumo-xumoent-vc-113-at8kn.fast.nbcuni.com/live/master.m3u8",
-     "duration": 600,
-     "title": "American Crimes"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "True Crime",
-   "breaks": "cue",
-   "guide": "xumo",
-   "guide_id": "99951461"
-  },
-  {
    "number": 1392,
    "name": "Crime & Justice",
    "kind": "live",
@@ -8180,23 +7908,6 @@
    "sub": "True Crime"
   },
   {
-   "number": 1408,
-   "name": "TV One Crime & Justice",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/66353608-b293-407b-9e79-d69ba8b17594/playlist.m3u8",
-     "duration": 600,
-     "title": "TV One Crime & Justice"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "True Crime",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000011"
-  },
-  {
    "number": 1409,
    "name": "WBTV Living With Evil",
    "kind": "live",
@@ -8266,23 +7977,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "US2600022YJ"
-  },
-  {
-   "number": 1422,
-   "name": "Cold Case Files",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
-     "duration": 600,
-     "title": "Cold Case Files"
-    }
-   ],
-   "block": "Documentaries",
-   "sub": "Forensics & Cold Cases",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000085"
   },
   {
    "number": 1423,
@@ -9608,23 +9302,6 @@
    "sub": "Soccer"
   },
   {
-   "number": 1550,
-   "name": "ACCDN",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8",
-     "duration": 600,
-     "title": "ACCDN"
-    }
-   ],
-   "block": "Sports",
-   "sub": "US Leagues",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000012"
-  },
-  {
    "number": 1551,
    "name": "Big 12 Studios",
    "kind": "live",
@@ -9730,23 +9407,6 @@
    "breaks": "cue",
    "guide": "samsung",
    "guide_id": "US3500007C4"
-  },
-  {
-   "number": 1562,
-   "name": "Nascar",
-   "kind": "live",
-   "streams": [
-    {
-     "url": "https://aegis-cloudfront-1.tubi.video/a8586229-0ea0-4eb4-bb23-09674c2a94d3/playlist.m3u8",
-     "duration": 600,
-     "title": "Nascar"
-    }
-   ],
-   "block": "Sports",
-   "sub": "Motorsport",
-   "breaks": "cue",
-   "guide": "tubi",
-   "guide_id": "400000121"
   },
   {
    "number": 1564,
