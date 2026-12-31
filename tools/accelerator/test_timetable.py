@@ -246,5 +246,40 @@ class TestWantedFrom(unittest.TestCase):
             self.assertIsInstance(item, str)
 
 
+class TheAppsOwnAnswers(unittest.TestCase):
+    """The schedule here against answers the app itself wrote down.
+
+    timetable_golden.json is written by the app's ServerTimetableTest.kt, which also fails if the
+    app stops giving these answers: eight channels of the real dial, fourteen made to be awkward,
+    and instants in five zones, two of them either side of a change of clocks. Per channel and
+    instant it holds the stream on air, when it ends, the stream on then, and NEXT and its time;
+    the first and the last two are what this file can be asked directly.
+    """
+
+    def test_on_air_and_next_are_the_apps(self):
+        import json
+        import zoneinfo
+        folder = os.path.dirname(os.path.abspath(__file__))
+        with open(os.path.join(folder, "timetable_golden.json"), encoding="utf-8") as handle:
+            golden = json.load(handle)
+        channels = [c for c in golden["dial"]["channels"] if c.get("kind") == "youtube"]
+        compared, wrong = 0, []
+        for ask, answers in zip(golden["asks"], golden["answers"]):
+            zone = zoneinfo.ZoneInfo(ask["zone"])
+            for now, row in zip(ask["moments"], answers):
+                for channel, expected in zip(channels, row):
+                    if channel.get("rotation") != "clock":
+                        continue
+                    schedule = r._schedule_for(channel)
+                    upcoming = schedule.up_next(now, zone)
+                    on_air = schedule.on_air(now, zone, upcoming)
+                    got = [-1 if on_air is None else on_air] + list(upcoming or (-1, -1))
+                    compared += 1
+                    if got != [expected[0], expected[3], expected[4]]:
+                        wrong.append((ask["zone"], now, channel["number"], expected, got))
+        self.assertEqual(wrong[:5], [], "%d of %d differ from the app" % (len(wrong), compared))
+        self.assertGreater(compared, 2500)
+
+
 if __name__ == "__main__":
     unittest.main()
