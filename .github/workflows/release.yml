@@ -16,7 +16,28 @@ permissions:
   contents: write
 
 jobs:
+  server-tests:
+    # The home server carries a Python port of the app's schedule, held to the same answer file
+    # the Kotlin test below guards. Without this a schedule change could pass with a regenerated
+    # file while the server went on warming clips nobody is watching.
+    #
+    # A job of its own, read-only and with no secrets in reach: it installs a package from PyPI,
+    # and that must never happen in the job that holds the signing key and can write a release.
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test the server's copy of the schedule
+        run: |
+          python3 -m pip install --quiet --only-binary=:all: fastapi==0.170.3
+          cd tools/accelerator && python3 -m unittest test_timetable test_ytv_resolve
+
   build:
+    needs: server-tests
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -62,14 +83,6 @@ jobs:
         # every dependency it pulls), and none of it needs the signing key sitting in
         # $RUNNER_TEMP while it does. A failing suite then also never gets as far as the key.
         run: ./gradlew :app:testDebugUnitTest
-
-      - name: Test the server's copy of the schedule
-        # The home server carries a Python port of the app's schedule, held to the same answer
-        # file the Kotlin test above guards. Without this step a schedule change here could pass
-        # with a regenerated file while the server went on warming clips nobody is watching.
-        run: |
-          python3 -m pip install --quiet fastapi
-          cd tools/accelerator && python3 -m unittest test_timetable test_ytv_resolve
 
       - name: Restore the signing keystore
         # Absent on a fork, or before the secrets have been set. The build still runs and still
