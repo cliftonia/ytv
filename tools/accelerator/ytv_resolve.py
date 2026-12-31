@@ -119,26 +119,6 @@ LANGUAGES_FILE = os.path.expanduser("~/.ytv-languages.json")
 ENGLISH_PREFIX = "en"
 
 
-def _play_point(durations, now):
-    """Which clip is on air, and how far into it, on a plain continuous rotation.
-
-    The app's ClockRotation, kept identical on purpose. It is what a television runs for a channel
-    that is not on the half-hour schedule; every channel that is goes through _HalfHourSchedule,
-    further down, because warming by this arithmetic alone found 4 on-air clips in 90.
-    """
-    cycle = sum(max(d, 0) for d in durations)
-    if cycle <= 0:
-        return None
-    elapsed = now % cycle
-    for index, duration in enumerate(durations):
-        if duration <= 0:
-            continue
-        if elapsed < duration:
-            return index, elapsed
-        elapsed -= duration
-    return None
-
-
 def _load_languages():
     """Restore what was learned. No file yet is a first start; an unreadable one is not.
 
@@ -476,7 +456,8 @@ def _refresh_dial():
 # What follows answers one question the way a television on its DEFAULT settings answers it:
 # which clip is on this channel now, and which comes after. The defaults are SCHEDULE: HALF-HOUR
 # and SKIP SPONSORS: ON, so this is the half-hour schedule walking WATCHED time, not the plain
-# rotation above.
+# rotation (the app's ClockRotation) this server used to assume - which, measured, had 4 of the
+# 90 on-air clips among the ids it wanted.
 #
 # The Kotlin is the source of truth and this is a line-for-line port of it, kept in the same
 # order and under the same names so the two can be read side by side:
@@ -957,11 +938,13 @@ class _HalfHourSchedule:
             probe = max(to_real(item[3]), probe + 1)
         return None
 
-    def on_air(self, now, zone):
+    def on_air(self, now, zone, up_next):
         """The stream index on air at `now` - for a card, the one it announces - or None.
 
         HalfHourSchedule.at as Timetable.at reads it: a card names the next programme to start,
         or with none near whatever opens the next slot, or with nothing at all the first stream.
+        `up_next` is this schedule's own up_next(now, zone), handed in because the caller has
+        already walked for it and the walk is two hundred items on a channel of shorts.
         """
         here = self._locate(now, zone)
         if here is None:
@@ -969,9 +952,8 @@ class _HalfHourSchedule:
         item, _, to_real = here
         if item[0] != CARD:
             return item[1]
-        announced = self.up_next(now, zone)
-        if announced:
-            return announced[0]
+        if up_next:
+            return up_next[0]
         until = to_real(item[3])
         after = self._locate(until, zone)
         return after[0][1] if after and after[0][0] != CARD else 0
@@ -1021,23 +1003,18 @@ def _on_air_and_next(channel, now, zone):
       - the clip that follows it, which is what the set tunes to when this one ends;
       - the next PROGRAMME to start, which is what the banner calls NEXT. The same clip as the
         one before unless a filler comes first.
-    A channel that is not a clock channel is not on the half-hour schedule in the app either,
-    and gets the continuous rotation over watched durations.
+    A channel that is not a clock channel has no place in the day at all: Tuner.kt opens it on
+    its first clip whatever the time, and plays the second after it. The nightly check refuses
+    to publish one, so this is for a lineup that got past it.
     """
     streams = channel.get("streams") or []
     if channel.get("rotation") != "clock":
-        watched = [_watch_duration(s) for s in streams]
-        point = _play_point(watched, now)
-        if not point:
-            return []
-        after = next(i % len(streams) for i in range(point[0] + 1, point[0] + 1 + len(streams))
-                     if watched[i % len(streams)] > 0)
-        return list(dict.fromkeys((point[0], after)))
+        return list(range(min(2, len(streams))))
     schedule = _schedule_for(channel)
-    on_air = schedule.on_air(now, zone)
+    up_next = schedule.up_next(now, zone)
+    on_air = schedule.on_air(now, zone, up_next)
     if on_air is None:
         return []
-    up_next = schedule.up_next(now, zone)
     wanted = (on_air, schedule.following(now, zone), up_next[0] if up_next else None)
     return list(dict.fromkeys(index for index in wanted if index is not None))
 
@@ -1064,23 +1041,35 @@ def _wanted_from(channels, now, zone):
 
 
 def _wanted_now(now):
-    """Every id the televisions have on air right now, or about to, across the whole dial."""
+    """Every id the televisions have on air right now, or about to, across the whole dial.
+
+    The whole answer at once, for anyone asking what the server means to warm. The loop itself
+    goes channel by channel - see _next_to_warm.
+    """
     return _wanted_from(_dial["channels"], now, _television_zone())
 
 
 def _next_to_warm(now, start):
-    """The next on-air id with no fresh url, looking round the dial from position [start].
+    """The next on-air id with no fresh url, looking round the dial from CHANNEL [start].
 
-    Returns the id and the position after it, or None when everything on air is warm. One at a
-    time and from where the last one left off: batches of twenty from the top of the dial took
-    forty minutes each at this rate, so most were stale when fetched and only the first fourteen
-    channels were ever reached.
+    Returns the id and the channel position after it, or None when everything on air is warm.
+    One at a time and from where the last one left off: batches of twenty from the top of the
+    dial took forty minutes each at this rate, so most were stale when fetched and only the first
+    fourteen channels were ever reached.
+
+    The position counts channels, not ids. A channel wants one, two or three ids depending on
+    the minute, so a place in the list of ids meant a different channel every time the list
+    changed length: replayed over a day, a place saved after channel 87 wrapped to channel 1
+    when seven ids dropped out, and channels 88 and 89 were never looked up at all. One id per
+    channel per lap, too, so what is on air right across the dial comes before what is next.
     """
-    wanted = list(dict.fromkeys(_wanted_now(now)))
-    for step in range(len(wanted)):
-        at = (start + step) % len(wanted)
-        if not _lookup(wanted[at], now) and _failed.get(wanted[at], 0) <= now:
-            return wanted[at], at + 1
+    channels = _dial["channels"]
+    zone = _television_zone()
+    for step in range(len(channels)):
+        at = (start + step) % len(channels)
+        for video_id in _wanted_from([channels[at]], now, zone):
+            if not _lookup(video_id, now) and _failed.get(video_id, 0) <= now:
+                return video_id, at + 1
     return None
 
 

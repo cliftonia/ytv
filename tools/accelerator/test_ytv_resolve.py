@@ -144,6 +144,35 @@ class RefusalRules(unittest.TestCase):
         self.assertEqual(len(set(seen)), 6)  # every clip on air, none twice
         self.assertIsNone(r._next_to_warm(1000, cursor))
 
+    def test_the_saved_place_is_a_channel_so_a_shorter_list_skips_nobody(self):
+        # Each channel: A until 23:25, the short S, a card, B at 23:30 (see test_timetable).
+        # It wants three ids at 23:00 and one at 23:29, so the list of ids shrinks from 9 to 3.
+        eleven_pm = 1798758000
+        r._dial["channels"] = [
+            {"number": n, "kind": "youtube", "rotation": "clock", "streams": [
+                {"id": "%dA" % n, "duration": 2000, "skip": [[100, 600]]},
+                {"id": "%dB" % n, "duration": 1500},
+                {"id": "%dS" % n, "duration": 240}]} for n in (1, 2, 3)]
+        self.addCleanup(r._dial.update, channels=[])
+        with mock.patch.object(r, "_television_zone", lambda: r.datetime.timezone.utc):
+            self.assertEqual(len(r._wanted_now(eleven_pm)), 9)
+            first, cursor = r._next_to_warm(eleven_pm, 0)
+            second, cursor = r._next_to_warm(eleven_pm, cursor)
+            self.assertEqual((first, second, cursor), ("1A", "2A", 2))  # on air first, one a channel
+            self.assertEqual(r._wanted_now(eleven_pm + 29 * 60), ["1B", "2B", "3B"])
+            third, cursor = r._next_to_warm(eleven_pm + 29 * 60, cursor)
+            self.assertEqual((third, cursor), ("3B", 3))                # channel 3, not back to 1
+            fourth, cursor = r._next_to_warm(eleven_pm + 29 * 60, cursor)
+            self.assertEqual((fourth, cursor), ("1B", 1))               # and only then round again
+
+    def test_a_channel_with_everything_warm_or_dead_is_passed_over(self):
+        clip = lambda i: {"id": "id%08d" % i, "duration": 600}  # noqa: E731
+        r._dial["channels"] = [{"streams": [clip(c * 10), clip(c * 10 + 1)]} for c in range(3)]
+        self.addCleanup(r._dial.update, channels=[])
+        r._remember("id00000010", {"sd": {"expires": FUTURE}})
+        r._failed["id00000011"] = 1000 + 600
+        self.assertEqual(r._next_to_warm(1000, 1), ("id00000020", 3))
+
     def test_a_failed_alert_command_is_reported(self):
         self.alerts = None  # the real _notify, below
         mock.patch.stopall()
