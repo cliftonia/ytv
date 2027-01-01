@@ -111,7 +111,8 @@ class BreakDetector {
         /** Past any real break (one to three minutes measured), with room. */
         const val MAX_BREAK_MILLIS = 5 * 60_000L
 
-        private val BUMPER = Regex("ad_?bumper", RegexOption.IGNORE_CASE)
+        /** `plutotv_error_30_batch_...` is the same logo picture, filling ordinary breaks (Jan 2027). */
+        private val BUMPER = Regex("ad_?bumper|plutotv_error", RegexOption.IGNORE_CASE)
 
         /** Whether segment [uri] is Pluto's logo bumper. */
         fun isBumper(uri: String): Boolean = BUMPER.containsMatchIn(uri)

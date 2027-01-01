@@ -3,7 +3,9 @@ package com.cliftonia.fs42tv.pluto
 import com.cliftonia.fs42tv.pluto.BreakDetector.State.IN_BREAK
 import com.cliftonia.fs42tv.pluto.BreakDetector.State.PROGRAMME
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 /**
@@ -37,6 +39,15 @@ class BreakDetectorTest {
 
     private val allBumper = playlist(bumperA, bumperB, bumperA)
     private val allProgramme = playlist(programme, programme, live)
+
+    /** Seen Jan 2027: the same dots-and-logo picture, filling ordinary breaks under an "error" name. */
+    @Test
+    fun `the logo clip Pluto names an error is a break too`() {
+        val error = "https://siloh-ns1.plutotv.net/494_Pluto_TV_OandO/clip/58e5371aad8e9c364d55f5d3_" +
+            "plutotv_error_30_batch_20170404/720p/20220407_153703/hls/hls_300-00000.ts"
+        assertTrue(BreakDetector.isBumper(error))
+        assertFalse(BreakDetector.isBumper("/clip/5f1_Pluto_TV_Comedy_of_Errors/720p/hls_300-00000.ts"))
+    }
 
     @Test
     fun `a window of nothing but bumper is a bumper read, in either spelling`() {
