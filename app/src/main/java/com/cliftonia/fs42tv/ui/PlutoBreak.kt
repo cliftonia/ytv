@@ -5,6 +5,7 @@ import androidx.compose.runtime.mutableStateOf
 import com.cliftonia.fs42tv.pluto.BreakPoller
 import com.cliftonia.fs42tv.pluto.BreakReturn
 import com.cliftonia.fs42tv.pluto.BreakView
+import com.cliftonia.fs42tv.pluto.FrozenJoin
 import com.cliftonia.fs42tv.pluto.OnScreen
 import com.cliftonia.fs42tv.resolver.Hls
 import com.cliftonia.fs42tv.resolver.Playable
@@ -190,6 +191,9 @@ class PlutoBreak(private val deps: Deps) {
     /** Set by [holdAcrossReload]; spent by the next load, or by anything else leaving. */
     private var holdCard = false
 
+    /** A reload of the stalled stream is on its way ([holdAcrossReload]); over at the next load. */
+    private var reloading = false
+
     /**
      * The next load is a reload of the channel on air - StallRecovery's, mpv lost at a
      * discontinuity, which is typically the bumper's own. If a break is on, the card and the
@@ -198,6 +202,7 @@ class PlutoBreak(private val deps: Deps) {
      */
     fun holdAcrossReload() {
         holdCard = inBreak
+        reloading = true
     }
 
     /** Between onStop and onResume - a resume from a dialog that only paused is not a return. */
@@ -273,7 +278,10 @@ class PlutoBreak(private val deps: Deps) {
         if (continuedFrom != null) return
         val now = deps.elapsedMillis()
         val since = stalledSince
-        if (stalled && since == null && pictureAt != null) stalledSince = now
+        if (stalled && since == null && pictureAt != null) {
+            stalledSince = now
+            deps.later(FrozenJoin.FROZEN_MILLIS) { if (stalledSince == now) reschedule() }
+        }
         if (!stalled && since != null) {
             stalledMillis += now - since
             stalledSince = null
@@ -284,6 +292,7 @@ class PlutoBreak(private val deps: Deps) {
     /** Anything else took the screen: stop polling, and take the card and its music down. */
     fun leave(keepCard: Boolean = false) {
         holdCard = false
+        reloading = false
         poller.stop()
         cancelTimer?.invoke()
         cancelTimer = null
@@ -335,9 +344,18 @@ class PlutoBreak(private val deps: Deps) {
             returnFromAds(v, OnScreen.continued(at, since, deps.elapsedMillis()))
             return
         }
+        // A reload is about to replace the stream: a reel started now would be cut off by it.
+        if (reloading && !inBreak) return
         val onScreen = if (v.timed) onScreenNow(v) else null
         if (onScreen == null) {
             apply(v.fallbackInBreak && !v.blind, null)
+            return
+        }
+        val frozen = stalledSince?.takeIf { !inBreak && deps.joinsThirdFromLast() }?.let { deps.elapsedMillis() - it }
+        if (frozen != null && FrozenJoin.goEarly(v, onScreen, frozen, deps.wallMillis()) &&
+            startAds(v.start ?: onScreen, onScreen)) {
+            Log.i("fs42", "${label()} picture frozen short of a break - going to it now")
+            enterBreak()
             return
         }
         val decision = v.at(onScreen)
@@ -409,21 +427,31 @@ class PlutoBreak(private val deps: Deps) {
             }
         }
         if (on && !inBreak) {
-            inBreak = true
-            if (startedAt != null && ads?.start(t.channel.number, startedAt.first) == true) {
-                continuedFrom = startedAt.second to deps.elapsedMillis()
-                // Pluto is no longer what plays: its stall clock means nothing from here.
-                stalledSince = null
-            }
-            Log.i("fs42", "${label()} break on ${t.channel.number}: ${if (adsOnPlayer) "commercials" else "card up"}")
-            deps.picture()
-            refresh()
-            deps.volumeChanged()
-            resumeMusic()
+            startedAt?.let { (start, onScreen) -> startAds(start, onScreen) }
+            enterBreak()
         } else if (!on && inBreak) {
             Log.i("fs42", "${label()} break over on ${t.channel.number}")
             endBreak()
         }
+    }
+
+    /** Hand the player to the commercials for the break at [start]; false leaves it to the card. */
+    private fun startAds(start: Long, onScreen: Long): Boolean {
+        val t = tuned ?: return false
+        if (ads?.start(t.channel.number, start) != true) return false
+        continuedFrom = onScreen to deps.elapsedMillis()
+        // Pluto is no longer what plays: its stall clock means nothing from here.
+        stalledSince = null
+        return true
+    }
+
+    private fun enterBreak() {
+        inBreak = true
+        Log.i("fs42", "${label()} break on ${tuned?.channel?.number}: ${if (adsOnPlayer) "commercials" else "card up"}")
+        deps.picture()
+        refresh()
+        deps.volumeChanged()
+        resumeMusic()
     }
 
     private fun endBreak() {

@@ -240,6 +240,133 @@ class PlutoBreakAdsTest {
     }
 
     @Test
+    fun `a picture frozen at the edge of a known break goes straight to the commercials`() {
+        val stage = Stage(minuteBreak)
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        // Six seconds of programme short of the break: mpv lost at the join, as on the TCL.
+        stage.until(110_500)
+        subject.buffering(true)
+        stage.until(112_499)
+        assertTrue(stage.plays.isEmpty())
+        stage.until(112_500)
+        assertEquals(1, stage.plays.size)
+        subject.ads!!.firstFrame()
+        assertTrue(subject.ads!!.picture)
+        // And the return is still one tune, once the programme is back.
+        stage.until(190_000)
+        assertEquals(listOf(176_000L), stage.retunes)
+    }
+
+    @Test
+    fun `a reload already under way is not raced by the commercials`() {
+        val stage = Stage(minuteBreak)
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        stage.until(105_900)
+        subject.buffering(true)
+        stage.until(111_900)
+        subject.holdAcrossReload()
+        stage.until(112_800)
+        assertTrue(stage.plays.isEmpty())
+        // The reload's own picture decides, as ever.
+        subject.loading(tuned)
+        stage.until(114_000)
+        subject.playing(tuned)
+        stage.until(125_000)
+        assertEquals(1, stage.plays.size)
+    }
+
+    @Test
+    fun `a reload under way holds the commercials off on the edge's clock too`() {
+        // No successful read near the load: no anchor, so the instant on screen runs on regardless.
+        val stage = Stage(minuteBreak).apply { failFetches = true }
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        stage.until(75_000)
+        stage.failFetches = false
+        stage.until(105_900)
+        subject.buffering(true)
+        stage.until(107_000)
+        subject.holdAcrossReload()
+        stage.until(125_000)
+        assertTrue(stage.plays.isEmpty())
+    }
+
+    @Test
+    fun `a frozen picture is not sent to a break the programme is already back from`() {
+        val stage = Stage { it in 20L..21L }
+        val subject = stage.subject()
+        stage.until(63_000)
+        subject.loading(tuned)
+        stage.until(73_000)
+        subject.playing(tuned)
+        stage.until(125_100)
+        subject.buffering(true)
+        stage.until(131_000)
+        assertTrue(stage.plays.isEmpty())
+    }
+
+    @Test
+    fun `Media3 recovers its own stalls and is left to them`() {
+        val stage = Stage(minuteBreak).apply { mpv = false }
+        val subject = stage.subject()
+        stage.exact = { t0 + minOf(stage.clock.now - 16_500, 94_000L) }
+        stage.tunedIn(subject)
+        stage.until(110_500)
+        subject.buffering(true)
+        stage.until(113_500)
+        assertTrue(stage.plays.isEmpty())
+    }
+
+    @Test
+    fun `a hiccup that clears does not bring the break forward`() {
+        val stage = Stage(minuteBreak)
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        stage.until(110_500)
+        subject.buffering(true)
+        stage.until(112_000)
+        subject.buffering(false)
+        stage.until(117_999)
+        assertTrue(stage.plays.isEmpty())
+        stage.until(118_000)
+        assertEquals(1, stage.plays.size)
+    }
+
+    @Test
+    fun `a stall well short of the break is not the break's`() {
+        val stage = Stage(minuteBreak)
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        stage.until(96_500)
+        subject.buffering(true)
+        stage.until(150_000)
+        assertTrue(stage.plays.isEmpty())
+    }
+
+    @Test
+    fun `with no commercials a frozen picture leaves the card's timing alone`() {
+        val stage = Stage(minuteBreak).apply { adsOn = false }
+        val subject = stage.subject()
+        stage.tunedIn(subject)
+        stage.until(110_500)
+        subject.buffering(true)
+        stage.until(113_500)
+        assertFalse(subject.showing)
+        subject.buffering(false)
+        // Three seconds stalled: up at 119.5s and down at 179.5s, not a moment of logo either side.
+        stage.until(119_499)
+        assertFalse(subject.showing)
+        stage.until(119_500)
+        assertTrue(subject.showing)
+        stage.until(179_499)
+        assertTrue(subject.showing)
+        stage.until(179_500)
+        assertFalse(subject.showing)
+    }
+
+    @Test
     fun `a break that never ends is ended at its ceiling, and the channel tuned`() {
         val stage = Stage { it >= 20L }
         val subject = stage.subject()
